@@ -145,7 +145,7 @@ function viewTimer(subs) {
     h += '<div class="label">مدة التركيز</div>' + chips('fl', FOCUS.map(function (m) { return [String(m), ar(m) + ' دقيقة']; }), String(T.len)) +
       '<div class="custom"><input type="number" id="cmin" inputmode="numeric" min="1" max="300" placeholder="أو اكتب أي عدد دقايق" value="' + (FOCUS.indexOf(T.len) < 0 ? T.len : '') + '"><button class="btn sec" type="button" data-a="cset">اضبط</button></div>';
   }
-  if (!brk) h += '<div class="tree" id="tree">' + treeSvg(T.running || T.left < total() ? 1 - T.left / total() : 0) + '</div><div class="label">بتذاكر إيه؟ (الجلسة بتتسجل على المادة دي)</div>' + chips('fs', subjOpts(subs), T.running ? T.sub : U.fsub);
+  if (!brk) h += '<div class="tree" id="tree">' + treeSvg(T.running || T.left < total() ? 1 - T.left / total() : 0) + '</div><div class="label">بتذاكر إيه؟ (الجلسة بتتسجل على المادة دي)</div>' + chips('fsj', subjOpts(subs), T.running ? T.sub : U.fsub);
   h += '<div class="actions">' +
     (T.running ? '<button class="btn sec" type="button" data-a="pause">وقف مؤقت</button>' : '<button class="btn" type="button" data-a="start-t">' + (T.left < total() && T.left > 0 ? 'كمّل' : 'ابدأ') + '</button>') +
     '<button class="btn ghost" type="button" data-a="reset">' + (brk ? 'ارجع للتركيز' : 'من الأول') + '</button>' +
@@ -500,7 +500,7 @@ document.addEventListener('click', function (e) {
   }
   else if (a === 'mdel') { S.mist = S.mist.filter(function (m) { return String(m.id) !== v; }); save(); }
   else if (a === 'ys') U.ssub = v;
-  else if (a === 'fs') { if (!T.running) U.fsub = v; }
+  else if (a === 'fsj') { if (!T.running) U.fsub = v; }
   else if (a === 'ladd') { var lt = U.lessonText.trim(); if (lt) { (S.lessons[U.ssub] = S.lessons[U.ssub] || []).push({ id: Date.now(), t: lt, done: false }); U.lessonText = ''; save(); } }
   else if (a === 'lbulk') { var bn = Math.round(+U.bulkN); if (bn >= 1 && bn <= 100) { var bl = (S.lessons[U.ssub] = S.lessons[U.ssub] || []), st0 = bl.length; for (var q = 1; q <= bn; q++) bl.push({ id: Date.now() + q, t: 'درس ' + ar(st0 + q), done: false }); U.bulkN = ''; save(); } }
   else if (a === 'ldone') { lessonsOf(U.ssub).forEach(function (l) { if (String(l.id) === v) { l.done = !l.done; if (l.done) { l.at = dkey(new Date()); l.rs = 0; stopToday(U.ssub); } else { delete l.at; delete l.rs; } } }); save(); }
