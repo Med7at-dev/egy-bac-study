@@ -197,7 +197,8 @@ function viewAccess() {
 }
 function viewSettings() {
   var st = S.settings, A = window.Android, ok = !!(A && A.sync), n = ok && A.notifOk && A.notifOk(), u = ok && A.usageOk && A.usageOk();
-  var h = '<section class="card lift"><h2>الأذونات</h2>';
+  var langCard = '<section class="card lift"><h2>اللغة</h2><p class="note">الواجهة بس. أسماء المواد والدروس بتفضل زي ما هي.</p><div class="chips">' + [['ar', 'عربي'], ['en', 'English']].map(function (x) { return '<button class="chip" type="button" data-a="lang" data-v="' + x[0] + '" aria-pressed="' + (LANG === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div></section>';
+  var h = langCard + '<section class="card lift"><h2>الأذونات</h2>';
   if (!ok) {
     var perm = ('Notification' in window) ? Notification.permission : 'unsupported';
     if (perm === 'unsupported') h += '<div class="callout">المتصفح ده مش بيدعم التنبيهات. افتح الموقع في Chrome على الأندرويد (وثبّته من «إضافة إلى الشاشة الرئيسية»)، أو استخدم تطبيق الـAPK.</div>';
@@ -392,7 +393,7 @@ function render() {
   h += '<p class="offline">بيشتغل من غير نت وبياناتك على موبايلك بس.</p><p class="offline">النسخة الأونلاين بتعدّ الزيارات بشكل مجهول (رقم بس، من غير كوكيز ولا بيانات شخصية).</p><p class="offline">تطوير: Medhat Saaed · © ٢٠٢٦ جميع الحقوق محفوظة</p></div>';
   if (!needSetup) h += '<nav class="nav" aria-label="التنقل">' + TABS.map(function (x) { return '<button type="button" class="navb" data-a="tab" data-v="' + x[0] + '" aria-current="' + (U.tab === x[0]) + '">' + icon(x[0]) + '<span>' + x[1] + '</span></button>'; }).join('') + '</nav>';
   U.anim = '';
-  var y = window.scrollY; app.innerHTML = h; window.scrollTo(0, y);
+  var y = window.scrollY; app.innerHTML = h; if (typeof i18nPass === 'function') i18nPass(); window.scrollTo(0, y);
 }
 
 // ===== المؤقت =====
@@ -457,6 +458,7 @@ document.addEventListener('click', function (e) {
   else if (a === 'se') { s.elective = v; S.profile.electives = S.profile.electives || {}; S.profile.electives[s.track] = v; save(); }
   else if (a === 'start') { if (setupReady(s)) { U.anim = 'in-up'; U.tab = 'home'; S.profile = { grade: s.grade, track: s.track, elective: s.elective, electives: S.profile.electives || {}, custom: S.profile.custom || [] }; U.editing = false; save(); } }
   else if (a === 'edit') { U.anim = 'in-up'; U.setup = { grade: S.profile.grade, track: S.profile.track, elective: S.profile.elective }; U.editing = true; }
+  else if (a === 'lang') { S.settings.lang = v; save(); LANG = v; applyLang(); render(); }
   else if (a === 'fs') { S.settings.fs = v; save(); applyTheme(); }
   else if (a === 'theme') { S.settings.theme = v; save(); applyTheme(); }
   else if (a === 'tog') { U.open = U.open || {}; U.open[v] = !U.open[v]; }
@@ -616,6 +618,9 @@ window.addEventListener('popstate', function (e) {
   U.tab = s.tab; U.sub = s.sub || ''; U.editing = !!s.e; U.ed = null; U.pend = null; U.anim = 'in-prev'; HK = hkey(); render(); window.scrollTo(0, 0);
 });
 
+try { LANG = (S.settings && S.settings.lang) || 'ar'; } catch (e) { LANG = 'ar'; }
+applyLang();
+i18nWatch();
 render();
 if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }
 // إحصائية زيارات مجهولة (GoatCounter) للنسخة الأونلاين بس. مفيش كوكيز ولا بيانات شخصية. من غير نت بتتجاهل.
