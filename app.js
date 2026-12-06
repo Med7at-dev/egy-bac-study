@@ -458,7 +458,7 @@ document.addEventListener('click', function (e) {
   else if (a === 'se') { s.elective = v; S.profile.electives = S.profile.electives || {}; S.profile.electives[s.track] = v; save(); }
   else if (a === 'start') { if (setupReady(s)) { U.anim = 'in-up'; U.tab = 'home'; S.profile = { grade: s.grade, track: s.track, elective: s.elective, electives: S.profile.electives || {}, custom: S.profile.custom || [] }; U.editing = false; save(); } }
   else if (a === 'edit') { U.anim = 'in-up'; U.setup = { grade: S.profile.grade, track: S.profile.track, elective: S.profile.elective }; U.editing = true; }
-  else if (a === 'lang') { S.settings.lang = v; save(); LANG = v; applyLang(); render(); }
+  else if (a === 'lang') { S.settings.lang = v; save(); LANG = v; try { applyLang(); } catch (e) {} render(); }
   else if (a === 'fs') { S.settings.fs = v; save(); applyTheme(); }
   else if (a === 'theme') { S.settings.theme = v; save(); applyTheme(); }
   else if (a === 'tog') { U.open = U.open || {}; U.open[v] = !U.open[v]; }
@@ -619,8 +619,8 @@ window.addEventListener('popstate', function (e) {
 });
 
 try { LANG = (S.settings && S.settings.lang) || 'ar'; } catch (e) { LANG = 'ar'; }
-applyLang();
-i18nWatch();
+try { if (typeof applyLang === 'function') applyLang(); } catch (e) {}
+try { if (typeof i18nWatch === 'function') i18nWatch(); } catch (e) {}
 render();
 if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }
 // إحصائية زيارات مجهولة (GoatCounter) للنسخة الأونلاين بس. مفيش كوكيز ولا بيانات شخصية. من غير نت بتتجاهل.

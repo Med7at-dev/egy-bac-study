@@ -1,5 +1,15 @@
 // © 2026 Medhat Saaed. All rights reserved.
 'use strict';
+// ===== شبكة أمان للترجمة: لو i18n.js أو en.js ماجوش، التطبيق يفضل عربي ومايقعش =====
+(function () {
+  var w = typeof window !== 'undefined' ? window : this;
+  if (typeof w.applyLang !== 'function') w.applyLang = function () { try { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl'; } catch (e) {} };
+  if (typeof w.i18nPass !== 'function') w.i18nPass = function () {};
+  if (typeof w.i18nWatch !== 'function') w.i18nWatch = function () {};
+  if (typeof w.i18nT !== 'function') w.i18nT = function (x) { return x; };
+  if (typeof w.i18nDigits !== 'function') w.i18nDigits = function (x) { return x; };
+  if (typeof w.LANG === 'undefined') w.LANG = 'ar';
+})();
 // ===== البيانات (المواد حسب قرارات وزارة التربية والتعليم) =====
 var DAYS = [{ id: 6, n: 'السبت' }, { id: 0, n: 'الأحد' }, { id: 1, n: 'الاتنين' }, { id: 2, n: 'التلات' }, { id: 3, n: 'الأربع' }, { id: 4, n: 'الخميس' }, { id: 5, n: 'الجمعة' }];
 var GRADES = [['1', 'الصف الأول'], ['2', 'الصف التاني'], ['3', 'الصف التالت']];
