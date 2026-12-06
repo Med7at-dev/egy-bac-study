@@ -220,6 +220,66 @@
   ];
   var STOP = 'ازاي ازي كيف عايز عاوز اعمل اعملها تعمل ممكن هو هي انا انت لو سمحت في من علي عن ده دي دا فين يا و او مش اللي الي بتاع بتاعت بتاعي محتاج طيب لما عشان ان انه مع ب ل لي ليا عندي بقي كده هنا حاجه اي لا ما هل الا بس ايه يعني امتي اوي'.split(' ');
 
+  // ===== English phrasings (same intents) =====
+  var MZ_EN_Q = {
+    hello: ['hi', 'hello', 'good morning', 'good evening', 'hey'],
+    thanks: ['thanks', 'thank you', 'thx'],
+    help: ['what can you do', 'help me', 'help', 'how do i use the app', 'where do i start', 'who are you'],
+    grade: ['change grade', 'change my grade', 'change track', 'i picked the wrong grade'],
+    elective: ['change the elective', 'change track subject', 'change my elective subject'],
+    task_add: ['add a study session', 'add a subject to the plan', 'make a study plan', 'organise my time'],
+    task_edit: ['delete a session', 'edit session length', 'reorder sessions', 'change study minutes'],
+    autoplan: ['automatic plan', 'make me a plan', 'build the week for me', 'spread the syllabus'],
+    task_done: ['mark a session done', 'finish a session', 'todays sessions', 'i finished a session'],
+    todo: ['task list', 'add a task', 'to do', 'delete a task', 'edit a task'],
+    todo_remind: ['remind me about a task', 'task reminder', 'set a time for a task'],
+    timer: ['start a focus session', 'start the timer', 'where is the timer', 'pomodoro', 'stop the timer'],
+    timer_len: ['change timer length', 'custom focus length', 'set my own minutes', 'session time'],
+    timer_subject: ['choose the subject for the session', 'log time to a subject', 'which subject'],
+    'break': ['take a break', 'break time', 'five minute break'],
+    time_not_saved: ['time was not saved', 'minutes did not show', 'timer is not counting'],
+    garden: ['trees', 'my garden', 'what are these trees'],
+    syl_official: ['download ministry lessons', 'official lessons', 'ministry lessons'],
+    lesson_add: ['add a lesson', 'add lessons myself', 'add several lessons'],
+    lesson_done: ['mark lesson done', 'i finished a lesson', 'lesson done'],
+    lesson_edit: ['edit lesson name', 'delete a lesson', 'reorder lessons'],
+    lesson_weak: ['mark a lesson weak', 'weak lesson', 'lesson i find hard'],
+    review: ['review', 'how do i review lessons', 'review time'],
+    exam_add: ['add an exam', 'add exam date', 'exam date'],
+    exam_del: ['delete an exam', 'remove exam date', 'exam date is wrong'],
+    papers: ['past exams', 'log a grade', 'my grades', 'exam grades'],
+    mistakes: ['mistakes log', 'log my mistakes', 'exam mistakes'],
+    notes: ['questions notebook', 'notebook', 'write a question'],
+    stats: ['my stats', 'statistics', 'how much did i study'],
+    streak: ['streak', 'what is a streak', 'how is the streak counted', 'my streak'],
+    joker: ['joker', 'joker credits', 'use a joker'],
+    goal: ['daily goal', 'change the goal', 'study goal'],
+    restday: ['rest day', 'day off'],
+    weekly: ['weekly report', 'weekly summary', 'report'],
+    subject_remind: ['subject reminder', 'remind me to study a subject', 'repeat reminder'],
+    daily_remind: ['daily reminder', 'remind me to study every day'],
+    exam_remind: ['exam reminder', 'remind me before the exam'],
+    notif_broken: ['notifications do not arrive', 'no notifications', 'notifications are not working'],
+    dnd: ['do not disturb', 'silence the phone', 'phone silent during focus'],
+    usage: ['phone usage alert', 'usage access', 'screen time alert'],
+    settings: ['settings', 'permissions', 'where are the settings'],
+    theme: ['theme', 'colour', 'dark mode', 'appearance'],
+    font: ['font size', 'text is small', 'bigger text', 'high contrast'],
+    backup: ['backup', 'save my data', 'back up'],
+    restore: ['restore', 'restore my data', 'move my data to a new phone'],
+    privacy: ['privacy', 'do you collect my data', 'where does my data go'],
+    offline: ['offline', 'does it need internet', 'works offline'],
+    install: ['install the app', 'add to home screen', 'download the app'],
+    price: ['is it free', 'price', 'subscription', 'does it cost money'],
+    feedback: ['feedback', 'suggestion', 'complaint', 'contact the developer'],
+    developer: ['who made the app', 'developer', 'app owner'],
+    study_question: ['explain the lesson', 'explain newtons law', 'i have a question about the subject'],
+    q_exam: ['how long until the exam', 'when is my exam', 'days until the exam'],
+    q_today: ['what do i have today', 'todays plan', 'what should i study now'],
+    q_next: ['what is the next task', 'next task'],
+    q_streak: ['how many days in a row', 'my streak days']
+  };
+  MZ_KB.forEach(function (it) { var e = MZ_EN_Q[it.id]; if (e) it.q = it.q.concat(e); });
   function norm(s) {
     return String(s).toLowerCase()
       .replace(/[ً-ٰٟـ]/g, '')
@@ -332,7 +392,7 @@
   }
   function reply(item) {
     var r = item.fn ? (S.profile.grade ? item.fn() : { a: 'اختار صفك ومسارك الأول، وبعدها أقدر أجاوبك.' }) : item;
-    say('bot', r.a, (r.go || []).map(function (g) { return btn('mz-go', g.l + ' ←', function () { go(g); }); }));
+    say('bot', r.a, (r.go || []).map(function (g) { var lab = g.l + ' ←'; if (typeof i18nT === 'function') { lab = i18nT(g.l) + ' ←'; } return btn('mz-go', lab, function () { go(g); }); }));
   }
   function choice(it, label) { return btn('mz-chip', label || it.q[0], function () { say('me', label || it.q[0]); reply(it); }); }
   function suggestions() { return SUGGEST.map(function (s) { return choice(byId(s[0]), s[1]); }); }

@@ -15,7 +15,7 @@ var FOCUS = [25, 45, 60];
 // ===== الحفظ على الموبايل =====
 var KEY = 'egy-bac-study.v1';
 var S = { settings: { study: { on: false, t: '17:00' }, exam: { on: true }, focus: { on: true }, usage: { on: false, h: 4 }, dnd: { on: false }, alarm: { on: true } }, sess: {}, profile: { grade: '', track: '', elective: '', electives: {}, custom: [] }, tasks: [], exams: [], mins: {}, lessons: {}, notes: [], mist: [], rem: [], smins: {}, stop: {}, jk: {}, mg: {}, papers: [], auto: { b: 90 }, todos: [] };
-var APP_VERSION = '1.2.5';
+var APP_VERSION = '1.2.6';
 // عنوان استقبال الاقتراحات والشكاوى
 var FEEDBACK_TO = 'mimoprograming847@gmail.com';
 try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) { for (var k in S) if (saved[k] !== undefined) S[k] = saved[k]; } } catch (e) {}
@@ -96,12 +96,12 @@ var T = { sub: '', mode: 'focus', blen: 5, len: 25, left: 25 * 60, running: fals
 
 // ===== أدوات =====
 var AR = '٠١٢٣٤٥٦٧٨٩';
-function ar(n) { return String(n).replace(/\d/g, function (d) { return AR[+d]; }); }
+function ar(n) { if (typeof LANG !== 'undefined' && LANG === 'en') return String(n); return String(n).replace(/\d/g, function (d) { return AR[+d]; }); }
 function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 function dkey(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
 function daysUntil(iso) { var p = iso.split('-').map(Number), n = new Date(); return Math.round((new Date(p[0], p[1] - 1, p[2]) - new Date(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); }
 function addDays(key, n) { var p = key.split('-').map(Number), d = new Date(p[0], p[1] - 1, p[2] + n); return dkey(d); }
-function fmtMin(m) { var h = Math.floor(m / 60), r = m % 60; return h ? ar(h) + ' ساعة' + (r ? ' و' + ar(r) + ' دقيقة' : '') : ar(r) + ' دقيقة'; }
+function fmtMin(m) { var h = Math.floor(m / 60), r = m % 60; if (typeof LANG !== 'undefined' && LANG === 'en') return h ? (h + 'h' + (r ? ' ' + r + 'm' : '')) : (r + 'm'); return h ? ar(h) + ' ساعة' + (r ? ' و' + ar(r) + ' دقيقة' : '') : ar(r) + ' دقيقة'; }
 var MSGS = {
   start: [
     ['s1', 'أول خطوة هي أصعب واحدة، وإنت لسه ماشي فيها. ابدأ بعشر دقايق وخلاص.'],
