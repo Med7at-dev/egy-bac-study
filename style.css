@@ -245,3 +245,16 @@ html[dir="ltr"] .sec-h i { transform: rotate(-135deg); }
 html[dir="ltr"] .card.sec.open .sec-h i { transform: rotate(45deg); }
 html[dir="ltr"] .mz-fab { left: auto; right: 14px; }
 html[dir="ltr"] .nav, html[dir="ltr"] .instbtns { direction: ltr; }
+
+/* ===== 1.2.6: لاب توب وشاشات كبيرة (من 900px وطالع). الموبايل زي ما هو بالظبط ===== */
+@media (min-width: 900px) {
+  #app { max-width: 1100px; padding-left: 32px; padding-right: 32px; }
+  .hero { padding: 32px 32px 64px; }
+  .page { padding: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .page > .card.lift, .page > .callout, .page > .backrow, .page > .offline, .page > .today, .page > .card.inst { grid-column: 1 / -1; }
+  .page > .card.sec.open { grid-column: span 2; }
+  .today, .inst { max-width: none; }
+  .nav { width: min(1036px, calc(100% - 64px)); }
+  .mz-fab { left: calc(max((100vw - 1100px) / 2, 24px) + 14px); right: auto; }
+  html[dir="ltr"] .mz-fab { left: auto; right: calc(max((100vw - 1100px) / 2, 24px) + 14px); }
+}

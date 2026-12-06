@@ -41,6 +41,11 @@ function i18nCore(core) {
   }
   return null;
 }
+function i18nIso(s) {
+  return s.replace(/[\u0600-\u06FF\u0660-\u0669]+(?:[\s\u060C\u061B\u061F]+[\u0600-\u06FF\u0660-\u0669]+)*/g, function (m) {
+    return '\u2067' + m + '\u2069';
+  });
+}
 function i18nT(s) {
   if (LANG !== 'en' || !s) return s;
   var out = i18nDigits(s);
@@ -48,7 +53,7 @@ function i18nT(s) {
   var core = out.trim();
   if (!core) return out;
   var r = i18nCore(core);
-  return r === null ? out : lead + r + trail;
+  return r === null ? out : lead + i18nIso(r) + trail;
 }
 function i18nAttrs(el) {
   var list = ['placeholder', 'aria-label', 'title', 'alt'];
