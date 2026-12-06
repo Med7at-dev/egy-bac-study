@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
-- In-app assistant: answers simple questions about using the app (Arabic, on-device, works offline, no API) and opens the right screen with the button highlighted.
-- Fixed: choosing the subject on the focus timer did not work (it shared an action name with the text size setting).
+## 1.2.5
+- مساعد مذاكرتي: زرار «المساعد» في كل الشاشات. بتسأله بالعربي عن أي حاجة في البرنامج، يرد عليك، ويفتحلك المكان اللي تقصده وينوّر على الزرار.
+- المساعد بيشتغل على الموبايل بس، من غير نت ولا API ولا أي بيانات بتطلع من الجهاز.
+- إصلاح: اختيار المادة في مؤقت التركيز كان بيغيّر حجم الخط بدل ما يغيّر المادة.
 
 ## Site update (after 1.2.4)
 - Online version only: anonymous visit statistics with GoatCounter (no cookies, no personal data, private dashboard). The Android app does not use the internet and is not counted.
