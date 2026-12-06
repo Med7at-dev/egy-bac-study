@@ -52,12 +52,36 @@ function sec(id, title, sum, body) {
   var o = !!(U.open && U.open[id]);
   return '<section class="card sec' + (o ? ' open' : '') + '"><button class="sec-h" type="button" data-a="tog" data-v="' + id + '" aria-expanded="' + o + '"><span><b>' + title + '</b><small>' + sum + '</small></span><i aria-hidden="true"></i></button>' + (o ? '<div class="sec-b">' + body + '</div>' : '') + '</section>';
 }
+// ===== تثبيت التطبيق على الشاشة الرئيسية (PWA) =====
+var INST = { ev: null, done: false, ios: false, standalone: false, help: false };
+(function () {
+  try {
+    INST.standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+    INST.ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); INST.ev = e; });
+    window.addEventListener('appinstalled', function () { INST.done = true; try { render(); } catch (e2) {} });
+  } catch (e) {}
+})();
+function canInstall() { return !INST.done && !INST.standalone && !window.Android && !(S.settings && S.settings.instOff); }
+function instHelp() {
+  return INST.ios ? 'على الآيفون: افتح الصفحة في Safari، دوس زرار المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية».'
+    : 'من قائمة المتصفح (⋮) اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».';
+}
+function installCard() {
+  if (!canInstall()) return '';
+  var h = '<section class="card lift inst"><h2>ثبّت التطبيق</h2><p class="note">خليه على الشاشة الرئيسية، ويفتح زي أي تطبيق من غير نت.</p>';
+  h += '<div class="instbtns"><button class="btn" type="button" data-a="inst">نزّل التطبيق</button><button class="pill" type="button" data-a="instd">بعدين</button></div>';
+  if (INST.help) h += '<div class="callout pop">' + esc(instHelp()) + '</div>';
+  else if (!INST.ev) h += '<p class="note">' + esc(instHelp()) + '</p>';
+  h += '<p class="note">أو نزّل ملف التثبيت (APK) من <a href="https://github.com/Med7at-dev/egy-bac-study/releases/latest" target="_blank" rel="noopener">صفحة الإصدار</a>.</p></section>';
+  return h;
+}
 function viewHome(subs) {
   var today = new Date().getDay(), tl = S.tasks.filter(function (t) { return t.day === today; }), dn = tl.filter(function (t) { return t.done; }).length;
   var mins = S.mins[dkey(new Date())] || 0, nx = nextExam(), pl = examPlan(), rv = reviewsDue(), j = jkc(), g = j.goal, n = streak(), rk = rank(n);
   var nextT = tl.filter(function (t) { return !t.done; })[0];
   // ===== النهارده (بس اللي محتاجه دلوقتي) =====
-  var h = '<section class="card lift today"><h2>النهارده</h2>';
+  var h = installCard() + '<section class="card lift today"><h2>النهارده</h2>';
   if (nextT) h += '<div class="nexttask"><small>المهمة الجاية</small><b>' + esc(nextT.subject) + '</b><span>' + ar(nextT.minutes) + ' دقيقة</span></div><button class="btn" type="button" data-a="startsub" data-v="' + esc(nextT.subject) + '">ابدأ جلسة تركيز</button>';
   else h += '<div class="nexttask"><small>' + (tl.length ? 'خلصت كل مهام النهارده' : 'مفيش مهام في الجدول النهارده') + '</small><b>' + (tl.length ? 'برافو عليك' : 'ابدأ بجلسة تركيز أو ضيف حصة') + '</b></div><button class="btn" type="button" data-a="tab" data-v="timer">ابدأ جلسة تركيز</button>';
   h += '<div class="stat"><span>مذاكرة النهارده</span><b>' + fmtMin(mins) + ' من ' + fmtMin(g) + '</b></div>' + bar(Math.min(100, Math.round(mins * 100 / g))) +
@@ -349,7 +373,7 @@ function viewMist(subs) {
 }
 var MORE = [['exams2', 'stats', 'إحصائياتي', 'ساعات المذاكرة والأيام المتتالية'], ['pp', 'papers', 'اختبارات سابقة', 'درجاتك واتجاهها لكل مادة'], ['m', 'mist', 'سجل أخطاء الامتحانات', 'الدروس اللي غلطت فيها ترجع للمراجعة'], ['n', 'notes', 'دفتر الأسئلة', 'اللي مفهمتوش وراجعه قبل الامتحان'], ['k', 'streak', 'السلسلة والهدف والتقرير', 'رتبتك والجوكر والتقرير الأسبوعي'], ['r', 'rem', 'تذكيرات المواد', 'ميعاد التذكير والتكرار لحد ما تذاكر'], ['t', 'theme', 'المظهر وسهولة القراءة', 'الألوان وحجم الخط والتباين'], ['s', 'settings', 'الإعدادات والتنبيهات', 'الأذونات والتذكيرات'], ['b', 'backup', 'نسخة احتياطية', 'تصدير واسترجاع بياناتك'], ['f', 'feedback', 'اقتراحات وشكاوى', 'قولنا رأيك']];
 function viewMore(subs) {
-  if (!U.sub) return '<section class="card lift"><h2>المزيد</h2>' + MORE.map(function (m) { return '<button class="menu" type="button" data-a="gosub" data-v="' + m[1] + '"><b>' + m[2] + '</b><small>' + m[3] + '</small></button>'; }).join('') + '</section>';
+  if (!U.sub) return '<section class="card lift"><h2>المزيد</h2>' + MORE.map(function (m) { return '<button class="menu" type="button" data-a="gosub" data-v="' + m[1] + '"><b>' + m[2] + '</b><small>' + m[3] + '</small></button>'; }).join('') + (canInstall() ? '<button class="menu" type="button" data-a="inst"><b>ثبّت التطبيق</b><small>على الشاشة الرئيسية، ويفتح زي أي تطبيق</small></button>' : '') + '</section>';
   var back = '<button class="pill dark" type="button" data-a="gosub" data-v="">رجوع للمزيد</button>';
   var body = U.sub === 'stats' ? viewStats() : U.sub === 'notes' ? viewNotes(subs) : U.sub === 'backup' ? viewBackup() : U.sub === 'feedback' ? viewFeedback() : U.sub === 'rem' ? viewRem(subs) : U.sub === 'mist' ? viewMist(subs) : U.sub === 'streak' ? viewStreak() : U.sub === 'papers' ? viewPapers(subs) : U.sub === 'theme' ? viewTheme() : viewSettings();
   return '<div class="backrow">' + back + '</div>' + body;
@@ -514,6 +538,17 @@ document.addEventListener('click', function (e) {
   else if (a === 'pdel') { S.papers = S.papers.filter(function (p) { return String(p.id) !== v; }); save(); }
   else if (a === 'zadd') { var zt = U.todoText.trim(); if (zt) { S.todos.push({ id: Date.now(), t: zt, done: false, due: U.todoDue || '', tm: U.todoTm || '', rm: !!(U.todoRem && U.todoDue) }); U.todoText = ''; U.todoDue = ''; U.todoTm = ''; U.todoRem = false; save(); } }
   else if (a === 'zrem') U.todoRem = !U.todoRem;
+  else if (a === 'instd') { S.settings.instOff = true; save(); render(); }
+  else if (a === 'inst') {
+    if (INST.ev) {
+      var ev = INST.ev; INST.ev = null; INST.help = false;
+      try { ev.prompt(); } catch (e3) {}
+      (ev.userChoice || Promise.resolve({ outcome: 'dismissed' })).then(function (c) {
+        if (c && c.outcome === 'accepted') { INST.done = true; } else { INST.help = true; }
+        render();
+      }).catch(function () { INST.help = true; render(); });
+    } else { INST.help = true; render(); }
+  }
   else if (a === 'loff') { var of2 = officialFor(U.ssub); if (of2) { var ll = (S.lessons[U.ssub] = S.lessons[U.ssub] || []), hv = {}; ll.forEach(function (x) { hv[x.t] = 1; }); of2.items.forEach(function (t, n) { if (!hv[t]) ll.push({ id: Date.now() + n, t: t, done: false }); }); save(); } }
   else if (a === 'lup' || a === 'ldn') { swapIn(S.lessons[U.ssub] || [], v, a === 'lup' ? -1 : 1); save(); }
   else if (a === 'tup' || a === 'tdn') { swapIn(S.tasks, v, a === 'tup' ? -1 : 1, function (x, y) { return x.day === y.day; }); save(); }

@@ -1,7 +1,7 @@
 // بيخزّن ملفات التطبيق عشان يشتغل من غير نت، وبيبعت التنبيهات
-const CACHE = 'egy-bac-study-v18';
+const CACHE = 'egy-bac-study-v19';
 const FILES = ['./', './index.html', './style.css', './core.js', './app.js', './assistant.js', './manifest.webmanifest',
-  './icons/icon.svg'];
+  './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });

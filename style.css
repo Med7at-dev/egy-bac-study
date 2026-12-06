@@ -229,3 +229,11 @@ html[data-hc="on"][data-theme="dark"] .btn { color: #000; }
 .mz-hl { outline: 3px solid var(--red) !important; outline-offset: 3px; border-radius: 12px; animation: mzPulse 1s ease-in-out 4; }
 @keyframes mzPulse { 50% { outline-color: var(--copper2); outline-offset: 7px; } }
 html[data-hc="on"][data-theme="dark"] .mz-go, html[data-hc="on"][data-theme="dark"] .mz-send { color: #000; }
+
+/* ===== تثبيت التطبيق ===== */
+.inst .instbtns { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.inst .instbtns .btn { flex: 1; min-width: 160px; }
+.inst .instbtns .pill { min-height: 44px; background: transparent; border: 1px solid var(--line); color: var(--ink2); }
+.inst { max-width: 560px; margin-inline: auto; width: 100%; }
+@media (min-width: 768px) { .inst { grid-column: 1 / -1; } }
+.inst a { color: var(--copper); text-decoration: underline; }
