@@ -53,7 +53,7 @@ function sec(id, title, sum, body) {
   return '<section class="card sec' + (o ? ' open' : '') + '"><button class="sec-h" type="button" data-a="tog" data-v="' + id + '" aria-expanded="' + o + '"><span><b>' + title + '</b><small>' + sum + '</small></span><i aria-hidden="true"></i></button>' + (o ? '<div class="sec-b">' + body + '</div>' : '') + '</section>';
 }
 // ===== تثبيت التطبيق على الشاشة الرئيسية (PWA) =====
-var INST = { ev: null, done: false, ios: false, standalone: false, help: false };
+var INST = { ev: null, done: false, ios: false, standalone: false, help: false, busy: false };
 (function () {
   try {
     INST.standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
@@ -72,7 +72,7 @@ function installCard() {
   var h = '<section class="card lift inst"><h2>ثبّت التطبيق</h2><p class="note">خليه على الشاشة الرئيسية، ويفتح زي أي تطبيق من غير نت.</p>';
   h += '<div class="instbtns"><button class="btn" type="button" data-a="inst">نزّل التطبيق</button><button class="pill" type="button" data-a="instd">بعدين</button></div>';
   if (INST.help) h += '<div class="callout pop">' + esc(instHelp()) + '</div>';
-  else if (!INST.ev) h += '<p class="note">' + esc(instHelp()) + '</p>';
+  else if (!INST.ev && !INST.busy) h += '<p class="note">' + esc(instHelp()) + '</p>';
   h += '<p class="note">أو نزّل ملف التثبيت (APK) من <a href="https://github.com/Med7at-dev/egy-bac-study/releases/latest" target="_blank" rel="noopener">صفحة الإصدار</a>.</p></section>';
   return h;
 }
@@ -541,12 +541,13 @@ document.addEventListener('click', function (e) {
   else if (a === 'instd') { S.settings.instOff = true; save(); render(); }
   else if (a === 'inst') {
     if (INST.ev) {
-      var ev = INST.ev; INST.ev = null; INST.help = false;
+      var ev = INST.ev; INST.ev = null; INST.help = false; INST.busy = true; render();
       try { ev.prompt(); } catch (e3) {}
       (ev.userChoice || Promise.resolve({ outcome: 'dismissed' })).then(function (c) {
+        INST.busy = false;
         if (c && c.outcome === 'accepted') { INST.done = true; } else { INST.help = true; }
         render();
-      }).catch(function () { INST.help = true; render(); });
+      }).catch(function () { INST.busy = false; INST.help = true; render(); });
     } else { INST.help = true; render(); }
   }
   else if (a === 'loff') { var of2 = officialFor(U.ssub); if (of2) { var ll = (S.lessons[U.ssub] = S.lessons[U.ssub] || []), hv = {}; ll.forEach(function (x) { hv[x.t] = 1; }); of2.items.forEach(function (t, n) { if (!hv[t]) ll.push({ id: Date.now() + n, t: t, done: false }); }); save(); } }
