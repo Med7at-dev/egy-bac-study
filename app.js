@@ -385,7 +385,7 @@ function render() {
   var h = '<header class="hero"><div class="heroin"><h1>مذاكرة البكالوريا المصرية</h1><p class="intro">' + sub + '</p>';
   if (!needSetup) {
     var t = track(p.track), gl = GRADES.filter(function (g) { return g[0] === p.grade; })[0][1];
-    h += '<div class="profile"><div><b>' + gl + '</b><span>' + (t ? t.l : 'سنة تمهيدية') + '</span></div><button class="pill" type="button" data-a="edit">غيّر الصف أو المسار</button></div>';
+    h += '<div class="profile"><div><b>' + gl + '</b><span>' + (t ? t.l : 'سنة تمهيدية') + '</span></div><span class="hdr-acts"><button class="pill hdr-mz" type="button" data-a="mzopen">المساعد</button><button class="pill" type="button" data-a="edit">غيّر الصف أو المسار</button></span></div>';
   }
   h += '</div></header><div class="page ' + (U.anim || '') + '" id="page">';
   if (needSetup) h += '<section class="card lift">' + viewSetup() + '</section>';
@@ -540,6 +540,7 @@ document.addEventListener('click', function (e) {
   else if (a === 'pdel') { S.papers = S.papers.filter(function (p) { return String(p.id) !== v; }); save(); }
   else if (a === 'zadd') { var zt = U.todoText.trim(); if (zt) { S.todos.push({ id: Date.now(), t: zt, done: false, due: U.todoDue || '', tm: U.todoTm || '', rm: !!(U.todoRem && U.todoDue) }); U.todoText = ''; U.todoDue = ''; U.todoTm = ''; U.todoRem = false; save(); } }
   else if (a === 'zrem') U.todoRem = !U.todoRem;
+  else if (a === 'mzopen') { try { MZBot.open(); } catch (e) {} }
   else if (a === 'instd') { S.settings.instOff = true; save(); render(); }
   else if (a === 'inst') {
     if (INST.ev) {

@@ -255,6 +255,13 @@ html[dir="ltr"] .nav, html[dir="ltr"] .instbtns { direction: ltr; }
   .page > .card.sec.open { grid-column: span 2; }
   .today, .inst { max-width: none; }
   .nav { width: min(1036px, calc(100% - 64px)); }
-  .mz-fab { left: calc(max((100vw - 1100px) / 2, 24px) + 14px); right: auto; }
-  html[dir="ltr"] .mz-fab { left: auto; right: calc(max((100vw - 1100px) / 2, 24px) + 14px); }
+
+}
+
+/* ===== 1.2.6: زر المساعد على الشاشات الكبيرة: في الهامش بره المحتوى، ولو الهامش ضيق بيتحط في الهيدر ===== */
+.hdr-acts { display: flex; align-items: center; gap: 8px; }
+.hdr-mz { display: none; }
+@media (min-width: 900px) and (max-width: 1379px) {
+  .hdr-mz { display: inline-flex; align-items: center; }
+  .mz-fab { display: none; }
 }

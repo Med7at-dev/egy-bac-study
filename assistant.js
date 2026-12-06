@@ -470,5 +470,5 @@
     });
   }
   build();
-  window.MZBot = { find: find, ask: ask, items: MZ_KB };
+  window.MZBot = { find: find, ask: ask, items: MZ_KB, open: show };
 })();
