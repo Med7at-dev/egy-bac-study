@@ -7,6 +7,16 @@ var AR_DIGITS = /[\u0660-\u0669]/g;
 function i18nDigits(s) {
   return s.replace(AR_DIGITS, function (d) { return String(d.charCodeAt(0) - 0x0660); });
 }
+function i18nPart(tp) {
+  tp = tp.replace(/^[\s\u00b7\u2014]+|[\s\u00b7\u2014]+$/g, '');
+  if (!tp) return null;
+  var v = EN[tp];
+  if (v !== undefined) return v;
+  for (var j = 0; j < EN_RULES.length; j++) if (EN_RULES[j][0].test(tp)) return tp.replace(EN_RULES[j][0], EN_RULES[j][1]);
+  var m = tp.match(/^(.*\))$/);
+  if (m) { var inner = i18nPart(m[1].slice(0, -1).trim()); if (inner !== null) return inner + ')'; }
+  return null;
+}
 function i18nCore(core) {
   var v = EN[core];
   if (v !== undefined) return v;
@@ -16,13 +26,18 @@ function i18nCore(core) {
     for (var i = 0; i < parts.length; i++) {
       var p = parts[i], tp = p.trim();
       if (!tp || tp === '\u00b7' || tp === '\u2014' || tp === '(' || tp === ')' || tp === '\u2190' || tp === '\u2192') continue;
-      var q = EN[tp];
-      if (q !== undefined) { parts[i] = p.replace(tp, q); any = true; }
+      var q = i18nPart(tp);
+      if (q !== null) { parts[i] = p.replace(tp, q); any = true; }
     }
     if (any) return parts.join('');
   }
   for (var j = 0; j < EN_RULES.length; j++) {
-    if (EN_RULES[j][0].test(core)) return core.replace(EN_RULES[j][0], EN_RULES[j][1]);
+    if (EN_RULES[j][0].test(core)) {
+      return core.replace(EN_RULES[j][0], EN_RULES[j][1]).replace(/\u00ab([^\u00bb]+)\u00bb/g, function (m0, inner) {
+        var q = i18nPart(inner);
+        return q === null ? m0 : '\u201c' + q + '\u201d';
+      });
+    }
   }
   return null;
 }

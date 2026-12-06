@@ -911,6 +911,10 @@ EN = {
   "ذاكرت النهارده ": "Studied today ",
   "الباقي النهارده: ": "Left today: ",
   "أيام سلسلتك: ": "Your streak days: ",
+  "أيام وصلت فيها للهدف": "Days you hit your goal",
+  "السلسلة بتتحسب لما توصل للهدف. النهارده: ": "The streak counts when you reach your goal. Today: ",
+  "بحري": "Navy",
+  "أهلا، أنا مساعد مذاكرتي. اسألني تعمل إيه في البرنامج.": "Hi, I am the Mozakarty assistant. Ask me what you can do in the app.",
 };
 EN_RULES = [
   [/^(\d+) دقيقة$/, "$1 min"],
@@ -927,4 +931,17 @@ EN_RULES = [
   [/^باقي (\d+) يوم$/, "$1 days left"],
   [/^(\S+) من (\S+)$/, "$1 of $2"],
   [/^(\d+) · (.+)$/, "$1 · $2"],
+  [/^(.+): باقي (\d+) يوم$/, "$1: $2 days left"],
+  [/^(.+): النهارده$/, "$1: today"],
+  [/^باقي (\d+) يوم على (.+)$/, "$1 days left until $2"],
+  [/^باقي (\d+) يوم وتبقى «(.+)»\.$/, "$1 days left to reach «$2»."],
+  [/^(\d+) من (\d+) خلصوا$/, "$1 of $2 done"],
+  [/^(\d+) لسه من (\d+)$/, "$1 left of $2"],
+  [/^1 مادة النهارده$/, "1 subject today"],
+  [/^(\d+) مادة النهارده$/, "$1 subjects today"],
+  [/^(\d+) جاية$/, "$1 upcoming"],
+  [/(\d+)د(?![\u0600-\u06FF])/, "$1m"],
+  [/^السلسلة بتتحسب لما توصل للهدف\. النهارده: (\S+) من (\S+)$/, "The streak counts when you reach your goal. Today: $1 of $2"],
+  [/^(\d+) لسه محتاجة مراجعة$/, "$1 still needs review"],
+  [/^التاريخ \(Optional; today if left empty\)$/, "Date (optional; today if left empty)"],
 ];

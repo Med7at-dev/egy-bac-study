@@ -207,7 +207,8 @@ html[data-hc="on"] .note, html[data-hc="on"] small, html[data-hc="on"] .grow sma
 html[data-hc="on"][data-theme="dark"] .btn { color: #000; }
 
 /* ===== المساعد ===== */
-#app { padding-bottom: 150px; }
+/* 1.2.6: مساحة تحت آخر كارت عشان مايتغطاش من الشريط السفلي وزر المساعد */
+#app { padding-bottom: calc(190px + env(safe-area-inset-bottom)); }
 .mz-fab { position: fixed; left: 14px; bottom: 82px; z-index: 11; min-height: 44px; padding: 6px 18px; border-radius: 22px; border: 1px solid var(--copper2); background: var(--green); color: #f6ecdc; font-weight: 600; box-shadow: 0 8px 20px rgba(0,0,0,.28); }
 .mz-panel { position: fixed; z-index: 20; left: 8px; right: 8px; bottom: 8px; margin: 0 auto; max-width: 460px; height: min(580px, calc(100% - 16px)); display: flex; flex-direction: column; background: var(--bg); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 18px 50px rgba(0,0,0,.4); overflow: hidden; animation: inUp .25s ease both; outline: none; }
 .mz-panel[hidden], .mz-fab[hidden] { display: none; }
