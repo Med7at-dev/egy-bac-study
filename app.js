@@ -58,7 +58,7 @@ var INST = { ev: null, done: false, ios: false, standalone: false, help: false }
   try {
     INST.standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
     INST.ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); INST.ev = e; });
+    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); INST.ev = e; try { if (document.querySelector('.inst')) render(); } catch (e2) {} });
     window.addEventListener('appinstalled', function () { INST.done = true; try { render(); } catch (e2) {} });
   } catch (e) {}
 })();
