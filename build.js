@@ -50,19 +50,33 @@ fs.writeFileSync(path.join(packsDir, 'manifest.js'),
 let sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
 const imgs = fs.readdirSync(path.join(root, 'minlib', 'q'))
   .filter(f => /\.(png|jpe?g|webp|svg)$/i.test(f)).sort()
-  .map(f => "'./minlib/q/" + f + "'");
+  .map(f => './minlib/q/' + f);
+// FILES is generated whole, never patched: a half-edited array shipped a broken
+// service worker once (unquoted paths, then a doubled quote). Every entry is checked
+// against the disk, because addAll() rejects the whole install if one path 404s.
+const BASE = ['./', './index.html', './style.css', './core.js', './i18n.js', './en.js',
+  './library.js', './quiz.js', './packs/register.js', './packs/manifest.js', './packs/all.js',
+  './app.js', './assistant.js', './manifest.webmanifest',
+  './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
+const missing = BASE.filter(b => !fs.existsSync(path.join(root, b.replace(/^\.\//, ''))));
+if (missing.length) {
+  console.error('BUILD FAILED: sw.js FILES lists files that are not on disk:');
+  missing.forEach(m => console.error('  ' + m));
+  process.exit(1);
+}
+const merged = BASE.concat(imgs).map(f => "'" + f + "'");
 const filesRe = /(const FILES = \[)([\s\S]*?)(\];)/;
 if (!filesRe.test(sw)) { console.error('sw.js: FILES array not found'); process.exit(1); }
 const before = sw.match(filesRe)[2];
-const kept = before.split(',').map(s => s.trim()).filter(s => s && !/minlib\/q\//.test(s));
-const merged = kept.concat(REQUIRED.filter(r => !kept.includes(r))).concat(imgs);
 sw = sw.replace(filesRe, (_, a, __, c) => a + '\n  ' + merged.join(', ') + c);
 const cacheRe = /const CACHE = 'egy-bac-study-v(\d+)';/;
 const cm = sw.match(cacheRe);
 const nextCache = cm ? +cm[1] + 1 : 1;
 sw = sw.replace(cacheRe, "const CACHE = 'egy-bac-study-v" + nextCache + "';");
+try { new (require('vm').Script)(sw, { filename: 'sw.js' }); }
+catch (e) { console.error('BUILD FAILED: generated sw.js does not parse: ' + e.message); process.exit(1); }
 fs.writeFileSync(path.join(root, 'sw.js'), sw);
 
-const added = imgs.filter(i => !before.includes(i)).length;
+const added = imgs.filter(i => !before.includes("'" + i + "'")).length;
 console.log('packs: ' + files.length + (files.length ? ' (' + files.join(', ') + ')' : ''));
 console.log('sw.js FILES: ' + imgs.length + ' images (' + added + ' new), CACHE v' + nextCache);

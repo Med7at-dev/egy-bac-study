@@ -29,6 +29,20 @@ window.MZK_MANIFEST = [
   "bytes": 19542
  },
  {
+  "file": "eng-hw12.js",
+  "id": "eng-hw12",
+  "subject": "eng",
+  "week": 12,
+  "bytes": 18039
+ },
+ {
+  "file": "eng-hw13.js",
+  "id": "eng-hw13",
+  "subject": "eng",
+  "week": 13,
+  "bytes": 17980
+ },
+ {
   "file": "eng-hw2.js",
   "id": "eng-hw2",
   "subject": "eng",
