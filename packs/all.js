@@ -2452,7 +2452,7 @@
         kind: 'written',
         k: 'app',
         src: HW3,
-        ans: 'Egypt is one of the most important countries in the world for several reasons.\n\nFirst, it has a unique geographical position. It lies where Africa, Asia and Europe meet, and it controls the Suez Canal, one of the busiest shipping routes in the world. Ships travelling between Europe and Asia pass through the canal, so Egypt plays a big part in international trade.\n\nSecond, Egypt has a long history and a rich culture. The pyramids, the temples and the museums attract millions of tourists every year, and tourism brings foreign currency and creates jobs.\n\nThird, Egypt has a large population and a growing economy. It exports textiles, fruit and vegetables, and it is developing new projects in industry and technology. It also co-operates with African countries in trade, education and health.\n\nFinally, Egypt is a centre of education, medicine and art in the region, and many students come from other countries to study in its universities. Because of all these things, Egypt is an important country, and its role in the world will grow.\n\n(نموذج إجابة من نحو ١٩٠ كلمة. الموضوع مطبوع على الورقة كما هو مكتوب أعلاه.)',
+        ans: 'Egypt is one of the most important countries in the world for several reasons.\n\nFirst, it has a unique geographical position. It lies where Africa, Asia and Europe meet, and it controls the Suez Canal, one of the busiest shipping routes in the world. Ships travelling between Europe and Asia pass through the canal, so Egypt plays a big part in international trade.\n\nSecond, Egypt has a long history and a rich culture. The pyramids, the temples and the museums attract millions of tourists every year, and tourism brings foreign currency and creates jobs.\n\nThird, Egypt has a large population and a growing economy. It exports textiles, fruit and vegetables, and it is developing new projects in industry and technology. It also co-operates with African countries in trade, education and health.\n\nFinally, Egypt is a centre of education, medicine and art in the region, and many students come from other countries to study in its universities. Because of all these things, Egypt is an important country, and its role in the world will grow.\n\n(نموذج إجابة من ١٧٤ كلمة، والورقة تطلب نحو ١٨٠ كلمة. الموضوع مطبوع على الورقة كما هو مكتوب أعلاه.)',
         f: 'essay ~180 words: position and Suez Canal, history and tourism, exports and African co-operation, regional centre'
       },
 
@@ -2748,7 +2748,7 @@
         kind: 'written',
         k: 'app',
         src: HW10,
-        ans: 'نموذج مقال (نحو ١٨٠ كلمة):\n\nThe Importance of Eating Healthy Food\n\nWhat we put on our plate affects far more than our weight. Healthy food gives the body steady energy, so a student who eats a proper breakfast can follow a lesson instead of fighting sleep. It also builds strong bones and muscles, and it protects the heart and the brain over the years. Poor food works the other way: too much sugar and oil leads to weight gain, weak teeth and illnesses that cost a family a great deal of money and worry.\n\nEating well does not have to be expensive. Beans, eggs, vegetables, fruit and fresh bread cost less than packaged snacks and fizzy drinks, and water is the cheapest drink of all. The real difficulty is habit, so the change should start small: one home-cooked meal a day, a piece of fruit instead of sweets, and reading the labels before buying.\n\nFamilies, schools and the government all have a part to play. A country whose people eat well spends less on hospitals and gets more work and better study from them.\n\nملاحظة على البناء: مقدمة عن أثر الغذاء، ثم فوائد الغذاء الصحي وأضرار غيره، ثم تكلفته وحلول العادة، ثم دور الأسرة والمدرسة والدولة.',
+        ans: 'نموذج مقال (١٧٩ كلمة، والورقة تطلب نحو ١٨٠):\n\nThe Importance of Eating Healthy Food\n\nWhat we put on our plate affects far more than our weight. Healthy food gives the body steady energy, so a student who eats a proper breakfast can follow a lesson instead of fighting sleep. It also builds strong bones and muscles, and it protects the heart and the brain over the years. Poor food works the other way: too much sugar and oil leads to weight gain, weak teeth and illnesses that cost a family a great deal of money and worry.\n\nEating well does not have to be expensive. Beans, eggs, vegetables, fruit and fresh bread cost less than packaged snacks and fizzy drinks, and water is the cheapest drink of all. The real difficulty is habit, so the change should start small: one home-cooked meal a day, a piece of fruit instead of sweets, and reading the labels before buying.\n\nFamilies, schools and the government all have a part to play. A country whose people eat well spends less on hospitals and gets more work and better study from them.\n\nملاحظة على البناء: مقدمة عن أثر الغذاء، ثم فوائد الغذاء الصحي وأضرار غيره، ثم تكلفته وحلول العادة، ثم دور الأسرة والمدرسة والدولة.',
         f: 'essay: effect on body, cost, habits, shared responsibility'
       },
 
@@ -2832,7 +2832,7 @@
         kind: 'written',
         k: 'app',
         src: GB,
-        ans: 'الإجابة: No girl of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
+        ans: 'الإجابة: None of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
         f: 'superlative → No girl is as old as Sarah'
       },
 
@@ -4813,7 +4813,7 @@
         kind: 'written',
         k: 'app',
         src: HW5,
-        ans: 'نموذج مقال (نحو ١٨٠ كلمة):\n\nHow to Attract Tourists\n\nTourism is one of the most important sources of income for any country, and attracting visitors needs planning rather than luck. First, a country should make travelling easy. Good airports, clean trains and clear signs help tourists move without stress, and simple visa rules encourage them to come. Second, safety matters more than anything else. Visitors who feel secure walk in the streets at night and stay longer. Third, advertising should show what is special about the place: its history, its food, its beaches and its people. Short films on social media reach millions of people at a low cost, and happy visitors who share their photos are the best advertisement of all. Prices also count, so hotels and museums should offer fair prices for families. Finally, trained guides who speak foreign languages turn a good trip into an unforgettable one, because they explain what a visitor is looking at. A country that keeps its cities clean, treats tourists kindly and protects its monuments will always find people ready to visit it again.\n\nملاحظة على البناء: مقدمة تحدد الفكرة، ثم أفكار مرتبة (التسهيلات، الأمان، الدعاية، الأسعار، المرشدون)، ثم خاتمة تلخص. والورقة تطلب نحو ١٨٠ كلمة، وهذا النموذج في هذا الحدود.',
+        ans: 'نموذج مقال (١٧٧ كلمة، والورقة تطلب نحو ١٨٠):\n\nHow to Attract Tourists\n\nTourism is one of the most important sources of income for any country, and attracting visitors needs planning rather than luck. First, a country should make travelling easy. Good airports, clean trains and clear signs help tourists move without stress, and simple visa rules encourage them to come. Second, safety matters more than anything else. Visitors who feel secure walk in the streets at night and stay longer. Third, advertising should show what is special about the place: its history, its food, its beaches and its people. Short films on social media reach millions of people at a low cost, and happy visitors who share their photos are the best advertisement of all. Prices also count, so hotels and museums should offer fair prices for families. Finally, trained guides who speak foreign languages turn a good trip into an unforgettable one, because they explain what a visitor is looking at. A country that keeps its cities clean, treats tourists kindly and protects its monuments will always find people ready to visit it again.\n\nملاحظة على البناء: مقدمة تحدد الفكرة، ثم أفكار مرتبة (التسهيلات، الأمان، الدعاية، الأسعار، المرشدون)، ثم خاتمة تلخص. والورقة تطلب نحو ١٨٠ كلمة، وهذا النموذج في هذا الحدود.',
         f: 'essay: introduction + facilities, safety, advertising, prices, guides + conclusion'
       },
 
@@ -5794,7 +5794,7 @@
         kind: 'written',
         k: 'app',
         src: GA,
-        ans: 'نموذج مقال (نحو ١٨٠ كلمة):\n\nThe Importance of Eating Healthy Food\n\nFood is the fuel that keeps the body working, so what we eat decides how we feel and how well we think. A balanced diet gives the body what it cannot make itself: proteins to build muscle, vitamins and minerals to protect it from illness, and fibre to keep digestion healthy. People who eat well sleep better, concentrate longer and miss fewer days of school or work. Healthy food also protects against serious diseases such as diabetes and heart problems, which are expensive to treat and hard to live with. Eating well does not mean giving up taste. Fresh vegetables, fruit, fish, bread and water can make a satisfying meal, while sugary drinks and fried snacks should stay occasional. Good habits start early, so families and schools should teach children to cook simple meals and to read what is written on a packet. In short, healthy eating is cheaper than medicine, and it is the easiest way to look after the only body we have.\n\nملاحظة على البناء: مقدمة تحدد الفكرة، ثم فوائد الغذاء الصحي (الجسم والصحة والوقاية)، ثم كيف نأكل جيدًا دون حرمان، ثم الخاتمة.',
+        ans: 'نموذج مقال (١٧١ كلمة، والورقة تطلب نحو ١٨٠):\n\nThe Importance of Eating Healthy Food\n\nFood is the fuel that keeps the body working, so what we eat decides how we feel and how well we think. A balanced diet gives the body what it cannot make itself: proteins to build muscle, vitamins and minerals to protect it from illness, and fibre to keep digestion healthy. People who eat well sleep better, concentrate longer and miss fewer days of school or work. Healthy food also protects against serious diseases such as diabetes and heart problems, which are expensive to treat and hard to live with. Eating well does not mean giving up taste. Fresh vegetables, fruit, fish, bread and water can make a satisfying meal, while sugary drinks and fried snacks should stay occasional. Good habits start early, so families and schools should teach children to cook simple meals and to read what is written on a packet. In short, healthy eating is cheaper than medicine, and it is the easiest way to look after the only body we have.\n\nملاحظة على البناء: مقدمة تحدد الفكرة، ثم فوائد الغذاء الصحي (الجسم والصحة والوقاية)، ثم كيف نأكل جيدًا دون حرمان، ثم الخاتمة.',
         f: 'essay: balanced diet, health benefits, habits, conclusion'
       },
 
@@ -5804,7 +5804,7 @@
         kind: 'written',
         k: 'app',
         src: GB,
-        ans: 'نموذج مقال (نحو ١٨٠ كلمة):\n\nWorking Hard Leads to Success\n\nSuccess rarely arrives by luck. Behind almost every achievement there is a long period of work that nobody sees. Hard work builds skill, and skill builds confidence, because a person who practises every day learns faster than one who waits for a good idea. Effort also teaches patience, since progress is slow and full of setbacks. When a student revises regularly, or an athlete trains in the rain, the result is not only a better mark or a faster time: it is the habit of finishing what was started. Hard work attracts help as well. Teachers and employers notice the person who tries, and they open doors that stay closed to the lazy. Of course, work must have a direction, because effort spent on the wrong plan is wasted; that is why planning and asking for advice matter. But between two people with the same ability, the one who works harder will almost always succeed.\n\nملاحظة على البناء: فكرة واضحة في المقدمة، ثم مبررات (المهارة، الثقة، الصبر، الفرص)، ثم استدراك عن أهمية التخطيط، ثم خاتمة.',
+        ans: 'نموذج مقال (١٦٠ كلمة، والورقة تطلب نحو ١٨٠):\n\nWorking Hard Leads to Success\n\nSuccess rarely arrives by luck. Behind almost every achievement there is a long period of work that nobody sees. Hard work builds skill, and skill builds confidence, because a person who practises every day learns faster than one who waits for a good idea. Effort also teaches patience, since progress is slow and full of setbacks. When a student revises regularly, or an athlete trains in the rain, the result is not only a better mark or a faster time: it is the habit of finishing what was started. Hard work attracts help as well. Teachers and employers notice the person who tries, and they open doors that stay closed to the lazy. Of course, work must have a direction, because effort spent on the wrong plan is wasted; that is why planning and asking for advice matter. But between two people with the same ability, the one who works harder will almost always succeed.\n\nملاحظة على البناء: فكرة واضحة في المقدمة، ثم مبررات (المهارة، الثقة، الصبر، الفرص)، ثم استدراك عن أهمية التخطيط، ثم خاتمة.',
         f: 'essay: effort builds skill and habit, attracts help, needs a plan'
       },
 
@@ -5814,7 +5814,7 @@
         kind: 'written',
         k: 'app',
         src: GC,
-        ans: 'ملاحظة على الورقة: عنوان الموضوع مطبوع ناقصًا، فيظهر "Ways to protect Natural " ثم تُغلق علامة التنصيص دون كلمة تُتم المعنى (الأرجح "البيئة الطبيعية" أو "الموارد الطبيعية"). نُقل العنوان كما هو، وكُتب المقال على حماية البيئة الطبيعية، وهو ما تدل عليه الكلمات المطبوعة ووحدة Natural Disasters.\n\nنموذج مقال (نحو ١٨٠ كلمة):\n\nWays to Protect the Natural Environment\n\nNature gives us the air we breathe, the water we drink and the food we eat, yet we often treat it as if it were endless. Protecting it begins with small daily habits. We can use less water, switch off lights we do not need and carry a cloth bag instead of taking plastic ones that end up in rivers and in the sea. Trees should be planted and protected, because they clean the air and hold the soil in place when rain falls heavily. Waste must be sorted so that paper, glass and metal can be used again instead of being buried in the ground. Governments have a duty too: they should protect nature reserves, control the factories that pour smoke into the sky and punish those who cut forests illegally. Schools can teach children why the environment matters. None of this is difficult, but it needs everyone. If each of us does a little, the country keeps its beaches, its air and its farmland for the next generation.\n\nملاحظة على البناء: مقدمة عن فضل الطبيعة، ثم وسائل الحماية الفردية، ثم دور الحكومات والمدارس، ثم خاتمة.',
+        ans: 'ملاحظة على الورقة: عنوان الموضوع مطبوع ناقصًا، فيظهر "Ways to protect Natural " ثم تُغلق علامة التنصيص دون كلمة تُتم المعنى (الأرجح "البيئة الطبيعية" أو "الموارد الطبيعية"). نُقل العنوان كما هو، وكُتب المقال على حماية البيئة الطبيعية، وهو ما تدل عليه الكلمات المطبوعة ووحدة Natural Disasters.\n\nنموذج مقال (١٨٢ كلمة، والورقة تطلب نحو ١٨٠):\n\nWays to Protect the Natural Environment\n\nNature gives us the air we breathe, the water we drink and the food we eat, yet we often treat it as if it were endless. Protecting it begins with small daily habits. We can use less water, switch off lights we do not need and carry a cloth bag instead of taking plastic ones that end up in rivers and in the sea. Trees should be planted and protected, because they clean the air and hold the soil in place when rain falls heavily. Waste must be sorted so that paper, glass and metal can be used again instead of being buried in the ground. Governments have a duty too: they should protect nature reserves, control the factories that pour smoke into the sky and punish those who cut forests illegally. Schools can teach children why the environment matters. None of this is difficult, but it needs everyone. If each of us does a little, the country keeps its beaches, its air and its farmland for the next generation.\n\nملاحظة على البناء: مقدمة عن فضل الطبيعة، ثم وسائل الحماية الفردية، ثم دور الحكومات والمدارس، ثم خاتمة.',
         f: 'essay: daily habits, planting trees, sorting waste, government role'
       }
     ]
@@ -6174,524 +6174,838 @@
 })();
 
 /* ===== phys-hw1.js ===== */
-/* phys-hw1 — فيزياء الصف الثاني الثانوي، الترم الأول، الأسبوع الأول
-   المصدر: PDF الوزارة (الواجب المنزلي + التقييم الأسبوعي) — كل الإجابات والشرح من عمل التطبيق (k:'app').
-   صيغة الحزمة: MZK.register فقط، والسطر الأخير هو نداء التسجيل. */
 (function () {
-  MZK.register({
-    grade: '2',
-    subject: 'phys',
-    week: 1,
-    id: 'phys-hw1',
-    lesson: {
-        id: 'phys-hw1',
-        t: 'أوراق الأسبوع الأول (منزلي + أسبوعي)',
-        ch: 0,
-        pg: '1',
-        pdf: '1',
-        sub: 'الأداء المنزلي + التقييم الأسبوعي · PDF صفحات ٢ إلى ٧',
-        qs: [
-
-          /* ============ أولاً: اختر الإجابة الصحيحة — صفحة ٢ ============ */
-          {
-            q: 'من الكميات الفيزيائية المشتقة ..............',
-            o: ['كتلة إناء مملوء بالزيت', 'زمن دوران الأرض حول نفسها', 'المسافة بين القاهرة والمنيا', 'وزن فيل صغير'],
-            a: 3,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
-            w: 'الكميات الأساسية هي التي لا تُعرَّف بدلالة غيرها: الطول، الكتلة، الزمن، شدة التيار الكهربي، درجة الحرارة، شدة الإضاءة، كمية المادة. فالكتلة كمية أساسية، والزمن كمية أساسية، والمسافة طول والطول كمية أساسية. أما الوزن فهو قوة، والقوة كمية مشتقة لأنها تُعرَّف بدلالة الكتلة والعجلة: الوزن = الكتلة × عجلة الجذب، والعجلة نفسها مشتقة (المسافة ÷ مربع الزمن). إذن وزن فيل صغير كمية مشتقة.',
-            f: 'Weight is a force -> derived; mass, time, length are fundamental',
-            nx: ['غلط: الكتلة كمية أساسية، وكون الإناء مملوءاً بالزيت لا يغيّر ذلك.', 'غلط: الزمن كمية أساسية.', 'غلط: المسافة طول، والطول كمية أساسية.', '']
-          },
-          {
-            q: 'وحدة قياس الطول في نظام جاوس هي ..............',
-            o: ['القدم', 'الكيلومتر', 'المتر', 'السم'],
-            a: 3,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
-            w: 'نظام جاوس هو النظام الذي وحداته الأساسية السنتيمتر والجرام والثانية (CGS)، فوحدة الطول فيه هي السنتيمتر (السم). والمتر وحدة الطول في النظام الدولي (المتري)، والقدم وحدة الطول في النظام البريطاني، والكيلومتر مضاعف للمتر وليس الوحدة الأساسية للطول في أي من الأنظمة الثلاثة.',
-            f: 'Gaussian (CGS) length unit = centimetre',
-            nx: ['غلط: القدم وحدة الطول في النظام البريطاني.', 'غلط: الكيلومتر مضاعف للمتر، ووحدة الطول في النظام الدولي هي المتر.', 'غلط: المتر وحدة الطول في النظام الدولي/المتري لا في نظام جاوس.', '']
-          },
-          {
-            q: 'تستخدم القدمة ذات الورنية في قياس ..............',
-            o: ['الطول', 'الكتلة', 'السرعة', 'الزمن'],
-            a: 0,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
-            w: 'القدمة ذات الورنية أداة لقياس الأطوال الصغيرة بدقة تصل إلى 0.1 مم، وتقيس الطول الخارجي للأجسام والطول الداخلي والعمق. وهي لا تقيس الكتلة ولا السرعة ولا الزمن.',
-            f: 'Vernier calliper = length to 0.1 mm',
-            nx: ['', 'غلط: الكتلة تُقاس بالميزان.', 'غلط: السرعة تُحسب من المسافة والزمن، وليست مما تقيسه القدمة.', 'غلط: الزمن يُقاس بالساعة.']
-          },
-          {
-            q: 'إذا كانت السرعة (v) = المسافة (d) ÷ الزمن (t) ، فإن وحدة قياس السرعة في النظام البريطاني هي ..............',
-            o: ['متر/ث', 'سم/ث', 'متر/ساعة', 'قدم/ث'],
-            a: 3,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
-            w: 'النظام البريطاني وحداته الأساسية القدم والباوند والثانية، فوحدة السرعة فيه = المسافة بالقدم ÷ الزمن بالثانية = قدم/ث. أما متر/ث فهي وحدة السرعة في النظام الدولي، وسم/ث في نظام جاوس، ومتر/ساعة ليست وحدة أساسية في أي من الأنظمة الثلاثة لأنها تجمع وحدة الطول المتري مع الساعة.',
-            f: 'British system: foot, pound, second -> speed in ft/s',
-            nx: ['غلط: متر/ث وحدة السرعة في النظام الدولي.', 'غلط: سم/ث وحدة السرعة في نظام جاوس.', 'غلط: متر/ساعة تجمع المتر (وحدة متري) مع الساعة، وليست وحدة السرعة في النظام البريطاني.', '']
-          },
-          {
-            q: 'تقاس الزاوية المجسمة في النظام الدولى بوحدة ..............',
-            o: ['الراديان', 'الاسترديان', 'كلفن', 'أمبير'],
-            a: 1,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
-            w: 'وحدة الزاوية المجسمة في النظام الدولي هي الاسترديان، وهي الزاوية المجسمة التي رأسها مركز كرة وتقطع من سطحها مساحة تساوي مربع نصف قطرها. والراديان وحدة الزاوية المستوية لا المجسمة، والكلفن وحدة درجة الحرارة، والأمبير وحدة شدة التيار الكهربي.',
-            f: 'Solid angle SI unit = steradian; radian is for plane angle',
-            nx: ['غلط: الراديان وحدة الزاوية المستوية.', '', 'غلط: الكلفن وحدة درجة الحرارة الديناميكية.', 'غلط: الأمبير وحدة شدة التيار الكهربي.']
-          },
-          {
-            q: 'في الشكل التالي: استخدم طالب القدمة ذات الورنية لقياس قطر قرص معدني صغير، فإن قطر القرص حسب قراءة القدمة يساوي ..............',
-            o: ['27.4 cm', '24.7 mm', '27.4 mm', '24.7 cm'],
-            a: 2,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢ (الشكل في صفحة ٣)',
-            w: 'قراءة القدمة = قراءة التدريج الرئيسي + (رقم قسمة الورنية المنطبقة × دقة الجهاز). التدريج الرئيسي مدرج بالسنتيمتر من 0 إلى 6 بتقسيمات مليمترية، وصفر الورنية في الرسم يقع بين 2 سم و3 سم عند نحو 2.7 سم، فقراءة التدريج الرئيسي 27 مم. وتدريج الورنية من 0 إلى 10، والقسمة المنطبقة على إحدى علامات التدريج الرئيسي هي الرابعة، فيكون الجزء العشري 0.4 مم والقراءة 27.4 مم، أي 2.74 سم. أما 24.7 مم فتتطلب أن يقع صفر الورنية بين 2.4 و2.5 سم وهو ليس كذلك، و27.4 سم و24.7 سم أكبر من مدى التدريج الرئيسي كله (6 سم). ملاحظة على الشكل: الصورة المكبرة المرسومة بجانب القدمة غير متوافقة تماماً مع الرسم الكبير (صفر الورنية فيها يقع بعد 2.5 سم بقليل)، وتدريج الورنية مرسوم بعشر أقسام على 8 مم بدلاً من 9 مم المعتادة، فخانة العشر لا تُقرأ من الشكل بدقة تامة؛ ومع ذلك لا يوجد بين الاختيارات إلا 27.4 مم متوافق مع موضع صفر الورنية في الرسم الكبير ومع قطر القرص المرسوم (نحو 2.8 سم).',
-            f: 'Reading = main scale 27 mm + 4th vernier division 0.4 mm = 27.4 mm',
-            nx: ['غلط: 27.4 سم = 274 مم، وهذا أكبر من مدى التدريج الرئيسي كله (6 سم).', 'غلط: 24.7 مم تتطلب أن يقع صفر الورنية بين 2.4 و2.5 سم، وهو في الرسم عند نحو 2.7 سم.', '', 'غلط: 24.7 سم = 247 مم، وهذا أكبر من مدى التدريج الرئيسي.'],
-            img: 'minlib/q/phys-hw1-q6-vernier.png'
-          },
-          {
-            q: 'عند قياس كتلة خاتم ذهبي يفضل استخدام ..............',
-            o: ['الميزان الروماني', 'الميزان الرقمي', 'الساعة الرملية', 'المتر الشريطي'],
-            a: 1,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٣',
-            w: 'كتلة الخاتم الذهبي صغيرة وتحتاج قياساً دقيقاً، والميزان الرقمي هو الأنسب لأنه يعطي القراءة رقماً مباشراً بدقة عالية دون تقدير يدوي. أما الميزان الروماني (ذو الكفتين) فأقل دقة ويحتاج أوزاناً معيارية للمقارنة، والساعة الرملية تقيس الزمن، والمتر الشريطي يقيس الطول.',
-            f: 'Digital balance for a small precise mass',
-            nx: ['غلط: الميزان الروماني أقل دقة ويحتاج أوزاناً معيارية.', '', 'غلط: الساعة الرملية تقيس الزمن لا الكتلة.', 'غلط: المتر الشريطي يقيس الطول لا الكتلة.']
-          },
-
-          /* ============ ثانياً: الأسئلة المقالية — صفحة ٤ ============ */
-          {
-            q: 'أكمل الجدول التالي بما يناسبه من كميات فيزيائية أو وحدات قياس (الكمية الفيزيائية / نظام جاوس / النظام المتري / النظام البريطاني).',
-            kind: 'written',
-            k: 'app',
-            src: 'الأداء المنزلي (الأسئلة المقالية) — الأسبوع الأول · PDF صفحة ٤',
-            ans: 'إكمال الجدول كما هو مطبوع في الورقة (الأعمدة من اليمين إلى اليسار): الصف الأول: الكمية الفيزيائية = الزمن، نظام جاوس = الثانية، النظام المتري = الثانية، النظام البريطاني = الثانية. الصف الثاني: الكمية الفيزيائية = الكتلة، نظام جاوس = الجرام، النظام المتري = الكيلوجرام، النظام البريطاني = الباوند. الصف الثالث: الكمية الفيزيائية = الطول، نظام جاوس = السنتيمتر، النظام المتري = المتر، النظام البريطاني = القدم. والتعليل: الثانية هي وحدة الزمن في الأنظمة الثلاثة جميعاً، لذلك الصف الأول كله الثانية. والباوند في الصف الثاني هو وحدة الكتلة في النظام البريطاني، فيكون الباقي وحدات الكتلة في النظامين الآخرين: الجرام في نظام جاوس (سم-جم-ث) والكيلوجرام في النظام المتري. والمتر في الصف الثالث وحدة الطول في النظام المتري، فيكون السنتيمتر وحدة الطول في نظام جاوس والقدم في النظام البريطاني.',
-            f: 'Fill: time = second everywhere; mass = gram/kilogram/pound; length = cm/metre/foot',
-            img: 'minlib/q/phys-hw1-q8-table-fill.png'
-          },
-          {
-            q: 'قارن بين المتر العياري والكيلو جرام العياري والثانية (وجه المقارنة / التعريف / الكمية الفيزيائية).',
-            kind: 'written',
-            k: 'app',
-            src: 'الأداء المنزلي (الأسئلة المقالية) — الأسبوع الأول · PDF صفحة ٤',
-            ans: 'المتر العياري: قضيب من سبيكة البلاتين والإيريديوم محفوظ في المكتب الدولي للموازين والمقاييس في سيفر بفرنسا، والمسافة بين علامتين محفورتين عليه هي المتر العياري، والكمية الفيزيائية التي يقيسها هي الطول. الكيلوجرام العياري: أسطوانة من سبيكة البلاتين والإيريديوم محفوظة في المكتب الدولي نفسه، وكتلتها هي الكيلوجرام العياري، والكمية الفيزيائية هي الكتلة. الثانية: زمن عدد محدد من الذبذبات الصادرة من ذرة السيزيوم 133 (العدد في التعريف الدولي 9192631770 ذبذبة)، والكمية الفيزيائية هي الزمن. ملاحظة: الورقة تطبع الجدول فارغاً ولا تطبع نصوص التعريفات ولا عدد الذبذبات؛ هذه إجابة التطبيق من تعريفات الوحدات الأساسية.',
-            f: 'Metre = Pt-Ir bar distance; kilogram = Pt-Ir cylinder mass; second = Cs-133 vibrations',
-            img: 'minlib/q/phys-hw1-q9-table-compare.png'
-          },
-
-          /* ============ التقييم الأسبوعي (١) — مجموعة [أ] — صفحة ٥ ============ */
-          {
-            q: 'عند قياس كتلة خاتم ذهبي يفضل استخدام ..............',
-            o: ['الميزان الروماني', 'الميزان الرقمي', 'الساعة الرملية', 'المتر الشريطي'],
-            a: 1,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
-            w: 'الميزان الرقمي يعطي كتلة الخاتم قراءة رقمية مباشرة بدقة عالية تناسب كتلة صغيرة، ولا يحتاج إلى أوزان معيارية ولا إلى تقدير يدوي كما في الميزان الروماني. والساعة الرملية تقيس الزمن، والمتر الشريطي يقيس الطول.',
-            f: 'Digital balance for a small precise mass',
-            nx: ['غلط: الميزان الروماني أقل دقة ويحتاج أوزاناً معيارية.', '', 'غلط: الساعة الرملية تقيس الزمن لا الكتلة.', 'غلط: المتر الشريطي يقيس الطول لا الكتلة.']
-          },
-          {
-            q: 'أداة القياس المناسبة لقياس زمن السباحة للسباحين في المنافسات الرياضية ..............',
-            o: ['المتر الشريطي', 'ساعة الايقاف', 'الساعة الرملية', 'الميزان الرقمي'],
-            a: 1,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
-            w: 'زمن السباق فترة زمنية قصيرة تحتاج دقة عالية وبداية ونهاية محددتين، وساعة الإيقاف هي الأداة المعدة لذلك: تُشغَّل عند بداية السباق وتُوقف عند نهايته وتقرأ الزمن بدقة أجزاء من الثانية. والمتر الشريطي يقيس الطول، والساعة الرملية تقيس فترات تقريبية لا تصلح لمنافسة، والميزان الرقمي يقيس الكتلة.',
-            f: 'Stopwatch for race timing',
-            nx: ['غلط: المتر الشريطي يقيس الطول.', '', 'غلط: الساعة الرملية تقيس فترات زمنية تقريبية ولا تعطي زمن السباق بدقة.', 'غلط: الميزان الرقمي يقيس الكتلة.']
-          },
-          {
-            q: 'الجرام هو وحدة قياس الكتلة في النظام ..............',
-            o: ['الفرنسي', 'الدولي', 'البريطاني', 'المتري'],
-            a: 0,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
-            w: 'النظام الفرنسي (وهو نظام جاوس) وحداته الأساسية السنتيمتر والجرام والثانية، فوحدة الكتلة فيه هي الجرام. أما النظام الدولي فوحدته الكيلوجرام، والنظام البريطاني وحدته الباوند، والنظام المتري في جدول السؤال 8 من هذه الورقة وحدته الكيلوجرام (متر-كيلوجرام-ثانية). ملاحظة: الورقة تستخدم الأسماء الثلاثة (الفرنسي، جاوس، المتري) وتفصل بين جاوس والمتري في جدولها، وعلى هذا الفصل يكون الجرام للفرنسي والكيلوجرام للمتري.',
-            f: 'French/Gaussian system uses the gram',
-            nx: ['', 'غلط: وحدة الكتلة في النظام الدولي هي الكيلوجرام.', 'غلط: وحدة الكتلة في النظام البريطاني هي الباوند.', 'غلط: النظام المتري في جدول هذه الورقة وحدته الكيلوجرام لا الجرام.']
-          },
-          {
-            q: 'علل: لا تعتبر سرعة دوران الأرض حول نفسها من الكميات الفيزيائية الأساسية.',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
-            ans: 'لأن الكميات الأساسية هي التي لا تُعرَّف بدلالة غيرها، وسرعة دوران الأرض حول نفسها كمية مشتقة لأنها تُعرَّف بدلالة كميتين أساسيتين: المسافة التي تقطعها نقطة على سطح الأرض في دورة كاملة، والزمن الدوري للدورة، أي السرعة = المسافة ÷ الزمن. فكل كمية تُعرَّف بدلالة كميات أخرى (حاصل ضربها أو قسمة بعضها على بعض) تكون كمية مشتقة لا أساسية.',
-            f: 'Speed = distance/time, so it is derived, not fundamental'
-          },
-          {
-            q: 'أذكر بعض أدوات القياس المستخدمة في قياس كل من: الطول - الكتلة - الزمن.',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
-            ans: 'الطول: المتر الشريطي (الشريط المتري)، القدمة ذات الورنية، القدمة الميكرومترية (الميكرومتر). الكتلة: الميزان الروماني (ذو الكفتين)، الميزان الرقمي، الميزان الحساس. الزمن: الساعة العادية، ساعة الإيقاف، ساعة البندول، الساعة الذرية.',
-            f: 'Length: tape, vernier calliper, micrometer; mass: balances; time: clocks, stopwatch, atomic clock'
-          },
-
-          /* ============ التقييم الأسبوعي (١) — مجموعة [ب] — صفحة ٦ ============ */
-          {
-            q: 'الثانية هي وحدة قياس الزمن في النظام ..............',
-            o: ['الفرنسي', 'المتري', 'البريطاني', 'كل ما سبق'],
-            a: 3,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
-            w: 'الثانية هي وحدة الزمن في الأنظمة الثلاثة جميعاً: النظام الفرنسي (جاوس: سم-جم-ث)، والنظام المتري أو الدولي (م-كجم-ث)، والنظام البريطاني (قدم-باوند-ث). فكل واحد من الاختيارات الثلاثة الأولى صحيح، والإجابة الكاملة هي كل ما سبق.',
-            f: 'The second is the time unit in all three systems',
-            nx: ['غلط: الثانية ليست خاصة بالنظام الفرنسي وحده.', 'غلط: الثانية وحدة المتري أيضاً، لكن الإجابة ليست المتري وحده.', 'غلط: الثانية وحدة البريطاني أيضاً، لكن الإجابة ليست البريطاني وحده.', '']
-          },
-          {
-            q: 'الباوند هو وحدة قياس الكتلة في النظام ..............',
-            o: ['الفرنسي', 'الدولي', 'البريطاني', 'المتري'],
-            a: 2,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
-            w: 'النظام البريطاني وحداته الأساسية القدم والباوند والثانية، فوحدة الكتلة فيه هي الباوند. والجرام وحدة الكتلة في النظام الفرنسي (جاوس)، والكيلوجرام وحدة الكتلة في النظام الدولي والمتري.',
-            f: 'British mass unit = pound',
-            nx: ['غلط: وحدة الكتلة في النظام الفرنسي هي الجرام.', 'غلط: وحدة الكتلة في النظام الدولي هي الكيلوجرام.', '', 'غلط: وحدة الكتلة في النظام المتري هي الكيلوجرام.']
-          },
-          {
-            q: 'أدق ساعة تستخدم في قياس الزمن هي ..............',
-            o: ['الساعة الرملية', 'الساعة الذرية', 'ساعة البندول', 'ساعة الايقاف'],
-            a: 1,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
-            w: 'الساعة الذرية تعتمد على تردد ثابت لذبذبات ذرات السيزيوم لا يتأثر بالحرارة ولا بالضغط ولا بالرطوبة ولا بالجاذبية ولا بالبلى الميكانيكي، فتصل دقتها إلى جزء صغير جداً من الثانية، ولذلك اتُّخذت ذبذبات السيزيوم أساساً لتعريف الثانية. والساعة الرملية وساعة البندول وساعة الإيقاف كلها أقل دقة وتتأثر بالعوامل الخارجية.',
-            f: 'Atomic clock is the most accurate',
-            nx: ['غلط: الساعة الرملية تقيس فترات تقريبية وتعتمد على سقوط الرمل.', '', 'غلط: ساعة البندول تتأثر بالحرارة وطول البندول.', 'غلط: ساعة الإيقاف دقيقة في القياسات العادية لكنها أقل دقة من الذرية.']
-          },
-          {
-            q: 'ما وحدة قياس شدة التيار الكهربي وشدة الإضاءة في النظام الدولى للوحدات؟',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
-            ans: 'وحدة قياس شدة التيار الكهربي في النظام الدولي هي الأمبير (A)، ووحدة قياس شدة الإضاءة هي الكانديلا (cd)، وكلتاهما من الكميات الفيزيائية الأساسية في النظام الدولي للوحدات.',
-            f: 'Current: ampere (A); luminous intensity: candela (cd)'
-          },
-          {
-            q: 'إذا كانت الكمية الفيزيائية (X) = الكتلة (m) ÷ الزمن (t) ، استنتج وحدة قياس الكمية (X) في النظام الفرنسي.',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
-            ans: 'وحدة الكمية X تُستنتج بقسمة وحدة الكتلة على وحدة الزمن. وفي النظام الفرنسي (جاوس) وحدة الكتلة هي الجرام ووحدة الزمن هي الثانية، فتكون وحدة X = جرام/ثانية، وهي وحدة معدل تغير الكتلة مع الزمن.',
-            f: 'French system: gram/second'
-          },
-
-          /* ============ التقييم الأسبوعي (١) — مجموعة [ج] — صفحة ٧ ============ */
-          {
-            q: '.............. من الكميات الفيزيائية المشتقة',
-            o: ['كتلة إناء مملوء بالزيت', 'زمن دوران الأرض حول نفسها', 'المسافة بين القاهرة والمنيا', 'وزن فيل صغير'],
-            a: 3,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
-            w: 'الوزن قوة، والقوة كمية مشتقة لأنها تُعرَّف بدلالة الكتلة والعجلة: الوزن = الكتلة × عجلة الجذب، فوزن فيل صغير كمية مشتقة. أما الكتلة والزمن والمسافة فكميات أساسية (الكتلة، الزمن، الطول) ولا تُعرَّف بدلالة غيرها.',
-            f: 'Weight is a force -> derived',
-            nx: ['غلط: الكتلة كمية أساسية.', 'غلط: الزمن كمية أساسية.', 'غلط: المسافة طول، والطول كمية أساسية.', '']
-          },
-          {
-            q: 'وحدة قياس الطول في نظام جاوس هي ..............',
-            o: ['القدم', 'الكيلومتر', 'المتر', 'السم'],
-            a: 3,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
-            w: 'نظام جاوس هو النظام الذي وحداته السنتيمتر والجرام والثانية (CGS)، فوحدة الطول فيه السنتيمتر (السم). والقدم وحدة الطول في النظام البريطاني، والمتر وحدة الطول في النظام الدولي، والكيلومتر مضاعف للمتر.',
-            f: 'Gaussian (CGS) length unit = centimetre',
-            nx: ['غلط: القدم وحدة الطول في النظام البريطاني.', 'غلط: الكيلومتر مضاعف للمتر وليس وحدة نظام جاوس.', 'غلط: المتر وحدة الطول في النظام الدولي.', '']
-          },
-          {
-            q: 'تستخدم القدمة ذات الورنية في قياس ..............',
-            o: ['الطول', 'الكتلة', 'السرعة', 'الزمن'],
-            a: 0,
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
-            w: 'القدمة ذات الورنية تقيس الأطوال الصغيرة بدقة تصل إلى 0.1 مم، وتقيس الطول الخارجي والطول الداخلي والعمق. وهي لا تقيس الكتلة ولا السرعة ولا الزمن.',
-            f: 'Vernier calliper = length',
-            nx: ['', 'غلط: الكتلة تُقاس بالميزان.', 'غلط: السرعة تُحسب من المسافة والزمن ولا تُقاس بالقدمة.', 'غلط: الزمن يُقاس بالساعة.']
-          },
-          {
-            q: 'علل: تفضل الساعة الذرية في قياس الزمن.',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
-            ans: 'لأن الساعة الذرية تعتمد على تردد ثابت لذبذبات ذرات السيزيوم 133، وهذا التردد لا يتغير بتغير درجة الحرارة ولا الضغط ولا الرطوبة ولا الجاذبية ولا بالتآكل الميكانيكي، فتكون دقتها أعلى بكثير من الساعات الميكانيكية والرملية وساعة البندول التي تتأثر بهذه العوامل. ولهذه الدقة اتُّخذ عدد محدد من ذبذبات ذرة السيزيوم أساساً لتعريف الثانية في النظام الدولي.',
-            f: 'Cs-133 vibration frequency is invariant -> highest accuracy'
-          },
-          {
-            q: 'فسر عدم استخدام الزجاج بدلاً من سبيكة البلاتين والا يريديوم كوحدة عيارية لقياس الطول.',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
-            ans: 'لأن معامل التمدد الطولي للزجاج أكبر من معامل التمدد الطولي لسبيكة البلاتين والإيريديوم، فطول قضيب الزجاج يتغير تغيراً ملحوظاً بتغير درجة الحرارة، والوحدة العيارية يجب أن يكون طولها ثابتاً لا يتأثر بعوامل البيئة. أما سبيكة البلاتين والإيريديوم فمعامل تمددها صغير جداً، وهي صلبة لا تتآكل ولا تصدأ ولا تتأثر بالرطوبة، فتحفظ طولها ثابتاً لسنوات طويلة، ولهذا اختيرت وحدة عيارية للطول. (ملاحظة: الورقة تطبع الكلمة موصولة هكذا: الا يريديوم، والمقصود الإيريديوم.)',
-            f: 'Glass expands too much with temperature; Pt-Ir is stable'
-          }
-        ]
-      }
-  });
+  var lesson = {
+  "id": "phys-hw1",
+  "t": "أوراق الأسبوع الأول (منزلي + أسبوعي)",
+  "ch": 0,
+  "pg": "1",
+  "pdf": "1",
+  "sub": "الأداء المنزلي + التقييم الأسبوعي · PDF صفحات ٢ إلى ٧",
+  "qs": [
+    {
+      "q": "من الكميات الفيزيائية المشتقة ..............",
+      "o": [
+        "كتلة إناء مملوء بالزيت",
+        "المسافة بين القاهرة والمنيا",
+        "وزن فيل صغير",
+        "زمن دوران الأرض حول نفسها"
+      ],
+      "a": 2,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢",
+      "w": "الكميات الأساسية هي التي لا تُعرَّف بدلالة غيرها: الطول، الكتلة، الزمن، شدة التيار الكهربي، درجة الحرارة، شدة الإضاءة، كمية المادة. فالكتلة كمية أساسية، والزمن كمية أساسية، والمسافة طول والطول كمية أساسية. أما الوزن فهو قوة، والقوة كمية مشتقة لأنها تُعرَّف بدلالة الكتلة والعجلة: الوزن = الكتلة × عجلة الجذب، والعجلة نفسها مشتقة (المسافة ÷ مربع الزمن). إذن وزن فيل صغير كمية مشتقة.",
+      "f": "Weight is a force -> derived; mass, time, length are fundamental",
+      "nx": [
+        "غلط: الكتلة كمية أساسية، وكون الإناء مملوءاً بالزيت لا يغيّر ذلك.",
+        "غلط: المسافة طول، والطول كمية أساسية.",
+        "",
+        "غلط: الزمن كمية أساسية."
+      ]
+    },
+    {
+      "q": "وحدة قياس الطول في نظام جاوس هي ..............",
+      "o": [
+        "القدم",
+        "المتر",
+        "السم",
+        "الكيلومتر"
+      ],
+      "a": 2,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢",
+      "w": "نظام جاوس هو النظام الذي وحداته الأساسية السنتيمتر والجرام والثانية (CGS)، فوحدة الطول فيه هي السنتيمتر (السم). والمتر وحدة الطول في النظام الدولي (المتري)، والقدم وحدة الطول في النظام البريطاني، والكيلومتر مضاعف للمتر وليس الوحدة الأساسية للطول في أي من الأنظمة الثلاثة.",
+      "f": "Gaussian (CGS) length unit = centimetre",
+      "nx": [
+        "غلط: القدم وحدة الطول في النظام البريطاني.",
+        "غلط: المتر وحدة الطول في النظام الدولي/المتري لا في نظام جاوس.",
+        "",
+        "غلط: الكيلومتر مضاعف للمتر، ووحدة الطول في النظام الدولي هي المتر."
+      ]
+    },
+    {
+      "q": "تستخدم القدمة ذات الورنية في قياس ..............",
+      "o": [
+        "الطول",
+        "السرعة",
+        "الزمن",
+        "الكتلة"
+      ],
+      "a": 0,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢",
+      "w": "القدمة ذات الورنية أداة لقياس الأطوال الصغيرة بدقة تصل إلى 0.1 مم، وتقيس الطول الخارجي للأجسام والطول الداخلي والعمق. وهي لا تقيس الكتلة ولا السرعة ولا الزمن.",
+      "f": "Vernier calliper = length to 0.1 mm",
+      "nx": [
+        "",
+        "غلط: السرعة تُحسب من المسافة والزمن، وليست مما تقيسه القدمة.",
+        "غلط: الزمن يُقاس بالساعة.",
+        "غلط: الكتلة تُقاس بالميزان."
+      ]
+    },
+    {
+      "q": "إذا كانت السرعة (v) = المسافة (d) ÷ الزمن (t) ، فإن وحدة قياس السرعة في النظام البريطاني هي ..............",
+      "o": [
+        "متر/ث",
+        "متر/ساعة",
+        "قدم/ث",
+        "سم/ث"
+      ],
+      "a": 2,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢",
+      "w": "النظام البريطاني وحداته الأساسية القدم والباوند والثانية، فوحدة السرعة فيه = المسافة بالقدم ÷ الزمن بالثانية = قدم/ث. أما متر/ث فهي وحدة السرعة في النظام الدولي، وسم/ث في نظام جاوس، ومتر/ساعة ليست وحدة أساسية في أي من الأنظمة الثلاثة لأنها تجمع وحدة الطول المتري مع الساعة.",
+      "f": "British system: foot, pound, second -> speed in ft/s",
+      "nx": [
+        "غلط: متر/ث وحدة السرعة في النظام الدولي.",
+        "غلط: متر/ساعة تجمع المتر (وحدة متري) مع الساعة، وليست وحدة السرعة في النظام البريطاني.",
+        "",
+        "غلط: سم/ث وحدة السرعة في نظام جاوس."
+      ]
+    },
+    {
+      "q": "تقاس الزاوية المجسمة في النظام الدولى بوحدة ..............",
+      "o": [
+        "الراديان",
+        "كلفن",
+        "أمبير",
+        "الاسترديان"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢",
+      "w": "وحدة الزاوية المجسمة في النظام الدولي هي الاسترديان، وهي الزاوية المجسمة التي رأسها مركز كرة وتقطع من سطحها مساحة تساوي مربع نصف قطرها. والراديان وحدة الزاوية المستوية لا المجسمة، والكلفن وحدة درجة الحرارة، والأمبير وحدة شدة التيار الكهربي.",
+      "f": "Solid angle SI unit = steradian; radian is for plane angle",
+      "nx": [
+        "غلط: الراديان وحدة الزاوية المستوية.",
+        "غلط: الكلفن وحدة درجة الحرارة الديناميكية.",
+        "غلط: الأمبير وحدة شدة التيار الكهربي.",
+        ""
+      ]
+    },
+    {
+      "q": "في الشكل التالي: استخدم طالب القدمة ذات الورنية لقياس قطر قرص معدني صغير، فإن قطر القرص حسب قراءة القدمة يساوي ..............",
+      "o": [
+        "27.4 cm",
+        "27.4 mm",
+        "24.7 cm",
+        "24.7 mm"
+      ],
+      "a": 1,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢ (الشكل في صفحة ٣)",
+      "w": "قراءة القدمة = قراءة التدريج الرئيسي + (رقم قسمة الورنية المنطبقة × دقة الجهاز). التدريج الرئيسي مدرج بالسنتيمتر من 0 إلى 6 بتقسيمات مليمترية، وصفر الورنية في الرسم يقع بين 2 سم و3 سم عند نحو 2.7 سم، فقراءة التدريج الرئيسي 27 مم. وتدريج الورنية من 0 إلى 10، والقسمة المنطبقة على إحدى علامات التدريج الرئيسي هي الرابعة، فيكون الجزء العشري 0.4 مم والقراءة 27.4 مم، أي 2.74 سم. أما 24.7 مم فتتطلب أن يقع صفر الورنية بين 2.4 و2.5 سم وهو ليس كذلك، و27.4 سم و24.7 سم أكبر من مدى التدريج الرئيسي كله (6 سم). ملاحظة على الشكل: الصورة المكبرة المرسومة بجانب القدمة غير متوافقة تماماً مع الرسم الكبير (صفر الورنية فيها يقع بعد 2.5 سم بقليل)، وتدريج الورنية مرسوم بعشر أقسام على 8 مم بدلاً من 9 مم المعتادة، فخانة العشر لا تُقرأ من الشكل بدقة تامة؛ ومع ذلك لا يوجد بين الاختيارات إلا 27.4 مم متوافق مع موضع صفر الورنية في الرسم الكبير ومع قطر القرص المرسوم (نحو 2.8 سم).",
+      "f": "Reading = main scale 27 mm + 4th vernier division 0.4 mm = 27.4 mm",
+      "nx": [
+        "غلط: 27.4 سم = 274 مم، وهذا أكبر من مدى التدريج الرئيسي كله (6 سم).",
+        "",
+        "غلط: 24.7 سم = 247 مم، وهذا أكبر من مدى التدريج الرئيسي.",
+        "غلط: 24.7 مم تتطلب أن يقع صفر الورنية بين 2.4 و2.5 سم، وهو في الرسم عند نحو 2.7 سم."
+      ],
+      "img": "minlib/q/phys-hw1-q6-vernier.png"
+    },
+    {
+      "q": "عند قياس كتلة خاتم ذهبي يفضل استخدام ..............",
+      "o": [
+        "الميزان الروماني",
+        "الساعة الرملية",
+        "المتر الشريطي",
+        "الميزان الرقمي"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الأول · PDF صفحة ٣",
+      "w": "كتلة الخاتم الذهبي صغيرة وتحتاج قياساً دقيقاً، والميزان الرقمي هو الأنسب لأنه يعطي القراءة رقماً مباشراً بدقة عالية دون تقدير يدوي. أما الميزان الروماني (ذو الكفتين) فأقل دقة ويحتاج أوزاناً معيارية للمقارنة، والساعة الرملية تقيس الزمن، والمتر الشريطي يقيس الطول.",
+      "f": "Digital balance for a small precise mass",
+      "nx": [
+        "غلط: الميزان الروماني أقل دقة ويحتاج أوزاناً معيارية.",
+        "غلط: الساعة الرملية تقيس الزمن لا الكتلة.",
+        "غلط: المتر الشريطي يقيس الطول لا الكتلة.",
+        ""
+      ]
+    },
+    {
+      "q": "أكمل الجدول التالي بما يناسبه من كميات فيزيائية أو وحدات قياس (الكمية الفيزيائية / نظام جاوس / النظام المتري / النظام البريطاني).",
+      "kind": "written",
+      "k": "app",
+      "src": "الأداء المنزلي (الأسئلة المقالية) — الأسبوع الأول · PDF صفحة ٤",
+      "ans": "إكمال الجدول كما هو مطبوع في الورقة (الأعمدة من اليمين إلى اليسار): الصف الأول: الكمية الفيزيائية = الزمن، نظام جاوس = الثانية، النظام المتري = الثانية، النظام البريطاني = الثانية. الصف الثاني: الكمية الفيزيائية = الكتلة، نظام جاوس = الجرام، النظام المتري = الكيلوجرام، النظام البريطاني = الباوند. الصف الثالث: الكمية الفيزيائية = الطول، نظام جاوس = السنتيمتر، النظام المتري = المتر، النظام البريطاني = القدم. والتعليل: الثانية هي وحدة الزمن في الأنظمة الثلاثة جميعاً، لذلك الصف الأول كله الثانية. والباوند في الصف الثاني هو وحدة الكتلة في النظام البريطاني، فيكون الباقي وحدات الكتلة في النظامين الآخرين: الجرام في نظام جاوس (سم-جم-ث) والكيلوجرام في النظام المتري. والمتر في الصف الثالث وحدة الطول في النظام المتري، فيكون السنتيمتر وحدة الطول في نظام جاوس والقدم في النظام البريطاني.",
+      "f": "Fill: time = second everywhere; mass = gram/kilogram/pound; length = cm/metre/foot",
+      "img": "minlib/q/phys-hw1-q8-table-fill.png"
+    },
+    {
+      "q": "قارن بين المتر العياري والكيلو جرام العياري والثانية (وجه المقارنة / التعريف / الكمية الفيزيائية).",
+      "kind": "written",
+      "k": "app",
+      "src": "الأداء المنزلي (الأسئلة المقالية) — الأسبوع الأول · PDF صفحة ٤",
+      "ans": "المتر العياري: قضيب من سبيكة البلاتين والإيريديوم محفوظ في المكتب الدولي للموازين والمقاييس في سيفر بفرنسا، والمسافة بين علامتين محفورتين عليه هي المتر العياري، والكمية الفيزيائية التي يقيسها هي الطول. الكيلوجرام العياري: أسطوانة من سبيكة البلاتين والإيريديوم محفوظة في المكتب الدولي نفسه، وكتلتها هي الكيلوجرام العياري، والكمية الفيزيائية هي الكتلة. الثانية: زمن عدد محدد من الذبذبات الصادرة من ذرة السيزيوم 133 (العدد في التعريف الدولي 9192631770 ذبذبة)، والكمية الفيزيائية هي الزمن. ملاحظة: الورقة تطبع الجدول فارغاً ولا تطبع نصوص التعريفات ولا عدد الذبذبات؛ هذه إجابة التطبيق من تعريفات الوحدات الأساسية.",
+      "f": "Metre = Pt-Ir bar distance; kilogram = Pt-Ir cylinder mass; second = Cs-133 vibrations",
+      "img": "minlib/q/phys-hw1-q9-table-compare.png"
+    },
+    {
+      "q": "عند قياس كتلة خاتم ذهبي يفضل استخدام ..............",
+      "o": [
+        "الميزان الروماني",
+        "الساعة الرملية",
+        "المتر الشريطي",
+        "الميزان الرقمي"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥",
+      "w": "الميزان الرقمي يعطي كتلة الخاتم قراءة رقمية مباشرة بدقة عالية تناسب كتلة صغيرة، ولا يحتاج إلى أوزان معيارية ولا إلى تقدير يدوي كما في الميزان الروماني. والساعة الرملية تقيس الزمن، والمتر الشريطي يقيس الطول.",
+      "f": "Digital balance for a small precise mass",
+      "nx": [
+        "غلط: الميزان الروماني أقل دقة ويحتاج أوزاناً معيارية.",
+        "غلط: الساعة الرملية تقيس الزمن لا الكتلة.",
+        "غلط: المتر الشريطي يقيس الطول لا الكتلة.",
+        ""
+      ]
+    },
+    {
+      "q": "أداة القياس المناسبة لقياس زمن السباحة للسباحين في المنافسات الرياضية ..............",
+      "o": [
+        "المتر الشريطي",
+        "الساعة الرملية",
+        "الميزان الرقمي",
+        "ساعة الايقاف"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥",
+      "w": "زمن السباق فترة زمنية قصيرة تحتاج دقة عالية وبداية ونهاية محددتين، وساعة الإيقاف هي الأداة المعدة لذلك: تُشغَّل عند بداية السباق وتُوقف عند نهايته وتقرأ الزمن بدقة أجزاء من الثانية. والمتر الشريطي يقيس الطول، والساعة الرملية تقيس فترات تقريبية لا تصلح لمنافسة، والميزان الرقمي يقيس الكتلة.",
+      "f": "Stopwatch for race timing",
+      "nx": [
+        "غلط: المتر الشريطي يقيس الطول.",
+        "غلط: الساعة الرملية تقيس فترات زمنية تقريبية ولا تعطي زمن السباق بدقة.",
+        "غلط: الميزان الرقمي يقيس الكتلة.",
+        ""
+      ]
+    },
+    {
+      "q": "الجرام هو وحدة قياس الكتلة في النظام ..............",
+      "o": [
+        "الفرنسي",
+        "البريطاني",
+        "المتري",
+        "الدولي"
+      ],
+      "a": 0,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥",
+      "w": "النظام الفرنسي (وهو نظام جاوس) وحداته الأساسية السنتيمتر والجرام والثانية، فوحدة الكتلة فيه هي الجرام. أما النظام الدولي فوحدته الكيلوجرام، والنظام البريطاني وحدته الباوند، والنظام المتري في جدول السؤال 8 من هذه الورقة وحدته الكيلوجرام (متر-كيلوجرام-ثانية). ملاحظة: الورقة تستخدم الأسماء الثلاثة (الفرنسي، جاوس، المتري) وتفصل بين جاوس والمتري في جدولها، وعلى هذا الفصل يكون الجرام للفرنسي والكيلوجرام للمتري.",
+      "f": "French/Gaussian system uses the gram",
+      "nx": [
+        "",
+        "غلط: وحدة الكتلة في النظام البريطاني هي الباوند.",
+        "غلط: النظام المتري في جدول هذه الورقة وحدته الكيلوجرام لا الجرام.",
+        "غلط: وحدة الكتلة في النظام الدولي هي الكيلوجرام."
+      ]
+    },
+    {
+      "q": "علل: لا تعتبر سرعة دوران الأرض حول نفسها من الكميات الفيزيائية الأساسية.",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥",
+      "ans": "لأن الكميات الأساسية هي التي لا تُعرَّف بدلالة غيرها، وسرعة دوران الأرض حول نفسها كمية مشتقة لأنها تُعرَّف بدلالة كميتين أساسيتين: المسافة التي تقطعها نقطة على سطح الأرض في دورة كاملة، والزمن الدوري للدورة، أي السرعة = المسافة ÷ الزمن. فكل كمية تُعرَّف بدلالة كميات أخرى (حاصل ضربها أو قسمة بعضها على بعض) تكون كمية مشتقة لا أساسية.",
+      "f": "Speed = distance/time, so it is derived, not fundamental"
+    },
+    {
+      "q": "أذكر بعض أدوات القياس المستخدمة في قياس كل من: الطول - الكتلة - الزمن.",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥",
+      "ans": "الطول: المتر الشريطي (الشريط المتري)، القدمة ذات الورنية، القدمة الميكرومترية (الميكرومتر). الكتلة: الميزان الروماني (ذو الكفتين)، الميزان الرقمي، الميزان الحساس. الزمن: الساعة العادية، ساعة الإيقاف، ساعة البندول، الساعة الذرية.",
+      "f": "Length: tape, vernier calliper, micrometer; mass: balances; time: clocks, stopwatch, atomic clock"
+    },
+    {
+      "q": "الثانية هي وحدة قياس الزمن في النظام ..............",
+      "o": [
+        "الفرنسي",
+        "البريطاني",
+        "كل ما سبق",
+        "المتري"
+      ],
+      "a": 2,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦",
+      "w": "الثانية هي وحدة الزمن في الأنظمة الثلاثة جميعاً: النظام الفرنسي (جاوس: سم-جم-ث)، والنظام المتري أو الدولي (م-كجم-ث)، والنظام البريطاني (قدم-باوند-ث). فكل واحد من الاختيارات الثلاثة الأولى صحيح، والإجابة الكاملة هي كل ما سبق.",
+      "f": "The second is the time unit in all three systems",
+      "nx": [
+        "غلط: الثانية ليست خاصة بالنظام الفرنسي وحده.",
+        "غلط: الثانية وحدة البريطاني أيضاً، لكن الإجابة ليست البريطاني وحده.",
+        "",
+        "غلط: الثانية وحدة المتري أيضاً، لكن الإجابة ليست المتري وحده."
+      ]
+    },
+    {
+      "q": "الباوند هو وحدة قياس الكتلة في النظام ..............",
+      "o": [
+        "الفرنسي",
+        "البريطاني",
+        "المتري",
+        "الدولي"
+      ],
+      "a": 1,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦",
+      "w": "النظام البريطاني وحداته الأساسية القدم والباوند والثانية، فوحدة الكتلة فيه هي الباوند. والجرام وحدة الكتلة في النظام الفرنسي (جاوس)، والكيلوجرام وحدة الكتلة في النظام الدولي والمتري.",
+      "f": "British mass unit = pound",
+      "nx": [
+        "غلط: وحدة الكتلة في النظام الفرنسي هي الجرام.",
+        "",
+        "غلط: وحدة الكتلة في النظام المتري هي الكيلوجرام.",
+        "غلط: وحدة الكتلة في النظام الدولي هي الكيلوجرام."
+      ]
+    },
+    {
+      "q": "أدق ساعة تستخدم في قياس الزمن هي ..............",
+      "o": [
+        "الساعة الرملية",
+        "ساعة البندول",
+        "ساعة الايقاف",
+        "الساعة الذرية"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦",
+      "w": "الساعة الذرية تعتمد على تردد ثابت لذبذبات ذرات السيزيوم لا يتأثر بالحرارة ولا بالضغط ولا بالرطوبة ولا بالجاذبية ولا بالبلى الميكانيكي، فتصل دقتها إلى جزء صغير جداً من الثانية، ولذلك اتُّخذت ذبذبات السيزيوم أساساً لتعريف الثانية. والساعة الرملية وساعة البندول وساعة الإيقاف كلها أقل دقة وتتأثر بالعوامل الخارجية.",
+      "f": "Atomic clock is the most accurate",
+      "nx": [
+        "غلط: الساعة الرملية تقيس فترات تقريبية وتعتمد على سقوط الرمل.",
+        "غلط: ساعة البندول تتأثر بالحرارة وطول البندول.",
+        "غلط: ساعة الإيقاف دقيقة في القياسات العادية لكنها أقل دقة من الذرية.",
+        ""
+      ]
+    },
+    {
+      "q": "ما وحدة قياس شدة التيار الكهربي وشدة الإضاءة في النظام الدولى للوحدات؟",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦",
+      "ans": "وحدة قياس شدة التيار الكهربي في النظام الدولي هي الأمبير (A)، ووحدة قياس شدة الإضاءة هي الكانديلا (cd)، وكلتاهما من الكميات الفيزيائية الأساسية في النظام الدولي للوحدات.",
+      "f": "Current: ampere (A); luminous intensity: candela (cd)"
+    },
+    {
+      "q": "إذا كانت الكمية الفيزيائية (X) = الكتلة (m) ÷ الزمن (t) ، استنتج وحدة قياس الكمية (X) في النظام الفرنسي.",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦",
+      "ans": "وحدة الكمية X تُستنتج بقسمة وحدة الكتلة على وحدة الزمن. وفي النظام الفرنسي (جاوس) وحدة الكتلة هي الجرام ووحدة الزمن هي الثانية، فتكون وحدة X = جرام/ثانية، وهي وحدة معدل تغير الكتلة مع الزمن.",
+      "f": "French system: gram/second"
+    },
+    {
+      "q": ".............. من الكميات الفيزيائية المشتقة",
+      "o": [
+        "كتلة إناء مملوء بالزيت",
+        "المسافة بين القاهرة والمنيا",
+        "وزن فيل صغير",
+        "زمن دوران الأرض حول نفسها"
+      ],
+      "a": 2,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧",
+      "w": "الوزن قوة، والقوة كمية مشتقة لأنها تُعرَّف بدلالة الكتلة والعجلة: الوزن = الكتلة × عجلة الجذب، فوزن فيل صغير كمية مشتقة. أما الكتلة والزمن والمسافة فكميات أساسية (الكتلة، الزمن، الطول) ولا تُعرَّف بدلالة غيرها.",
+      "f": "Weight is a force -> derived",
+      "nx": [
+        "غلط: الكتلة كمية أساسية.",
+        "غلط: المسافة طول، والطول كمية أساسية.",
+        "",
+        "غلط: الزمن كمية أساسية."
+      ]
+    },
+    {
+      "q": "وحدة قياس الطول في نظام جاوس هي ..............",
+      "o": [
+        "القدم",
+        "المتر",
+        "السم",
+        "الكيلومتر"
+      ],
+      "a": 2,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧",
+      "w": "نظام جاوس هو النظام الذي وحداته السنتيمتر والجرام والثانية (CGS)، فوحدة الطول فيه السنتيمتر (السم). والقدم وحدة الطول في النظام البريطاني، والمتر وحدة الطول في النظام الدولي، والكيلومتر مضاعف للمتر.",
+      "f": "Gaussian (CGS) length unit = centimetre",
+      "nx": [
+        "غلط: القدم وحدة الطول في النظام البريطاني.",
+        "غلط: المتر وحدة الطول في النظام الدولي.",
+        "",
+        "غلط: الكيلومتر مضاعف للمتر وليس وحدة نظام جاوس."
+      ]
+    },
+    {
+      "q": "تستخدم القدمة ذات الورنية في قياس ..............",
+      "o": [
+        "الطول",
+        "السرعة",
+        "الزمن",
+        "الكتلة"
+      ],
+      "a": 0,
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧",
+      "w": "القدمة ذات الورنية تقيس الأطوال الصغيرة بدقة تصل إلى 0.1 مم، وتقيس الطول الخارجي والطول الداخلي والعمق. وهي لا تقيس الكتلة ولا السرعة ولا الزمن.",
+      "f": "Vernier calliper = length",
+      "nx": [
+        "",
+        "غلط: السرعة تُحسب من المسافة والزمن ولا تُقاس بالقدمة.",
+        "غلط: الزمن يُقاس بالساعة.",
+        "غلط: الكتلة تُقاس بالميزان."
+      ]
+    },
+    {
+      "q": "علل: تفضل الساعة الذرية في قياس الزمن.",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧",
+      "ans": "لأن الساعة الذرية تعتمد على تردد ثابت لذبذبات ذرات السيزيوم 133، وهذا التردد لا يتغير بتغير درجة الحرارة ولا الضغط ولا الرطوبة ولا الجاذبية ولا بالتآكل الميكانيكي، فتكون دقتها أعلى بكثير من الساعات الميكانيكية والرملية وساعة البندول التي تتأثر بهذه العوامل. ولهذه الدقة اتُّخذ عدد محدد من ذبذبات ذرة السيزيوم أساساً لتعريف الثانية في النظام الدولي.",
+      "f": "Cs-133 vibration frequency is invariant -> highest accuracy"
+    },
+    {
+      "q": "فسر عدم استخدام الزجاج بدلاً من سبيكة البلاتين والا يريديوم كوحدة عيارية لقياس الطول.",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧",
+      "ans": "لأن معامل التمدد الطولي للزجاج أكبر من معامل التمدد الطولي لسبيكة البلاتين والإيريديوم، فطول قضيب الزجاج يتغير تغيراً ملحوظاً بتغير درجة الحرارة، والوحدة العيارية يجب أن يكون طولها ثابتاً لا يتأثر بعوامل البيئة. أما سبيكة البلاتين والإيريديوم فمعامل تمددها صغير جداً، وهي صلبة لا تتآكل ولا تصدأ ولا تتأثر بالرطوبة، فتحفظ طولها ثابتاً لسنوات طويلة، ولهذا اختيرت وحدة عيارية للطول. (ملاحظة: الورقة تطبع الكلمة موصولة هكذا: الا يريديوم، والمقصود الإيريديوم.)",
+      "f": "Glass expands too much with temperature; Pt-Ir is stable"
+    }
+  ]
+};
+  MZK.register({ grade: '2', subject: 'phys', week: 1, id: 'phys-hw1', lesson: lesson });
 })();
 
 /* ===== phys-hw2.js ===== */
-/* phys-hw2 — فيزياء الصف الثاني الثانوي، الترم الأول، الأسبوع الثاني
-   المصدر: PDF الوزارة (الواجب المنزلي + التقييم الأسبوعي) — كل الإجابات والشرح من عمل التطبيق (k:'app').
-   صيغة الحزمة: MZK.register فقط، والسطر الأخير هو نداء التسجيل. */
 (function () {
-  MZK.register({
-    grade: '2',
-    subject: 'phys',
-    week: 2,
-    id: 'phys-hw2',
-    lesson: {
-        id: 'phys-hw2',
-        t: 'أوراق الأسبوع الثاني (منزلي + أسبوعي)',
-        ch: 0,
-        pg: '2',
-        pdf: '2',
-        sub: 'الأداء المنزلي + التقييم الأسبوعي (٢) · PDF صفحات ٢ إلى ٧',
-        qs: [
-
-          /* ============ أولاً: اختر الإجابة الصحيحة — الواجب المنزلي، صفحة ٢ ============ */
-          {
-            q: 'أي مما يلي يعبّر تعبيرًا صحيحًا عن مفهوم صيغة الأبعاد؟',
-            o: ['العلاقة بين القيم العددية للكميات الفيزيائية', 'التعبير عن الكمية الفيزيائية بدلالة الكميات الأساسية', 'التعبير عن الكمية الفيزيائية بوحدات النظام الدولي فقط', 'العلاقة الرياضية بين الكميات المشتقة'],
-            a: 1,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢',
-            w: 'صيغة الأبعاد هي التعبير عن الكمية الفيزيائية بدلالة الكميات الأساسية (الكتلة M والطول L والزمن T) برموز مرفوعة لأسس، مثل صيغة أبعاد السرعة L.T⁻¹. وهي ليست علاقة بين القيم العددية، ولا تتقيد بوحدات النظام الدولي، ولا تعني العلاقة الرياضية بين كميات مشتقة.',
-            f: 'Dimensional formula = quantity expressed in terms of the base quantities',
-            nx: ['غلط: العلاقة بين القيم العددية للكميات ليست صيغة أبعاد.', '', 'غلط: صيغة الأبعاد واحدة في كل الأنظمة ولا تتقيد بوحدات النظام الدولي.', 'غلط: العلاقة الرياضية بين كميات مشتقة تعبير عن قانون فيزيائي لا عن صيغة أبعاد.']
-          },
-          {
-            q: 'وحدة قياس الكمية الفيزيائية التي أبعادها M⁰.L.T⁻² هي ..............',
-            o: ['m/s', 'kg.m/s²', 'm.s²', 'm/s²'],
-            a: 3,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢',
-            w: 'الصيغة M⁰.L.T⁻² تعني أن الكمية لا تعتمد على الكتلة (أس صفر) وتعتمد على الطول بالأس واحد وعلى الزمن بالأس سالب اثنين، وهي أبعاد العجلة: العجلة = تغير السرعة ÷ الزمن = (L.T⁻¹) ÷ T = L.T⁻². ووحدة العجلة في النظام الدولي m/s². أما m/s فوحدة سرعة أبعادها L.T⁻¹، وkg.m/s² وحدة قوة أبعادها M.L.T⁻²، وm.s² ليست وحدة عجلة.',
-            f: 'M⁰LT⁻² = acceleration → m/s²',
-            nx: ['غلط: m/s وحدة سرعة أبعادها L.T⁻¹.', 'غلط: kg.m/s² وحدة قوة (نيوتن) أبعادها M.L.T⁻².', 'غلط: m.s² ليست وحدة عجلة ولا تعطي أبعاد L.T⁻².', '']
-          },
-          {
-            q: 'إذا كانت صيغة أبعاد الكمية A هي M.L.T⁻²، وصيغة أبعاد الكمية B هي M.L.T⁻²، فإن صيغة أبعاد الكمية A - B هي ..............',
-            o: ['M⁰.L⁰.T⁰', 'M.L.T⁻²', 'M.L.T⁴', 'M.L.T'],
-            a: 1,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢',
-            w: 'الطرح A - B لا يصح إلا بين كميتين لهما صيغة الأبعاد نفسها، والناتج يبقى بالصيغة نفسها: M.L.T⁻²، لأن الطرح يغير القيمة العددية لا نوع الكمية. ملاحظة على الورقة: العلامة المطبوعة بين A و B هي علامة طرح (A - B) وليست علامة قسمة؛ ولو كانت قسمة لكانت صيغة الأبعاد M⁰.L⁰.T⁰ لأن الكميتين لهما الصيغة نفسها. وعلى ما هو مطبوع تكون الإجابة M.L.T⁻².',
-            f: 'A - B keeps the dimensions of A and B: M.L.T⁻²',
-            nx: ['غلط: M⁰.L⁰.T⁰ هي صيغة أبعاد النسبة A ÷ B لا الطرح.', '', 'غلط: M.L.T⁴ لا تنتج عن طرح كميتين لهما الصيغة نفسها.', 'غلط: M.L.T ينقصها أس الزمن الصحيح (-2).']
-          },
-          {
-            q: 'إذا علمت أن صيغة أبعاد الكمية الفيزيائية A هي L.T⁻¹، وأبعاد الكمية الفيزيائية B هي T⁻¹، فإن صيغة أبعاد الكمية A × B هي ..............',
-            o: ['L.T⁻¹', 'T⁻²', 'L.T⁰', 'L.T⁻²'],
-            a: 3,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢',
-            w: 'عند ضرب كميتين تُجمع أسس الأبعاد: (L.T⁻¹) × (T⁻¹) = L.T⁻²، أي أن حاصل الضرب له أبعاد عجلة. والتحقق: سرعة (L.T⁻¹) مضروبة في تردد (T⁻¹) تعطي L.T⁻².',
-            f: '(L.T⁻¹)(T⁻¹) = L.T⁻²',
-            nx: ['غلط: L.T⁻¹ هي أبعاد A نفسها.', 'غلط: T⁻² ليس فيها الطول.', 'غلط: L.T⁰ تنتج عن قسمة A ÷ B لا عن الضرب.', '']
-          },
-          {
-            q: 'ثلاث كميات فيزيائية X، Y، Z صيغة أبعاد كل منها على الترتيب: M.L.T⁻¹ ، M.L.T⁻² ، T. فأي العلاقات الآتية يمكن أن تكون صحيحة؟',
-            o: ['Z = X Y', 'Z = X ÷ Y', 'Z = Y² ÷ X', 'Z = Y ÷ X'],
-            a: 1,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣',
-            w: 'المطلوب علاقة تعطي للكمية Z أبعاد T. بقسمة أبعاد X على أبعاد Y: (M.L.T⁻¹) ÷ (M.L.T⁻²) = T، وهي أبعاد Z بالضبط. أما X × Y فيعطي M².L².T⁻³، وY² ÷ X يعطي M.L.T⁻³، وY ÷ X يعطي T⁻¹، ولا يوافق أياً منها أبعاد Z.',
-            f: 'X/Y = MLT⁻¹ / MLT⁻² = T = Z',
-            nx: ['غلط: X × Y = M².L².T⁻³ وليست T.', '', 'غلط: Y² ÷ X = M.L.T⁻³ وليست T.', 'غلط: Y ÷ X = T⁻¹ وليست T.'],
-            img: 'minlib/q/phys-hw2-q5-relations.png'
-          },
-          {
-            q: 'إذا علمت أن الطول الموجي للضوء الأحمر هو 0.7 µm فإن الطول الموجي له بوحدة الملليمتر يساوي ..............',
-            o: ['7×10⁻³ mm', '7×10⁻⁴ mm', '7×10⁻⁷ mm', '7×10⁻⁶ mm'],
-            a: 1,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣',
-            w: '1 µm = 10⁻⁶ m و1 mm = 10⁻³ m، إذن 1 µm = 10⁻³ mm. وعليه 0.7 µm = 0.7 × 10⁻³ mm = 7 × 10⁻⁴ mm.',
-            f: '0.7 µm = 0.7×10⁻³ mm = 7×10⁻⁴ mm',
-            nx: ['غلط: 7×10⁻³ mm = 7 µm، أي عشرة أمثال القيمة المطلوبة.', '', 'غلط: 7×10⁻⁷ mm تساوي 0.0007 µm وهي أصغر بألف مرة.', 'غلط: 7×10⁻⁶ mm تساوي 0.007 µm وهي أصغر مئة مرة.']
-          },
-          {
-            q: 'تيار كهربي شدته 7 mA، فإن شدة هذا التيار بوحدة µA تساوي ..............',
-            o: ['7×10³ µA', '7×10⁶ µA', '7×10¹² µA', '7×10⁹ µA'],
-            a: 0,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣',
-            w: '1 mA = 10⁻³ A و1 µA = 10⁻⁶ A، إذن 1 mA = 10³ µA. وعليه 7 mA = 7 × 10³ µA = 7000 µA.',
-            f: '1 mA = 10³ µA → 7 mA = 7×10³ µA',
-            nx: ['', 'غلط: 7×10⁶ µA = 7 A، أي أكبر بألف مرة.', 'غلط: 7×10¹² µA = 7×10⁶ A، أي أكبر بمليون مرة.', 'غلط: 7×10⁹ µA = 7000 A، أي أكبر بألف مرة.']
-          },
-          {
-            q: 'لقياس كثافة سائل بصورة مباشرة يستخدم ..............',
-            o: ['مسطرة', 'ميكرومتر', 'مخبار مدرج', 'هيدرومتر'],
-            a: 3,
-            k: 'app',
-            src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣',
-            w: 'الهيدرومتر أداة تُغمر في السائل فتقرأ كثافته مباشرة من تدريجها، فهو قياس مباشر للكثافة. أما المخبار المدرج فيقيس الحجم، وقياس الكثافة به يحتاج قياس الكتلة والحجم ثم حساب الكثافة، أي قياس غير مباشر. والمسطرة تقيس الطول، والميكرومتر يقيس أطوالاً صغيرة بدقة.',
-            f: 'Hydrometer reads liquid density directly',
-            nx: ['غلط: المسطرة تقيس الطول.', 'غلط: الميكرومتر يقيس أطوالاً صغيرة.', 'غلط: المخبار المدرج يقيس الحجم، وكثافة السائل به تُحسب حساباً غير مباشر.', '']
-          },
-
-          /* ============ ثانياً: الأسئلة المقالية — صفحة ٤ ============ */
-          {
-            q: 'قامت مجموعة من الطلاب بتقدير كتلة خاتم ذهبي ولم تكن عملية القياس دقيقة، فما هي احتمالات الخطأ في القياس؟',
-            kind: 'written',
-            k: 'app',
-            src: 'الأداء المنزلي (الأسئلة المقالية) — الأسبوع الثاني · PDF صفحة ٤',
-            ans: 'احتمالات الخطأ في قياس كتلة خاتم ذهبي: (١) صغر كتلة الخاتم بالنسبة لأقل كتلة يمكن للميزان قراءتها، فيكون الخطأ النسبي كبيراً. (٢) خطأ الصفر: الميزان غير مضبوط على الصفر قبل القياس. (٣) عدم وضع الخاتم في مركز الكفة، فيتأثر القياس بموضعه. (٤) استخدام ميزان غير مناسب للدقة المطلوبة (ميزان روماني بدلاً من ميزان حساس أو رقمي). (٥) تأثير تيارات الهواء والاهتزازات على الكفة. (٦) الاكتفاء بقياس واحد دون تكرار وأخذ المتوسط. ملاحظة: الورقة تطبع السؤال بفراغات للإجابة ولا تطبع الإجابة؛ هذه إجابة التطبيق من أسباب خطأ القياس في المنهج.',
-            f: 'Small mass, zero error, off-centre load, unsuitable balance, air draughts, single reading'
-          },
-          {
-            q: 'عبّر عن المقادير التالية حسب الوحدة الموضحة أمام كل منها مستخدمًا الصيغة المعيارية في كتابة الأعداد: (أ) 88 Kg بالملليجرام (ب) 1.8 ميجاوات بالكيلووات (ج) 50 mg بالكيلوجرام (د) 0.4 µg بالملليجرام.',
-            kind: 'written',
-            k: 'app',
-            src: 'الأداء المنزلي (الأسئلة المقالية) — الأسبوع الثاني · PDF صفحة ٤',
-            ans: '(أ) 88 Kg = 88 × 10⁶ mg = 8.8 × 10⁷ mg. (ب) 1.8 ميجاوات = 1.8 × 10³ كيلووات = 1.8 × 10³ kW (أي 1800 كيلووات). (ج) 50 mg = 50 × 10⁻⁶ kg = 5 × 10⁻⁵ kg. (د) 0.4 µg = 0.4 × 10⁻³ mg = 4 × 10⁻⁴ mg. والطريقة: كل تحويل يُكتب بضرب القيمة في معامل التحويل بين الوحدتين ثم يُكتب الناتج على صورة عدد × أس للعدد عشرة.',
-            f: '88 kg = 8.8×10⁷ mg; 1.8 MW = 1.8×10³ kW; 50 mg = 5×10⁻⁵ kg; 0.4 µg = 4×10⁻⁴ mg'
-          },
-
-          /* ============ التقييم الأسبوعي (٢) — مجموعة [أ] — صفحة ٥ ============ */
-          {
-            q: 'صيغة أبعاد الباي (π) هي ..............',
-            o: ['M⁰.L.T⁰', 'M⁰.L⁰.T⁰', 'M.L.T', 'M⁰.L.T'],
-            a: 1,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥',
-            w: 'π عدد ثابت بلا وحدة: هو نسبة محيط الدائرة إلى قطرها، أي طول ÷ طول، فتكون صيغة أبعاده M⁰.L⁰.T⁰، أي كمية بلا أبعاد. ولا يصح أن يحتوي على كتلة أو زمن لأن الثابت عددي.',
-            f: 'π is dimensionless: M⁰L⁰T⁰',
-            nx: ['غلط: M⁰.L.T⁰ فيها أس للطول يساوي 1، والثابت لا يعتمد على الطول.', '', 'غلط: M.L.T تعني وجود كتلة وطول وزمن، وهذا لا ينطبق على عدد ثابت.', 'غلط: M⁰.L.T فيها الطول بالأس 1.']
-          },
-          {
-            q: 'الكمية الفيزيائية التي لها صيغة أبعاد L.T⁻¹ تكون وحدتها في نظام جاوس ..............',
-            o: ['g.cm⁻¹', 'cm.s⁻¹', 'm.s', 'm.s⁻¹'],
-            a: 1,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥',
-            w: 'صيغة الأبعاد L.T⁻¹ هي أبعاد السرعة (طول ÷ زمن). ونظام جاوس (النظام الفرنسي) وحداته الأساسية السنتيمتر والجرام والثانية، فتكون وحدة السرعة فيه cm.s⁻¹. أما m.s⁻¹ فوحدة السرعة في النظام الدولي/المتري لا في جاوس، وg.cm⁻¹ وحدة كتلة على طول، وm.s ليست وحدة سرعة.',
-            f: 'Gaussian (CGS) velocity unit = cm.s⁻¹',
-            nx: ['غلط: g.cm⁻¹ ليست وحدة سرعة.', '', 'غلط: m.s ليست وحدة سرعة صحيحة، وفيها المتر لا السنتيمتر.', 'غلط: m.s⁻¹ وحدة السرعة في النظام الدولي لا في نظام جاوس.']
-          },
-          {
-            q: 'الكثافة = الكتلة ÷ الحجم، فإن صيغة أبعادها ووحدة قياسها في النظام البريطاني ..............',
-            o: ['M.L⁻³ ، باوند/قدم³', 'M.L⁻³ ، جم/سم³', 'M.L⁻³ ، كجم/م³', 'M.L⁻³ ، باوند/قدم³'],
-            a: 0,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥',
-            w: 'الكثافة = الكتلة ÷ الحجم = M ÷ L³ = M.L⁻³، وهذه الصيغة نفسها في كل الأنظمة. ووحدة الكتلة في النظام البريطاني الباوند ووحدة الطول القدم، فتكون وحدة الكثافة باوند/قدم³. ملاحظة على الورقة: الاختيار (د) مطبوع بنفس نص الاختيار (أ) تماماً (M.L⁻³ ، باوند/قدم³)، فالورقة لا تفصل بينهما؛ والإجابة (أ) لأنه أول ما ظهر، مع التنبيه إلى أن (د) تكرار مطابق له. والاختياران (ب) و(ج) يطبعان الوحدة في نظام جاوس (جم/سم³) والنظام المتري (كجم/م³).',
-            f: 'Density = M L⁻³; British unit pound/foot³',
-            nx: ['', 'غلط: جم/سم³ وحدة الكثافة في نظام جاوس لا في النظام البريطاني.', 'غلط: كجم/م³ وحدة الكثافة في النظام المتري/الدولي.', 'غلط: مطبوع بنفس نص (أ) تماماً؛ انظر الملاحظة في الشرح.']
-          },
-          {
-            q: 'اكتب كل من الكميات التالية بالوحدة المطلوبة بين القوسين: (أ) سرعة قطار = 180 km/h بوحدة m/s. (ب) سرعة سيارة = 50 m/s بوحدة km/h.',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥',
-            ans: '(أ) 180 km/h = 180 × (1000 m ÷ 3600 s) = 180 × (5/18) = 50 m/s. (ب) 50 m/s = 50 × (3600 s ÷ 1000 m) = 50 × 3.6 = 180 km/h. وقاعدة التحويل: من km/h إلى m/s نضرب في 5/18، ومن m/s إلى km/h نضرب في 3.6.',
-            f: '180 km/h = 50 m/s ; 50 m/s = 180 km/h'
-          },
-
-          /* ============ التقييم الأسبوعي (٢) — مجموعة [ب] — صفحة ٦ ============ */
-          {
-            q: 'إذا كانت الكمية X تُحسب من العلاقة X = Y + Z وكانت صيغة أبعاد Z هي M.L.T⁻²، فإن وحدة قياس الكمية Y هي ..............',
-            o: ['نيوتن', 'جول', 'كجم.م/ث', 'باسكال'],
-            a: 0,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦',
-            w: 'الجمع لا يصح إلا بين كميتين لهما صيغة الأبعاد نفسها، فصيغة أبعاد Y تساوي صيغة أبعاد Z = M.L.T⁻²، وهي أبعاد القوة، ووحدة القوة في النظام الدولي هي النيوتن (كجم.م/ث²)، وهي الوحدة المطبوعة أعلى الاختيارات في الورقة. أما الجول فوحدة طاقة أبعادها M.L².T⁻²، والباسكال وحدة ضغط أبعادها M.L⁻¹.T⁻²، وكجم.م/ث ليست وحدة قوة.',
-            f: '[Y] = [Z] = MLT⁻² → newton',
-            nx: ['', 'غلط: الجول وحدة طاقة أبعادها M.L².T⁻².', 'غلط: كجم.م/ث أبعادها M.L.T⁻¹ وليست M.L.T⁻².', 'غلط: الباسكال وحدة ضغط أبعادها M.L⁻¹.T⁻².']
-          },
-          {
-            q: 'إذا علمت أن: R/t² = F.d + K/t ، فإن صيغة أبعاد الكمية (R/K) هي .............. (علمًا بأن: نيوتن = كجم.م.ث⁻² ، جول = كجم.م².ث⁻² ، باسكال = كجم.م⁻¹.ث⁻²)',
-            o: ['M.L⁰.T⁰', 'M⁰.L⁰.T', 'M⁰.L⁰.T⁻¹', 'M⁰.L.T⁰'],
-            a: 1,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦',
-            w: 'أبعاد F.d = (M.L.T⁻²)(L) = M.L².T⁻². ولكي يكون الحدّان في الطرف الأيمن متوافقين يجب أن يكون K/t بالصيغة نفسها M.L².T⁻²، أي أن أبعاد K هي M.L².T⁻¹. وبمساواة R/t² بالطرف الأيمن: أبعاد R ÷ T² = M.L².T⁻²، إذن أبعاد R = M.L². وبقسمة R على K: (M.L²) ÷ (M.L².T⁻¹) = T، أي M⁰.L⁰.T. ملاحظة: الورقة لا تطبع صيغة أبعاد K صراحة، والتوافق بين حدّي الطرف الأيمن هو ما يحددها.',
-            f: '[R] = ML², [K] = ML²T⁻¹ → R/K = T',
-            nx: ['غلط: M.L⁰.T⁰ تعني كتلة، وR/K ليس فيه كتلة.', '', 'غلط: M⁰.L⁰.T⁻¹ مقلوب الناتج الصحيح.', 'غلط: M⁰.L.T⁰ تعني طولاً، والناتج زمن فقط.'],
-            img: 'minlib/q/phys-hw2-q2-kt-formula.png'
-          },
-          {
-            q: 'إذا كانت صيغة أبعاد الكمية الفيزيائية (X) هي M.L².T⁻²، وصيغة أبعاد الكمية الفيزيائية (Y) هي L.T⁻²، فإن وحدة قياس الكمية (X ÷ Y) في النظام البريطاني هي ..............',
-            o: ['باوند . ث', 'باوند . قدم', 'كيلوجرام . متر', 'جرام . سم'],
-            a: 1,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦',
-            w: 'بقسمة الأبعاد: (M.L².T⁻²) ÷ (L.T⁻²) = M.L، أي أن الكمية X ÷ Y لها أبعاد كتلة × طول. وفي النظام البريطاني وحدة الكتلة الباوند ووحدة الطول القدم، فتكون الوحدة باوند.قدم. والاختياران كيلوجرام.متر وجرام.سم يعطيان البعد نفسه لكن في النظام المتري ونظام جاوس، وباوند.ث يعطي كتلة × زمن لا كتلة × طول.',
-            f: 'X/Y = ML²T⁻² ÷ LT⁻² = M L → pound·foot',
-            nx: ['غلط: باوند.ث تعني كتلة × زمن.', '', 'غلط: كيلوجرام.متر في النظام المتري لا البريطاني.', 'غلط: جرام.سم في نظام جاوس لا البريطاني.']
-          },
-          {
-            q: 'بم تفسر وجود خطأ في قياس الأميتر بعد عدة أعوام من تشغيله؟',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦',
-            ans: 'لأن الأميتر جهاز يعتمد على ملف ومغناطيس دائم وأجزاء ميكانيكية تتأثر بالاستخدام الطويل: يضعف المغناطيس الدائم تدريجياً فيقل عزم الانحراف مقابل التيار نفسه، ويحدث تآكل أو ارتخاء في محور الدوران والزنبرك فيتغير انحراف المؤشر، ويظهر خطأ صفر وعدم خطية في التدريج، وقد تتغير مقاومة الملف بالحرارة والتلف. فكل ذلك يجعل القراءة تنحرف عن القيمة الحقيقية بعد سنوات من التشغيل. ملاحظة: الورقة لا تطبع إجابة.',
-            f: 'Magnet weakening + mechanical wear → calibration drift'
-          },
-          {
-            q: 'كثافة الذهب 19300 Kg/m³. أكتب الكثافة بالوحدة g/cm³.',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦',
-            ans: '19300 كجم/م³ = 19300 × (1000 جم ÷ 10⁶ سم³) = 19300 × 10⁻³ = 19.3 جم/سم³. (لأن 1 كجم = 1000 جم و1 م³ = 10⁶ سم³، فمعامل التحويل من كجم/م³ إلى جم/سم³ هو 10⁻³).',
-            f: '19300 kg/m³ = 19.3 g/cm³'
-          },
-
-          /* ============ التقييم الأسبوعي (٢) — مجموعة [ج] — صفحة ٧ ============ */
-          {
-            q: 'إذا كانت المسافة بين الذرات في إحدى البلورات تساوي 9×10⁻⁶ mm فإن هذا المقدار يساوي ..............',
-            o: ['9×10⁻⁷ cm', '9×10⁻⁵ cm', '9×10⁻¹⁰ cm', '9×10⁻⁹ cm'],
-            a: 0,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧',
-            w: '1 mm = 10⁻¹ cm، إذن 9×10⁻⁶ mm = 9×10⁻⁶ × 10⁻¹ cm = 9×10⁻⁷ cm.',
-            f: '9×10⁻⁶ mm = 9×10⁻⁷ cm',
-            nx: ['', 'غلط: 9×10⁻⁵ cm = 9×10⁻⁴ mm، أي أكبر مئة مرة.', 'غلط: 9×10⁻¹⁰ cm = 9×10⁻¹¹ mm، أي أصغر بألف مرة.', 'غلط: 9×10⁻⁹ cm = 9×10⁻⁸ mm، أي أصغر مئة مرة.']
-          },
-          {
-            q: 'إذا كانت الكتلة C = جمع كتلتين A = 3 طن ، B = 6000 جم ، فتكون الكتلة C تساوي .............. كجم',
-            o: ['3600', '6003', '3006', '63000'],
-            a: 2,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧',
-            w: '1 طن = 1000 كجم، إذن A = 3 طن = 3000 كجم. وB = 6000 جم = 6000 ÷ 1000 = 6 كجم. إذن C = 3000 + 6 = 3006 كجم.',
-            f: '3 t + 6000 g = 3000 + 6 = 3006 kg',
-            nx: ['غلط: 3600 تنتج عن جمع 3000 + 600، أي تحويل خاطئ للجرام.', 'غلط: 6003 تنتج عن جمع 3 + 6000 دون تحويل الطن.', '', 'غلط: 63000 تنتج عن تحويل خاطئ للطن.']
-          },
-          {
-            q: 'من أمثلة القياس المباشر قياس ..............',
-            o: ['كتلة جسم بواسطة ميزان حساس', 'مساحة غرفة بواسطة الشريط المتري', 'كثافة سائل بقياس كتلته وحجمه', 'حجم متوازي مستطيلات بقياس الطول والعرض والارتفاع'],
-            a: 0,
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧',
-            w: 'القياس المباشر هو مقارنة الكمية المراد قياسها بأداة معدة لذلك وقراءة القيمة منها مباشرة، وقياس كتلة جسم بميزان حساس مثال عليه. أما مساحة غرفة فتُحسب من طول وعرض، وكثافة السائل تُحسب من الكتلة والحجم، وحجم متوازي المستطيلات يُحسب من ثلاثة أطوال، وكلها قياسات غير مباشرة.',
-            f: 'Direct = read the value from a suitable instrument (mass by a balance)',
-            nx: ['', 'غلط: مساحة الغرفة تُحسب من طول وعرض، فهي قياس غير مباشر.', 'غلط: الكثافة تُحسب من كتلة وحجم.', 'غلط: الحجم يُحسب من ثلاثة أبعاد.']
-          },
-          {
-            q: 'بم تفسر حفظ الميزان الحساس داخل صندوق زجاجي؟',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧',
-            ans: 'لحماية الميزان من تيارات الهواء والغبار والرطوبة والاهتزازات التي تؤثر على الكفة والمؤشر فتسبب خطأً في القراءة، وللحفاظ على ثبات درجة الحرارة حول الميزان حتى لا تتغير أبعاد أجزائه، ولحمايته من الأتربة والمواد الكيميائية التي قد تتفاعل مع أجزائه. فالصندوق الزجاجي يجعل القراءة أدق وأقرب إلى القيمة الحقيقية.',
-            f: 'Shield from air currents, dust, moisture and vibration'
-          },
-          {
-            q: 'كثافة الألومنيوم 2.7 g/cm³. أكتب الكثافة بالوحدة Kg/m³.',
-            kind: 'written',
-            k: 'app',
-            src: 'التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧',
-            ans: '2.7 جم/سم³ = 2.7 × (10⁻³ كجم ÷ 10⁻⁶ م³) = 2.7 × 10³ = 2700 كجم/م³.',
-            f: '2.7 g/cm³ = 2700 kg/m³'
-          }
-        ]
-      }
-  });
+  var lesson = {
+  "id": "phys-hw2",
+  "t": "أوراق الأسبوع الثاني (منزلي + أسبوعي)",
+  "ch": 0,
+  "pg": "2",
+  "pdf": "2",
+  "sub": "الأداء المنزلي + التقييم الأسبوعي (٢) · PDF صفحات ٢ إلى ٧",
+  "qs": [
+    {
+      "q": "أي مما يلي يعبّر تعبيرًا صحيحًا عن مفهوم صيغة الأبعاد؟",
+      "o": [
+        "العلاقة بين القيم العددية للكميات الفيزيائية",
+        "التعبير عن الكمية الفيزيائية بوحدات النظام الدولي فقط",
+        "العلاقة الرياضية بين الكميات المشتقة",
+        "التعبير عن الكمية الفيزيائية بدلالة الكميات الأساسية"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢",
+      "w": "صيغة الأبعاد هي التعبير عن الكمية الفيزيائية بدلالة الكميات الأساسية (الكتلة M والطول L والزمن T) برموز مرفوعة لأسس، مثل صيغة أبعاد السرعة L.T⁻¹. وهي ليست علاقة بين القيم العددية، ولا تتقيد بوحدات النظام الدولي، ولا تعني العلاقة الرياضية بين كميات مشتقة.",
+      "f": "Dimensional formula = quantity expressed in terms of the base quantities",
+      "nx": [
+        "غلط: العلاقة بين القيم العددية للكميات ليست صيغة أبعاد.",
+        "غلط: صيغة الأبعاد واحدة في كل الأنظمة ولا تتقيد بوحدات النظام الدولي.",
+        "غلط: العلاقة الرياضية بين كميات مشتقة تعبير عن قانون فيزيائي لا عن صيغة أبعاد.",
+        ""
+      ]
+    },
+    {
+      "q": "وحدة قياس الكمية الفيزيائية التي أبعادها M⁰.L.T⁻² هي ..............",
+      "o": [
+        "m/s",
+        "m/s²",
+        "m.s²",
+        "kg.m/s²"
+      ],
+      "a": 1,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢",
+      "w": "الصيغة M⁰.L.T⁻² تعني أن الكمية لا تعتمد على الكتلة (أس صفر) وتعتمد على الطول بالأس واحد وعلى الزمن بالأس سالب اثنين، وهي أبعاد العجلة: العجلة = تغير السرعة ÷ الزمن = (L.T⁻¹) ÷ T = L.T⁻². ووحدة العجلة في النظام الدولي m/s². أما m/s فوحدة سرعة أبعادها L.T⁻¹، وkg.m/s² وحدة قوة أبعادها M.L.T⁻²، وm.s² ليست وحدة عجلة.",
+      "f": "M⁰LT⁻² = acceleration → m/s²",
+      "nx": [
+        "غلط: m/s وحدة سرعة أبعادها L.T⁻¹.",
+        "",
+        "غلط: m.s² ليست وحدة عجلة ولا تعطي أبعاد L.T⁻².",
+        "غلط: kg.m/s² وحدة قوة (نيوتن) أبعادها M.L.T⁻²."
+      ]
+    },
+    {
+      "q": "إذا كانت صيغة أبعاد الكمية A هي M.L.T⁻²، وصيغة أبعاد الكمية B هي M.L.T⁻²، فإن صيغة أبعاد الكمية A - B هي ..............",
+      "o": [
+        "M⁰.L⁰.T⁰",
+        "M.L.T",
+        "M.L.T⁴",
+        "M.L.T⁻²"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢",
+      "w": "الطرح A - B لا يصح إلا بين كميتين لهما صيغة الأبعاد نفسها، والناتج يبقى بالصيغة نفسها: M.L.T⁻²، لأن الطرح يغير القيمة العددية لا نوع الكمية. ملاحظة على الورقة: العلامة المطبوعة بين A و B هي علامة طرح (A - B) وليست علامة قسمة؛ ولو كانت قسمة لكانت صيغة الأبعاد M⁰.L⁰.T⁰ لأن الكميتين لهما الصيغة نفسها. وعلى ما هو مطبوع تكون الإجابة M.L.T⁻².",
+      "f": "A - B keeps the dimensions of A and B: M.L.T⁻²",
+      "nx": [
+        "غلط: M⁰.L⁰.T⁰ هي صيغة أبعاد النسبة A ÷ B لا الطرح.",
+        "غلط: M.L.T ينقصها أس الزمن الصحيح (-2).",
+        "غلط: M.L.T⁴ لا تنتج عن طرح كميتين لهما الصيغة نفسها.",
+        ""
+      ]
+    },
+    {
+      "q": "إذا علمت أن صيغة أبعاد الكمية الفيزيائية A هي L.T⁻¹، وأبعاد الكمية الفيزيائية B هي T⁻¹، فإن صيغة أبعاد الكمية A × B هي ..............",
+      "o": [
+        "L.T⁻¹",
+        "L.T⁻²",
+        "L.T⁰",
+        "T⁻²"
+      ],
+      "a": 1,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢",
+      "w": "عند ضرب كميتين تُجمع أسس الأبعاد: (L.T⁻¹) × (T⁻¹) = L.T⁻²، أي أن حاصل الضرب له أبعاد عجلة. والتحقق: سرعة (L.T⁻¹) مضروبة في تردد (T⁻¹) تعطي L.T⁻².",
+      "f": "(L.T⁻¹)(T⁻¹) = L.T⁻²",
+      "nx": [
+        "غلط: L.T⁻¹ هي أبعاد A نفسها.",
+        "",
+        "غلط: L.T⁰ تنتج عن قسمة A ÷ B لا عن الضرب.",
+        "غلط: T⁻² ليس فيها الطول."
+      ]
+    },
+    {
+      "q": "ثلاث كميات فيزيائية X، Y، Z صيغة أبعاد كل منها على الترتيب: M.L.T⁻¹ ، M.L.T⁻² ، T. فأي العلاقات الآتية يمكن أن تكون صحيحة؟",
+      "o": [
+        "Z = X Y",
+        "Z = Y ÷ X",
+        "Z = Y² ÷ X",
+        "Z = X ÷ Y"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣",
+      "w": "المطلوب علاقة تعطي للكمية Z أبعاد T. بقسمة أبعاد X على أبعاد Y: (M.L.T⁻¹) ÷ (M.L.T⁻²) = T، وهي أبعاد Z بالضبط. أما X × Y فيعطي M².L².T⁻³، وY² ÷ X يعطي M.L.T⁻³، وY ÷ X يعطي T⁻¹، ولا يوافق أياً منها أبعاد Z.",
+      "f": "X/Y = MLT⁻¹ / MLT⁻² = T = Z",
+      "nx": [
+        "غلط: X × Y = M².L².T⁻³ وليست T.",
+        "غلط: Y ÷ X = T⁻¹ وليست T.",
+        "غلط: Y² ÷ X = M.L.T⁻³ وليست T.",
+        ""
+      ],
+      "img": "minlib/q/phys-hw2-q5-relations.png"
+    },
+    {
+      "q": "إذا علمت أن الطول الموجي للضوء الأحمر هو 0.7 µm فإن الطول الموجي له بوحدة الملليمتر يساوي ..............",
+      "o": [
+        "7×10⁻³ mm",
+        "7×10⁻⁶ mm",
+        "7×10⁻⁷ mm",
+        "7×10⁻⁴ mm"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣",
+      "w": "1 µm = 10⁻⁶ m و1 mm = 10⁻³ m، إذن 1 µm = 10⁻³ mm. وعليه 0.7 µm = 0.7 × 10⁻³ mm = 7 × 10⁻⁴ mm.",
+      "f": "0.7 µm = 0.7×10⁻³ mm = 7×10⁻⁴ mm",
+      "nx": [
+        "غلط: 7×10⁻³ mm = 7 µm، أي عشرة أمثال القيمة المطلوبة.",
+        "غلط: 7×10⁻⁶ mm تساوي 0.007 µm وهي أصغر مئة مرة.",
+        "غلط: 7×10⁻⁷ mm تساوي 0.0007 µm وهي أصغر بألف مرة.",
+        ""
+      ]
+    },
+    {
+      "q": "تيار كهربي شدته 7 mA، فإن شدة هذا التيار بوحدة µA تساوي ..............",
+      "o": [
+        "7×10³ µA",
+        "7×10⁹ µA",
+        "7×10¹² µA",
+        "7×10⁶ µA"
+      ],
+      "a": 0,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣",
+      "w": "1 mA = 10⁻³ A و1 µA = 10⁻⁶ A، إذن 1 mA = 10³ µA. وعليه 7 mA = 7 × 10³ µA = 7000 µA.",
+      "f": "1 mA = 10³ µA → 7 mA = 7×10³ µA",
+      "nx": [
+        "",
+        "غلط: 7×10⁹ µA = 7000 A، أي أكبر بألف مرة.",
+        "غلط: 7×10¹² µA = 7×10⁶ A، أي أكبر بمليون مرة.",
+        "غلط: 7×10⁶ µA = 7 A، أي أكبر بألف مرة."
+      ]
+    },
+    {
+      "q": "لقياس كثافة سائل بصورة مباشرة يستخدم ..............",
+      "o": [
+        "مسطرة",
+        "هيدرومتر",
+        "مخبار مدرج",
+        "ميكرومتر"
+      ],
+      "a": 1,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣",
+      "w": "الهيدرومتر أداة تُغمر في السائل فتقرأ كثافته مباشرة من تدريجها، فهو قياس مباشر للكثافة. أما المخبار المدرج فيقيس الحجم، وقياس الكثافة به يحتاج قياس الكتلة والحجم ثم حساب الكثافة، أي قياس غير مباشر. والمسطرة تقيس الطول، والميكرومتر يقيس أطوالاً صغيرة بدقة.",
+      "f": "Hydrometer reads liquid density directly",
+      "nx": [
+        "غلط: المسطرة تقيس الطول.",
+        "",
+        "غلط: المخبار المدرج يقيس الحجم، وكثافة السائل به تُحسب حساباً غير مباشر.",
+        "غلط: الميكرومتر يقيس أطوالاً صغيرة."
+      ]
+    },
+    {
+      "q": "لقياس الكمية الفيزيائية بدقة يجب أن يكون خط الرؤية ......... الأداة.",
+      "o": [
+        "موازيًا",
+        "أعلى",
+        "أسفل",
+        "عمودي على"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣",
+      "w": "يجب أن يكون خط الرؤية عموديًا على تدريج الأداة، أي أن ينظر القارئ إلى المؤشر نظرة عمودية على السلم المدرج. فإذا كان خط الرؤية مائلًا أو جاء من أعلى أو من أسفل، وقعت العين على تدريج غير التدريج الذي يقابل المؤشر، فتقرأ قراءة غير حقيقية، وهذا ما يسمى خطأ التزيح. لذلك تشترط القياسات الدقيقة أن يكون خط الرؤية عموديًا على الأداة.",
+      "f": "line of sight ⟂ the scale (avoids parallax)",
+      "nx": [
+        "غلط: الموازاة للتدريج تجعل العين تقرأ تدريجًا غير الذي يقابل المؤشر، فينتج خطأ تزيح.",
+        "غلط: النظر من أعلى يجعل التدريج الظاهر أمام العين غير الذي يقابل المؤشر.",
+        "غلط: النظر من أسفل كذلك يزيح القراءة عن التدريج المقابل للمؤشر.",
+        ""
+      ]
+    },
+    {
+      "q": "قامت مجموعة من الطلاب بتقدير كتلة خاتم ذهبي ولم تكن عملية القياس دقيقة، فما هي احتمالات الخطأ في القياس؟",
+      "kind": "written",
+      "k": "app",
+      "src": "الأداء المنزلي (الأسئلة المقالية) — الأسبوع الثاني · PDF صفحة ٤",
+      "ans": "احتمالات الخطأ في قياس كتلة خاتم ذهبي: (١) صغر كتلة الخاتم بالنسبة لأقل كتلة يمكن للميزان قراءتها، فيكون الخطأ النسبي كبيراً. (٢) خطأ الصفر: الميزان غير مضبوط على الصفر قبل القياس. (٣) عدم وضع الخاتم في مركز الكفة، فيتأثر القياس بموضعه. (٤) استخدام ميزان غير مناسب للدقة المطلوبة (ميزان روماني بدلاً من ميزان حساس أو رقمي). (٥) تأثير تيارات الهواء والاهتزازات على الكفة. (٦) الاكتفاء بقياس واحد دون تكرار وأخذ المتوسط. ملاحظة: الورقة تطبع السؤال بفراغات للإجابة ولا تطبع الإجابة؛ هذه إجابة التطبيق من أسباب خطأ القياس في المنهج.",
+      "f": "Small mass, zero error, off-centre load, unsuitable balance, air draughts, single reading"
+    },
+    {
+      "q": "عبّر عن المقادير التالية حسب الوحدة الموضحة أمام كل منها مستخدمًا الصيغة المعيارية في كتابة الأعداد: (أ) 88 Kg بالملليجرام (ب) 1.8 ميجاوات بالكيلووات (ج) 50 mg بالكيلوجرام (د) 0.4 µg بالملليجرام.",
+      "kind": "written",
+      "k": "app",
+      "src": "الأداء المنزلي (الأسئلة المقالية) — الأسبوع الثاني · PDF صفحة ٤",
+      "ans": "(أ) 88 Kg = 88 × 10⁶ mg = 8.8 × 10⁷ mg. (ب) 1.8 ميجاوات = 1.8 × 10³ كيلووات = 1.8 × 10³ kW (أي 1800 كيلووات). (ج) 50 mg = 50 × 10⁻⁶ kg = 5 × 10⁻⁵ kg. (د) 0.4 µg = 0.4 × 10⁻³ mg = 4 × 10⁻⁴ mg. والطريقة: كل تحويل يُكتب بضرب القيمة في معامل التحويل بين الوحدتين ثم يُكتب الناتج على صورة عدد × أس للعدد عشرة.",
+      "f": "88 kg = 8.8×10⁷ mg; 1.8 MW = 1.8×10³ kW; 50 mg = 5×10⁻⁵ kg; 0.4 µg = 4×10⁻⁴ mg"
+    },
+    {
+      "q": "صيغة أبعاد الباي (π) هي ..............",
+      "o": [
+        "M⁰.L.T⁰",
+        "M⁰.L.T",
+        "M.L.T",
+        "M⁰.L⁰.T⁰"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥",
+      "w": "π عدد ثابت بلا وحدة: هو نسبة محيط الدائرة إلى قطرها، أي طول ÷ طول، فتكون صيغة أبعاده M⁰.L⁰.T⁰، أي كمية بلا أبعاد. ولا يصح أن يحتوي على كتلة أو زمن لأن الثابت عددي.",
+      "f": "π is dimensionless: M⁰L⁰T⁰",
+      "nx": [
+        "غلط: M⁰.L.T⁰ فيها أس للطول يساوي 1، والثابت لا يعتمد على الطول.",
+        "غلط: M⁰.L.T فيها الطول بالأس 1.",
+        "غلط: M.L.T تعني وجود كتلة وطول وزمن، وهذا لا ينطبق على عدد ثابت.",
+        ""
+      ]
+    },
+    {
+      "q": "الكمية الفيزيائية التي لها صيغة أبعاد L.T⁻¹ تكون وحدتها في نظام جاوس ..............",
+      "o": [
+        "g.cm⁻¹",
+        "m.s⁻¹",
+        "m.s",
+        "cm.s⁻¹"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥",
+      "w": "صيغة الأبعاد L.T⁻¹ هي أبعاد السرعة (طول ÷ زمن). ونظام جاوس (النظام الفرنسي) وحداته الأساسية السنتيمتر والجرام والثانية، فتكون وحدة السرعة فيه cm.s⁻¹. أما m.s⁻¹ فوحدة السرعة في النظام الدولي/المتري لا في جاوس، وg.cm⁻¹ وحدة كتلة على طول، وm.s ليست وحدة سرعة.",
+      "f": "Gaussian (CGS) velocity unit = cm.s⁻¹",
+      "nx": [
+        "غلط: g.cm⁻¹ ليست وحدة سرعة.",
+        "غلط: m.s⁻¹ وحدة السرعة في النظام الدولي لا في نظام جاوس.",
+        "غلط: m.s ليست وحدة سرعة صحيحة، وفيها المتر لا السنتيمتر.",
+        ""
+      ]
+    },
+    {
+      "q": "الكثافة = الكتلة ÷ الحجم، فإن صيغة أبعادها ووحدة قياسها في النظام البريطاني ..............",
+      "o": [
+        "M.L⁻³ ، باوند/قدم³",
+        "M.L³ ، باوند/قدم³",
+        "M.L⁻³ ، كجم/م³",
+        "M.L⁻³ ، جم/سم³"
+      ],
+      "a": 0,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥",
+      "w": "الكثافة = الكتلة ÷ الحجم = M ÷ L³ = M.L⁻³، وهذه الصيغة نفسها في كل الأنظمة. ووحدة الكتلة في النظام البريطاني الباوند ووحدة الطول القدم، فتكون وحدة الكثافة باوند/قدم³. ملاحظة على الورقة: الاختيار (د) مطبوع بنفس نص الاختيار (أ) تماماً (M.L⁻³ ، باوند/قدم³)، فالورقة لا تفصل بينهما؛ والإجابة (أ) لأنه أول ما ظهر، مع التنبيه إلى أن (د) تكرار مطابق له. والاختياران (ب) و(ج) يطبعان الوحدة في نظام جاوس (جم/سم³) والنظام المتري (كجم/م³).",
+      "f": "Density = M L⁻³; British unit pound/foot³",
+      "nx": [
+        "",
+        "غلط: الورقة تطبع هذا الاختيار بالصيغة M.L³ بأس موجب، وأبعاد الكثافة M.L⁻³ بأس سالب، فهو خطأ في الأبعاد. (الورقة تطبعه هكذا ولا يصحح.)",
+        "غلط: كجم/م³ وحدة الكثافة في النظام المتري/الدولي.",
+        "غلط: جم/سم³ وحدة الكثافة في نظام جاوس لا في النظام البريطاني."
+      ]
+    },
+    {
+      "q": "اكتب كل من الكميات التالية بالوحدة المطلوبة بين القوسين: (أ) سرعة قطار = 180 km/h بوحدة m/s. (ب) سرعة سيارة = 50 m/s بوحدة km/h.",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥",
+      "ans": "(أ) 180 km/h = 180 × (1000 m ÷ 3600 s) = 180 × (5/18) = 50 m/s. (ب) 50 m/s = 50 × (3600 s ÷ 1000 m) = 50 × 3.6 = 180 km/h. وقاعدة التحويل: من km/h إلى m/s نضرب في 5/18، ومن m/s إلى km/h نضرب في 3.6.",
+      "f": "180 km/h = 50 m/s ; 50 m/s = 180 km/h"
+    },
+    {
+      "q": "إذا كانت الكمية X تُحسب من العلاقة X = Y + Z وكانت صيغة أبعاد Z هي M.L.T⁻²، فإن وحدة قياس الكمية Y هي ..............",
+      "o": [
+        "نيوتن",
+        "باسكال",
+        "كجم.م/ث",
+        "جول"
+      ],
+      "a": 0,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦",
+      "w": "الجمع لا يصح إلا بين كميتين لهما صيغة الأبعاد نفسها، فصيغة أبعاد Y تساوي صيغة أبعاد Z = M.L.T⁻²، وهي أبعاد القوة، ووحدة القوة في النظام الدولي هي النيوتن (كجم.م/ث²)، وهي الوحدة المطبوعة أعلى الاختيارات في الورقة. أما الجول فوحدة طاقة أبعادها M.L².T⁻²، والباسكال وحدة ضغط أبعادها M.L⁻¹.T⁻²، وكجم.م/ث ليست وحدة قوة.",
+      "f": "[Y] = [Z] = MLT⁻² → newton",
+      "nx": [
+        "",
+        "غلط: الباسكال وحدة ضغط أبعادها M.L⁻¹.T⁻².",
+        "غلط: كجم.م/ث أبعادها M.L.T⁻¹ وليست M.L.T⁻².",
+        "غلط: الجول وحدة طاقة أبعادها M.L².T⁻²."
+      ]
+    },
+    {
+      "q": "إذا علمت أن: R/t² = F.d + K/t ، فإن صيغة أبعاد الكمية (R/K) هي .............. (علمًا بأن: نيوتن = كجم.م.ث⁻² ، جول = كجم.م².ث⁻² ، باسكال = كجم.م⁻¹.ث⁻²)",
+      "o": [
+        "M.L⁰.T⁰",
+        "M⁰.L.T⁰",
+        "M⁰.L⁰.T⁻¹",
+        "M⁰.L⁰.T"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦",
+      "w": "أبعاد F.d = (M.L.T⁻²)(L) = M.L².T⁻². ولكي يكون الحدّان في الطرف الأيمن متوافقين يجب أن يكون K/t بالصيغة نفسها M.L².T⁻²، أي أن أبعاد K هي M.L².T⁻¹. وبمساواة R/t² بالطرف الأيمن: أبعاد R ÷ T² = M.L².T⁻²، إذن أبعاد R = M.L². وبقسمة R على K: (M.L²) ÷ (M.L².T⁻¹) = T، أي M⁰.L⁰.T. ملاحظة: الورقة لا تطبع صيغة أبعاد K صراحة، والتوافق بين حدّي الطرف الأيمن هو ما يحددها.",
+      "f": "[R] = ML², [K] = ML²T⁻¹ → R/K = T",
+      "nx": [
+        "غلط: M.L⁰.T⁰ تعني كتلة، وR/K ليس فيه كتلة.",
+        "غلط: M⁰.L.T⁰ تعني طولاً، والناتج زمن فقط.",
+        "غلط: M⁰.L⁰.T⁻¹ مقلوب الناتج الصحيح.",
+        ""
+      ],
+      "img": "minlib/q/phys-hw2-q2-kt-formula.png"
+    },
+    {
+      "q": "إذا كانت صيغة أبعاد الكمية الفيزيائية (X) هي M.L².T⁻²، وصيغة أبعاد الكمية الفيزيائية (Y) هي L.T⁻²، فإن وحدة قياس الكمية (X ÷ Y) في النظام البريطاني هي ..............",
+      "o": [
+        "باوند . ث",
+        "جرام . سم",
+        "كيلوجرام . متر",
+        "باوند . قدم"
+      ],
+      "a": 3,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦",
+      "w": "بقسمة الأبعاد: (M.L².T⁻²) ÷ (L.T⁻²) = M.L، أي أن الكمية X ÷ Y لها أبعاد كتلة × طول. وفي النظام البريطاني وحدة الكتلة الباوند ووحدة الطول القدم، فتكون الوحدة باوند.قدم. والاختياران كيلوجرام.متر وجرام.سم يعطيان البعد نفسه لكن في النظام المتري ونظام جاوس، وباوند.ث يعطي كتلة × زمن لا كتلة × طول.",
+      "f": "X/Y = ML²T⁻² ÷ LT⁻² = M L → pound·foot",
+      "nx": [
+        "غلط: باوند.ث تعني كتلة × زمن.",
+        "غلط: جرام.سم في نظام جاوس لا البريطاني.",
+        "غلط: كيلوجرام.متر في النظام المتري لا البريطاني.",
+        ""
+      ]
+    },
+    {
+      "q": "بم تفسر وجود خطأ في قياس الأميتر بعد عدة أعوام من تشغيله؟",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦",
+      "ans": "لأن الأميتر جهاز يعتمد على ملف ومغناطيس دائم وأجزاء ميكانيكية تتأثر بالاستخدام الطويل: يضعف المغناطيس الدائم تدريجياً فيقل عزم الانحراف مقابل التيار نفسه، ويحدث تآكل أو ارتخاء في محور الدوران والزنبرك فيتغير انحراف المؤشر، ويظهر خطأ صفر وعدم خطية في التدريج، وقد تتغير مقاومة الملف بالحرارة والتلف. فكل ذلك يجعل القراءة تنحرف عن القيمة الحقيقية بعد سنوات من التشغيل. ملاحظة: الورقة لا تطبع إجابة.",
+      "f": "Magnet weakening + mechanical wear → calibration drift"
+    },
+    {
+      "q": "كثافة الذهب 19300 Kg/m³. أكتب الكثافة بالوحدة g/cm³.",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦",
+      "ans": "19300 كجم/م³ = 19300 × (1000 جم ÷ 10⁶ سم³) = 19300 × 10⁻³ = 19.3 جم/سم³. (لأن 1 كجم = 1000 جم و1 م³ = 10⁶ سم³، فمعامل التحويل من كجم/م³ إلى جم/سم³ هو 10⁻³).",
+      "f": "19300 kg/m³ = 19.3 g/cm³"
+    },
+    {
+      "q": "إذا كانت المسافة بين الذرات في إحدى البلورات تساوي 9×10⁻⁶ mm فإن هذا المقدار يساوي ..............",
+      "o": [
+        "9×10⁻⁷ cm",
+        "9×10⁻⁹ cm",
+        "9×10⁻¹⁰ cm",
+        "9×10⁻⁵ cm"
+      ],
+      "a": 0,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧",
+      "w": "1 mm = 10⁻¹ cm، إذن 9×10⁻⁶ mm = 9×10⁻⁶ × 10⁻¹ cm = 9×10⁻⁷ cm.",
+      "f": "9×10⁻⁶ mm = 9×10⁻⁷ cm",
+      "nx": [
+        "",
+        "غلط: 9×10⁻⁹ cm = 9×10⁻⁸ mm، أي أصغر مئة مرة.",
+        "غلط: 9×10⁻¹⁰ cm = 9×10⁻¹¹ mm، أي أصغر بألف مرة.",
+        "غلط: 9×10⁻⁵ cm = 9×10⁻⁴ mm، أي أكبر مئة مرة."
+      ]
+    },
+    {
+      "q": "إذا كانت الكتلة C = جمع كتلتين A = 3 طن ، B = 6000 جم ، فتكون الكتلة C تساوي .............. كجم",
+      "o": [
+        "3600",
+        "63000",
+        "3006",
+        "6003"
+      ],
+      "a": 2,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧",
+      "w": "1 طن = 1000 كجم، إذن A = 3 طن = 3000 كجم. وB = 6000 جم = 6000 ÷ 1000 = 6 كجم. إذن C = 3000 + 6 = 3006 كجم.",
+      "f": "3 t + 6000 g = 3000 + 6 = 3006 kg",
+      "nx": [
+        "غلط: 3600 تنتج عن جمع 3000 + 600، أي تحويل خاطئ للجرام.",
+        "غلط: 63000 تنتج عن تحويل خاطئ للطن.",
+        "",
+        "غلط: 6003 تنتج عن جمع 3 + 6000 دون تحويل الطن."
+      ]
+    },
+    {
+      "q": "من أمثلة القياس المباشر قياس ..............",
+      "o": [
+        "كتلة جسم بواسطة ميزان حساس",
+        "حجم متوازي مستطيلات بقياس الطول والعرض والارتفاع",
+        "كثافة سائل بقياس كتلته وحجمه",
+        "مساحة غرفة بواسطة الشريط المتري"
+      ],
+      "a": 0,
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧",
+      "w": "القياس المباشر هو مقارنة الكمية المراد قياسها بأداة معدة لذلك وقراءة القيمة منها مباشرة، وقياس كتلة جسم بميزان حساس مثال عليه. أما مساحة غرفة فتُحسب من طول وعرض، وكثافة السائل تُحسب من الكتلة والحجم، وحجم متوازي المستطيلات يُحسب من ثلاثة أطوال، وكلها قياسات غير مباشرة.",
+      "f": "Direct = read the value from a suitable instrument (mass by a balance)",
+      "nx": [
+        "",
+        "غلط: الحجم يُحسب من ثلاثة أبعاد.",
+        "غلط: الكثافة تُحسب من كتلة وحجم.",
+        "غلط: مساحة الغرفة تُحسب من طول وعرض، فهي قياس غير مباشر."
+      ]
+    },
+    {
+      "q": "بم تفسر حفظ الميزان الحساس داخل صندوق زجاجي؟",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧",
+      "ans": "لحماية الميزان من تيارات الهواء والغبار والرطوبة والاهتزازات التي تؤثر على الكفة والمؤشر فتسبب خطأً في القراءة، وللحفاظ على ثبات درجة الحرارة حول الميزان حتى لا تتغير أبعاد أجزائه، ولحمايته من الأتربة والمواد الكيميائية التي قد تتفاعل مع أجزائه. فالصندوق الزجاجي يجعل القراءة أدق وأقرب إلى القيمة الحقيقية.",
+      "f": "Shield from air currents, dust, moisture and vibration"
+    },
+    {
+      "q": "كثافة الألومنيوم 2.7 g/cm³. أكتب الكثافة بالوحدة Kg/m³.",
+      "kind": "written",
+      "k": "app",
+      "src": "التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧",
+      "ans": "2.7 جم/سم³ = 2.7 × (10⁻³ كجم ÷ 10⁻⁶ م³) = 2.7 × 10³ = 2700 كجم/م³.",
+      "f": "2.7 g/cm³ = 2700 kg/m³"
+    }
+  ]
+};
+  MZK.register({ grade: '2', subject: 'phys', week: 2, id: 'phys-hw2', lesson: lesson });
 })();
 
 /* ===== phys-hw5.js ===== */

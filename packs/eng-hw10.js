@@ -128,7 +128,7 @@
         kind: 'written',
         k: 'app',
         src: HW10,
-        ans: 'نموذج مقال (نحو ١٨٠ كلمة):\n\nThe Importance of Eating Healthy Food\n\nWhat we put on our plate affects far more than our weight. Healthy food gives the body steady energy, so a student who eats a proper breakfast can follow a lesson instead of fighting sleep. It also builds strong bones and muscles, and it protects the heart and the brain over the years. Poor food works the other way: too much sugar and oil leads to weight gain, weak teeth and illnesses that cost a family a great deal of money and worry.\n\nEating well does not have to be expensive. Beans, eggs, vegetables, fruit and fresh bread cost less than packaged snacks and fizzy drinks, and water is the cheapest drink of all. The real difficulty is habit, so the change should start small: one home-cooked meal a day, a piece of fruit instead of sweets, and reading the labels before buying.\n\nFamilies, schools and the government all have a part to play. A country whose people eat well spends less on hospitals and gets more work and better study from them.\n\nملاحظة على البناء: مقدمة عن أثر الغذاء، ثم فوائد الغذاء الصحي وأضرار غيره، ثم تكلفته وحلول العادة، ثم دور الأسرة والمدرسة والدولة.',
+        ans: 'نموذج مقال (١٧٩ كلمة، والورقة تطلب نحو ١٨٠):\n\nThe Importance of Eating Healthy Food\n\nWhat we put on our plate affects far more than our weight. Healthy food gives the body steady energy, so a student who eats a proper breakfast can follow a lesson instead of fighting sleep. It also builds strong bones and muscles, and it protects the heart and the brain over the years. Poor food works the other way: too much sugar and oil leads to weight gain, weak teeth and illnesses that cost a family a great deal of money and worry.\n\nEating well does not have to be expensive. Beans, eggs, vegetables, fruit and fresh bread cost less than packaged snacks and fizzy drinks, and water is the cheapest drink of all. The real difficulty is habit, so the change should start small: one home-cooked meal a day, a piece of fruit instead of sweets, and reading the labels before buying.\n\nFamilies, schools and the government all have a part to play. A country whose people eat well spends less on hospitals and gets more work and better study from them.\n\nملاحظة على البناء: مقدمة عن أثر الغذاء، ثم فوائد الغذاء الصحي وأضرار غيره، ثم تكلفته وحلول العادة، ثم دور الأسرة والمدرسة والدولة.',
         f: 'essay: effect on body, cost, habits, shared responsibility'
       },
 
@@ -212,7 +212,7 @@
         kind: 'written',
         k: 'app',
         src: GB,
-        ans: 'الإجابة: No girl of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
+        ans: 'الإجابة: None of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
         f: 'superlative → No girl is as old as Sarah'
       },
 

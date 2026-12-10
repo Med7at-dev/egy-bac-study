@@ -47,14 +47,14 @@ window.MZK_MANIFEST = [
   "id": "eng-hw1",
   "subject": "eng",
   "week": 1,
-  "bytes": 18669
+  "bytes": 18692
  },
  {
   "file": "eng-hw10.js",
   "id": "eng-hw10",
   "subject": "eng",
   "week": 10,
-  "bytes": 16212
+  "bytes": 16227
  },
  {
   "file": "eng-hw11.js",
@@ -103,7 +103,7 @@ window.MZK_MANIFEST = [
   "id": "eng-hw5",
   "subject": "eng",
   "week": 5,
-  "bytes": 17376
+  "bytes": 17394
  },
  {
   "file": "eng-hw6.js",
@@ -124,7 +124,7 @@ window.MZK_MANIFEST = [
   "id": "eng-hw9",
   "subject": "eng",
   "week": 9,
-  "bytes": 15432
+  "bytes": 15486
  },
  {
   "file": "mathp-hw1.js",
@@ -145,14 +145,14 @@ window.MZK_MANIFEST = [
   "id": "phys-hw1",
   "subject": "phys",
   "week": 1,
-  "bytes": 20312
+  "bytes": 19891
  },
  {
   "file": "phys-hw2.js",
   "id": "phys-hw2",
   "subject": "phys",
   "week": 2,
-  "bytes": 19036
+  "bytes": 19721
  },
  {
   "file": "phys-hw5.js",
