@@ -29,7 +29,7 @@ Subject → lesson list → lesson.
 
 - The lesson list shows the ministry's own lesson names in its own order, with a count of questions per lesson. A lesson with no sheet in the 2026/2027 edition shows `غير متاح` and does not open a paper from another edition.
 - A lesson page shows every item on that lesson in the order it was taught, grouped by the paper's own activity heading (النشاط الأول، النشاط الثاني) as sub-headings, because that is how the teacher assigns it.
-- The existing week view is kept as a secondary entry (`بالورقة`) so nothing that exists today disappears. Additive rule unchanged.
+- There is no week view. The week is not a way in: it survives only in the source line under an answer. A student never chooses a week to reach a question.
 
 ## 4. Items that fit nowhere, or fit twice
 
