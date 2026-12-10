@@ -250,6 +250,19 @@ function quizCard() {
     if (!d || !d.lessons || !d.lessons.length) return;
     var nl = d.lessons.length, nq = 0;
     d.lessons.forEach(function (l) { nq += (l.qs || []).length; });
+    var subKey = '';
+    if (typeof MZK !== 'undefined' && MZK.SUBJECTS) MZK.SUBJECTS.forEach(function (x) { if (x.name === sub) subKey = x.key; });
+    var les = subKey ? lesLessons(subKey) : null;
+    if (les) {
+      h += '<div class="grp">' + esc(sub) + ' · ' + ar(les.list.length) + ' دروس · ' + esc(d.src) + '</div>';
+      les.list.forEach(function (x) {
+        var badge = x.n ? qCount(x.n) : (x.avail ? 'مفيش أسئلة منشورة على الدرس ده' : 'غير متاح');
+        h += '<div class="row"><div class="grow"><b>' + esc(x.name) + '</b><small>' +
+          (x.unit ? esc(x.unit) + ' · ' : '') + esc(badge) + '</small></div>' +
+          (x.n ? '<button class="btn sec sm" type="button" data-a="qzopen" data-v="les:' + esc(subKey) + ':' + esc(x.id) + '">ابدأ</button>' : '<span class="tag">—</span>') + '</div>';
+      });
+      return;
+    }
     h += '<div class="grp">' + esc(sub) + ' · ' + (nl ? ar(nl) + ' درس · ' + qCount(nq) : 'مفيش أسئلة') + ' · ' + esc(d.src) + '</div>';
     d.lessons.forEach(function (l) {
       var n = l.qs.length, st = quizStat(l.id);
@@ -270,6 +283,20 @@ function viewQuiz() {
   var qpg = q.pg || l.pg, qpdf = q.pdf || l.pdf;
   var srcLine = q.src ? esc(q.src) : ('كتاب الوزارة صفحة ' + esc(qpg) + ' · PDF صفحة ' + esc(qpdf));
   h += '<p class="note">' + esc(r.sub) + ' · سؤال ' + ar(i + 1) + ' من ' + ar(n) + ' · ' + srcLine + '</p>';
+  // درس من خطة الدروس: لو فيه أسبوع جواه من غير ورقة في الطبعة دي، يتقال صريح هنا
+  if (l.lesId) {
+    var miss = [];
+    var LSN = (typeof MZK !== 'undefined' && MZK.LESSONS) ? MZK.LESSONS : {};
+    for (var sk in LSN) {
+      var mm = LSN[sk];
+      if (!mm || mm.name !== r.sub) continue;
+      (mm.lessons || []).forEach(function (X) {
+        if (X.id !== l.lesId) return;
+        (X.weeks || []).forEach(function (w) { if (!w.sheet) miss.push(w.week); });
+      });
+    }
+    if (miss.length) h += '<p class="note">' + esc('الأسبوع ' + miss.map(function (w) { return ar(w); }).join(' و') + ': مفيش ورقة في طبعة ٢٠٢٦/٢٠٢٧، فالأسئلة اللي هنا من الأسابيع اللي لها ورقة بس.') + '</p>';
+  }
   h += '<div class="qtext">' + esc(bd(q.q)) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">' : '');
   if (q.kind === 'written') {
     var done = !!(S.qlog && S.qlog[U.qz + '#' + i] && S.qlog[U.qz + '#' + i].done);

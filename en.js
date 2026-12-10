@@ -1,5 +1,6 @@
 // generated from i18n/en.json - do not edit by hand
 EN = {
+  "غير متاح": "Not available",
   "مكتبة الوزارة": "Ministry library",
   "المنهج": "Syllabus",
   "موادك ومصدرها": "Your subjects and their source",
