@@ -240,5 +240,5 @@
   }
  ]
 };
-  MZK.register({ grade: '2', subject: 'الكيمياء', week: 9, id: L.id, lesson: L });
+  MZK.register({ grade: '2', subject: 'chem', week: 9, id: L.id, lesson: L });
 })();

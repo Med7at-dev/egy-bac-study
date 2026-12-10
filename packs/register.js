@@ -1,27 +1,57 @@
 /* packs/register.js — pack registration for Mozakarty.
    A pack file ends with:
-     MZK.register({ grade:'2', subject:'الكيمياء', week:9, id:'chem-hw9',
-                    src:'مكتبة الوزارة (اختياري)', lesson:{...} });
+     MZK.register({ grade:'2', subject:'phys', week:1, id:'phys-hw1', lesson:{...} });
+   subject is the machine key from SUBJECTS below; the Arabic display name is also
+   accepted so a stray display string can never create a phantom subject group.
    Nothing else in a pack may touch QUIZ directly. */
 (function () {
-  var wk = {};                                  // lesson id -> week, kept off the lesson object
+  var SUBJECTS = [
+    { key: 'arab',  name: 'اللغة العربية', ord: 1, src: 'مكتبة الوزارة — أوراق عربي تانية ثانوي، ترم أول ٢٠٢٦/٢٠٢٧' },
+    { key: 'eng',   name: 'لغة أجنبية أولى (إنجليزي)', ord: 2, src: 'مكتبة الوزارة — أوراق إنجليزي تانية ثانوي، ترم أول ٢٠٢٦/٢٠٢٧' },
+    { key: 'hist',  name: 'التاريخ', ord: 3, src: 'مكتبة الوزارة — أوراق تاريخ تانية ثانوي، ترم أول ٢٠٢٦/٢٠٢٧' },
+    { key: 'chem',  name: 'الكيمياء', ord: 4, src: 'كتاب الوزارة — كيمياء تانية ثانوي، ترم أول ٢٠٢٦/٢٠٢٧' },
+    { key: 'phys',  name: 'الفيزياء', ord: 4, src: 'مكتبة الوزارة — أوراق فيزياء تانية ثانوي، ترم أول ٢٠٢٦/٢٠٢٧' },
+    { key: 'mathp', name: 'الرياضيات', ord: 4, src: 'مكتبة الوزارة — أوراق رياضيات بحتة تانية ثانوي، ترم أول ٢٠٢٦/٢٠٢٧' },
+    { key: 'prog',  name: 'البرمجة والذكاء الاصطناعي', ord: 4, src: 'مكتبة الوزارة — أوراق برمجة تانية ثانوي، ترم أول ٢٠٢٦/٢٠٢٧' },
+    { key: 'fin',   name: 'الثقافة المالية', ord: 5, src: 'مكتبة الوزارة — أوراق ثقافة مالية تانية ثانوي، ترم أول ٢٠٢٦/٢٠٢٧' }
+  ];
+  var wk = {};                                   // lesson id -> week, kept off the lesson object
 
-  function bucket(grade, subject, src) {
+  function resolve(s) {
+    for (var i = 0; i < SUBJECTS.length; i++) {
+      if (SUBJECTS[i].key === s || SUBJECTS[i].name === s) return SUBJECTS[i];
+    }
+    return null;
+  }
+  function srcOf(name) {
+    for (var i = 0; i < SUBJECTS.length; i++) if (SUBJECTS[i].name === name) return SUBJECTS[i].src;
+    return 'مكتبة الوزارة';
+  }
+  function ord(name) {
+    for (var i = 0; i < SUBJECTS.length; i++) if (SUBJECTS[i].name === name) return SUBJECTS[i].ord;
+    return 99;
+  }
+  function bucket(grade, name) {
     if (typeof QUIZ === 'undefined') return null;
     var g = QUIZ[grade] || (QUIZ[grade] = {});
-    var b = g[subject];
-    if (!b) b = g[subject] = { src: src || 'مكتبة الوزارة', lessons: [] };
-    else if (src && !b.src) b.src = src;
+    var b = g[name];
+    if (!b) b = g[name] = { src: srcOf(name), lessons: [] };
     return b;
   }
 
   var MZK = (typeof window !== 'undefined' && window.MZK) || {};
   MZK.packs = MZK.packs || [];
+  MZK.SUBJECTS = SUBJECTS;
+  MZK.ord = ord;
 
   MZK.register = function (pack) {
     if (!pack || !pack.lesson || !pack.lesson.id) throw new Error('MZK.register: pack needs lesson.id');
-    if (!pack.subject) throw new Error('MZK.register: pack needs a subject');
-    var b = bucket(pack.grade || '2', pack.subject, pack.src);
+    var sub = resolve(pack.subject);
+    if (!sub) {
+      if (typeof console !== 'undefined') console.error('MZK.register: unknown subject "' + pack.subject + '" in ' + pack.lesson.id + ' - pack skipped');
+      return { ok: false, error: 'unknown subject' };
+    }
+    var b = bucket(pack.grade || '2', sub.name);
     if (!b) throw new Error('MZK.register: QUIZ is not loaded');
     for (var i = 0; i < b.lessons.length; i++) {
       if (b.lessons[i].id === pack.lesson.id) return { ok: false, dup: true };
@@ -35,7 +65,7 @@
       known.sort(function (x, y) { return wk[x.id] - wk[y.id]; });
       slots.forEach(function (pos, k) { b.lessons[pos] = known[k]; });
     }
-    MZK.packs.push({ subject: pack.subject, week: pack.week, id: pack.lesson.id });
+    MZK.packs.push({ subject: sub.key, name: sub.name, week: pack.week, id: pack.lesson.id });
     return { ok: true };
   };
 

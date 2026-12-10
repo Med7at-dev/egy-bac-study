@@ -242,6 +242,7 @@ function viewSettings() {
 function quizStat(id) { var r = (S.quiz || {})[id] || {}; return { n: r.n || 0, ok: r.ok || 0 }; }
 function quizCard() {
   var by = quizGrades(), keys = Object.keys(by), t = quizTotal(), h = '';
+  if (typeof MZK !== 'undefined' && MZK.ord) keys.sort(function (a, b) { return (MZK.ord(a) - MZK.ord(b)) || (a < b ? -1 : a > b ? 1 : 0); });
   if (!keys.length) return '';
   h += '<section class="card lift"><h2>📝 اختبارات الدروس</h2><p class="note">الأسئلة منقولة حرفيًا من كتاب الوزارة، وكل سؤال مكتوب معاه صفحة الكتاب وصفحة الـ PDF. الوزارة مش منزّلة مفتاح إجابة للأسئلة دي، فالإجابة الصح والشرح من التطبيق ومكتوب عليهم كده — مش منقولين عن الوزارة.</p>';
   keys.forEach(function (sub) {

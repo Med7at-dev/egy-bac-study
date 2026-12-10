@@ -3,8 +3,78 @@ window.MZK_MANIFEST = [
  {
   "file": "chem-hw9.js",
   "id": null,
-  "subject": "الكيمياء",
+  "subject": "chem",
   "week": 9,
-  "bytes": 16205
+  "bytes": 16201
+ },
+ {
+  "file": "eng-hw1.js",
+  "id": "eng-hw1",
+  "subject": "eng",
+  "week": 1,
+  "bytes": 18669
+ },
+ {
+  "file": "eng-hw2.js",
+  "id": "eng-hw2",
+  "subject": "eng",
+  "week": 2,
+  "bytes": 20911
+ },
+ {
+  "file": "eng-hw3.js",
+  "id": "eng-hw3",
+  "subject": "eng",
+  "week": 2,
+  "bytes": 18885
+ },
+ {
+  "file": "eng-hw4.js",
+  "id": "eng-hw4",
+  "subject": "eng",
+  "week": 4,
+  "bytes": 18861
+ },
+ {
+  "file": "eng-hw5.js",
+  "id": "eng-hw5",
+  "subject": "eng",
+  "week": 5,
+  "bytes": 17376
+ },
+ {
+  "file": "eng-hw6.js",
+  "id": "eng-hw6",
+  "subject": "eng",
+  "week": 6,
+  "bytes": 18892
+ },
+ {
+  "file": "eng-hw7.js",
+  "id": "eng-hw7",
+  "subject": "eng",
+  "week": 7,
+  "bytes": 19354
+ },
+ {
+  "file": "eng-hw9.js",
+  "id": "eng-hw9",
+  "subject": "eng",
+  "week": 9,
+  "bytes": 15432
+ },
+ {
+  "file": "phys-hw1.js",
+  "id": "phys-hw1",
+  "subject": "phys",
+  "week": 1,
+  "bytes": 20312
+ },
+ {
+  "file": "phys-hw2.js",
+  "id": "phys-hw2",
+  "subject": "phys",
+  "week": 2,
+  "bytes": 19036
  }
 ];

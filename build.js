@@ -5,6 +5,12 @@ const fs = require('fs'), path = require('path');
 const root = __dirname;
 const packsDir = path.join(root, 'packs');
 const REQUIRED = ['./packs/register.js', './packs/manifest.js', './packs/all.js'];
+const regSrc = fs.readFileSync(path.join(packsDir, 'register.js'), 'utf8');
+const SUBKEYS = {};
+const sre = /\{\s*key:\s*'([^']+)'\s*,\s*name:\s*'([^']+)'/g;
+let sm;
+while ((sm = sre.exec(regSrc))) { SUBKEYS[sm[1]] = sm[2]; SUBKEYS[sm[2]] = sm[1]; }
+if (!Object.keys(SUBKEYS).length) { console.error('register.js: SUBJECTS table not found'); process.exit(1); }
 const SKIP = new Set(['register.js', 'all.js', 'manifest.js']);
 
 const files = fs.readdirSync(packsDir).filter(f => f.endsWith('.js') && !SKIP.has(f)).sort();
@@ -14,6 +20,23 @@ const manifest = [];
 for (const f of files) {
   const s = fs.readFileSync(path.join(packsDir, f), 'utf8');
   if (!/MZK\.register\s*\(/.test(s)) { console.error('SKIP ' + f + ': no MZK.register call'); continue; }
+  // every img value must be a real file under minlib/
+  const bad = [];
+  const re = /\bimg\s*:\s*'([^']*)'/g;
+  let m;
+  while ((m = re.exec(s))) {
+    const v = m[1];
+    if (!v.startsWith('minlib/')) { bad.push(v + ' (must start with minlib/)'); continue; }
+    if (!fs.existsSync(path.join(root, v))) bad.push('img ' + v + ' (file not on disk)');
+  }
+  const subM = s.match(/\bsubject\s*:\s*'([^']+)'/);
+  if (!subM) bad.push('no subject field');
+  else if (!SUBKEYS[subM[1]]) bad.push('subject "' + subM[1] + '" is not in the SUBJECTS table');
+  if (bad.length) {
+    console.error('BUILD FAILED in ' + f + ':');
+    bad.forEach(b => console.error('  ' + b));
+    process.exit(1);
+  }
   out += '\n/* ===== ' + f + ' ===== */\n' + s.replace(/\s+$/, '') + '\n';
   const id = (s.match(/\bid\s*:\s*['"]([^'"]+)['"]/) || [])[1] || null;
   const subject = (s.match(/\bsubject\s*:\s*['"]([^'"]+)['"]/) || [])[1] || null;
