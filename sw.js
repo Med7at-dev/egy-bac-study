@@ -1,7 +1,7 @@
 // بيخزّن ملفات التطبيق عشان يشتغل من غير نت، وبيبعت التنبيهات
-const CACHE = 'egy-bac-study-v26';
-const FILES = ['./', './index.html', './style.css', './core.js', './i18n.js', './en.js', './app.js', './assistant.js', './manifest.webmanifest',
-  './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
+const CACHE = 'egy-bac-study-v41';
+const FILES = ['./', './index.html', './style.css', './core.js', './i18n.js', './en.js', './library.js', './quiz.js', './app.js', './assistant.js', './manifest.webmanifest',
+  './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './minlib/q/w1p5-balloons.png', './minlib/q/w2p6-balloons.png', './minlib/q/w5p5-alpha.png', './minlib/q/w7-p5boxes.png', './minlib/q/w7-p6ab.png', './minlib/q/w8-p2-graphs.png', './minlib/q/w8-p5-oxygen.png', './minlib/q/w8-p6-figure.png', './minlib/q/w9-q1-graphs.png', './minlib/q/w9-q6-table.png', './minlib/q/w9-q7-table.png', './minlib/q/w9-q10-table.png''];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });

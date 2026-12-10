@@ -1,5 +1,37 @@
 // generated from i18n/en.json - do not edit by hand
 EN = {
+  "مكتبة الوزارة": "Ministry library",
+  "المنهج": "Syllabus",
+  "موادك ومصدرها": "Your subjects and their source",
+  "☀️ النهارده": "Today",
+  "🎯 الامتحانات الشاملة": "Final exams",
+  "📚 المطلوب من المنهج": "Syllabus to do",
+  "🔁 وقت المراجعة": "Review time",
+  "📋 جدول النهارده": "Today's plan",
+  "📖 موادك": "Your subjects",
+  "📊 السلسلة والإحصائيات": "Streak and stats",
+  "✅ قائمة المهام": "To-do list",
+  "🏛️ مكتبة الوزارة": "Ministry library",
+  "المصادر الرسمية": "Official sources",
+  "افتح مكتبة الوزارة": "Open ministry library",
+  "افتح": "Open",
+  "لسه": "Not yet",
+  "📖 موادك ومصدرها": "Your subjects and their source",
+  "مفيش مصدر رسمي متأكد منه للمادة دي": "No confirmed official source for this subject",
+  "درس عليه محتوى من المصدر": "lessons with sourced content",
+  "محتوى الدروس: مش متاح من مصدر الوزارة": "Lesson content: not available from the ministry source",
+  "رجوع للمنهج": "Back to syllabus",
+  "📖 محتوى الدرس": "Lesson content",
+  "الدرس مش موجود.": "Lesson not found.",
+  "حالتك في الدرس": "Your status",
+  "📝 ملخص الدرس": "Lesson summary",
+  "مش متاح من مصدر الوزارة لحد دلوقتي. مش بنكتب ملخص من عندنا.": "Not available from the ministry source yet. We don't write summaries ourselves.",
+  "📑 التعريفات والقواعد": "Definitions and rules",
+  "مش متاح من مصدر الوزارة لحد دلوقتي.": "Not available from the ministry source yet.",
+  "❓ أسئلة الدرس": "Lesson questions",
+  "مفتاح الإجابة مش منشور من الوزارة، راجعها من الكتاب.": "The ministry published no answer key; check it in the book.",
+  "مش متاح من مصدر الوزارة لحد دلوقتي. مفيش أسئلة متحطة من عندنا.": "Not available from the ministry source yet. We don't add questions ourselves.",
+  "المصادر الرسمية وكتب المدرسة": "Official sources and school books",
   "مذاكرة البكالوريا المصرية": "Egyptian Baccalaureate Study",
   "الرئيسية": "Home",
   "الجدول": "Plan",
@@ -917,6 +949,8 @@ EN = {
   "أهلا، أنا مساعد مذاكرتي. اسألني تعمل إيه في البرنامج.": "Hi, I am the Mozakarty assistant. Ask me what you can do in the app.",
 };
 EN_RULES = [
+  [/^الإجابة: (.+)$/, "Answer: $1"],
+  [/^صفحة الكتاب (.+)$/, "Book page $1"],
   [/^(\d+) دقيقة$/, "$1 min"],
   [/^(\d+) دقايق$/, "$1 min"],
   [/^(\d+) ساعة$/, "$1 h"],
@@ -945,3 +979,24 @@ EN_RULES = [
   [/^(\d+) لسه محتاجة مراجعة$/, "$1 still needs review"],
   [/^التاريخ \(Optional; today if left empty\)$/, "Date (optional; today if left empty)"],
 ];
+
+EN["📝 اختبارات الدروس"] = "Lesson quizzes";
+EN["الأسئلة منقولة حرفيًا من كتاب الوزارة، وكل سؤال مكتوب معاه صفحة الكتاب وصفحة الـ PDF. الوزارة مش منزّلة مفتاح إجابة للأسئلة دي، فالإجابة الصح والشرح من التطبيق ومكتوب عليهم كده — مش منقولين عن الوزارة."] = "Questions are copied verbatim from the ministry book, each stamped with the book page and the PDF page. The ministry publishes no answer key for them, so the correct answer and the explanation are the app's own and labelled as such.";
+EN["مفيش أسئلة منشورة على الدرس ده"] = "No published questions for this lesson";
+EN["ابدأ"] = "Start";
+EN["اختبار على "] = "Quiz on ";
+EN["كتاب الوزارة صفحة "] = "Book page ";
+EN["(PDF صفحة "] = "(PDF page ";
+EN["الإجابة الصح: "] = "Correct answer: ";
+EN["صح ✓"] = "Correct";
+EN["غلط ✗"] = "Wrong";
+EN["اختيارك: "] = "Your pick: ";
+EN["الإجابة والشرح من التطبيق مش من الوزارة. راجع كتاب الوزارة صفحة "] = "Answer and explanation are the app's own, not the ministry's. Check the book page ";
+EN["السؤال اللي بعده"] = "Next question";
+EN["خلصت الاختبار"] = "Finish";
+EN["رجوع"] = "Back";
+EN["سؤال"] = "question";
+EN["أسئلة"] = "questions";
+EN["كتاب صفحة "] = "book page ";
+EN["، صح "] = ", correct ";
+EN["جاوبت "] = "answered ";

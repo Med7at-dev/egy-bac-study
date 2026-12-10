@@ -24,8 +24,8 @@ var FOCUS = [25, 45, 60];
 
 // ===== الحفظ على الموبايل =====
 var KEY = 'egy-bac-study.v1';
-var S = { settings: { study: { on: false, t: '17:00' }, exam: { on: true }, focus: { on: true }, usage: { on: false, h: 4 }, dnd: { on: false }, alarm: { on: true } }, sess: {}, profile: { grade: '', track: '', elective: '', electives: {}, custom: [] }, tasks: [], exams: [], mins: {}, lessons: {}, notes: [], mist: [], rem: [], smins: {}, stop: {}, jk: {}, mg: {}, papers: [], auto: { b: 90 }, todos: [] };
-var APP_VERSION = '1.2.6';
+var S = { settings: { study: { on: false, t: '17:00' }, exam: { on: true }, focus: { on: true }, usage: { on: false, h: 4 }, dnd: { on: false }, alarm: { on: true } }, sess: {}, profile: { grade: '', track: '', elective: '', electives: {}, custom: [] }, tasks: [], exams: [], mins: {}, lessons: {}, notes: [], mist: [], rem: [], smins: {}, stop: {}, jk: {}, mg: {}, papers: [], auto: { b: 90 }, todos: [], quiz: {}, qlog: {} };
+var APP_VERSION = '1.2.21';
 // عنوان استقبال الاقتراحات والشكاوى
 var FEEDBACK_TO = 'mimoprograming847@gmail.com';
 try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) { for (var k in S) if (saved[k] !== undefined) S[k] = saved[k]; } } catch (e) {}
@@ -101,7 +101,7 @@ function askPerm() {
 function regPeriodic() { try { navigator.serviceWorker.ready.then(function (r) { if (r.periodicSync) r.periodicSync.register('mz-check', { minInterval: 6 * 3600 * 1000 }).catch(function () {}); }); } catch (e) {} }
 
 // ===== حالة مؤقتة (مش بتتحفظ) =====
-var U = { fsub: '', msub: '', mlesson: '', mcount: '1', mtext: '', rsub: '', rkind: 'study', rtime: '17:00', runtil: '22:00', rrep: '0', tab: 'home', anim: '', editing: false, setup: { grade: '', track: '', elective: '' }, day: String(new Date().getDay()), subj: '', dur: '60', exSubj: '', exDate: '', extra: '', msg: '', sub: '', ssub: '', lessonText: '', bulkN: '', nsub: '', noteText: '', nfilter: 'open', fbKind: 'suggestion', fbText: '', bkText: '', psub: '', lx: '', lf: 'all', todoText: '', todoDue: '', todoTm: '', todoRem: false, ed: null, edT: '', edM: '', edD: '', edTm: '', pscore: '', pmax: '100', pdate: '', pend: null, bmsg: '' };
+var U = { fsub: '', msub: '', mlesson: '', mcount: '1', mtext: '', rsub: '', rkind: 'study', rtime: '17:00', runtil: '22:00', rrep: '0', tab: 'home', anim: '', editing: false, setup: { grade: '', track: '', elective: '' }, day: String(new Date().getDay()), subj: '', dur: '60', exSubj: '', exDate: '', extra: '', msg: '', sub: '', ssub: '', lessonText: '', bulkN: '', nsub: '', noteText: '', nfilter: 'open', fbKind: 'suggestion', fbText: '', bkText: '', psub: '', qz: '', qi: 0, qpick: null, qshow: 0, qlog: 0, lx: '', lf: 'all', csub: '', clid: '', todoText: '', todoDue: '', todoTm: '', todoRem: false, ed: null, edT: '', edM: '', edD: '', edTm: '', pscore: '', pmax: '100', pdate: '', pend: null, bmsg: '' };
 var T = { sub: '', mode: 'focus', blen: 5, len: 25, left: 25 * 60, running: false, end: 0, finished: false, id: null };
 
 // ===== أدوات =====
@@ -258,6 +258,24 @@ function weeklyEvents(now) {
 function lessonsOf(sub) { return S.lessons[sub] || []; }
 function progress(sub) { var l = lessonsOf(sub), d = l.filter(function (x) { return x.done; }).length; return { done: d, total: l.length, pct: l.length ? Math.round(d * 100 / l.length) : 0 }; }
 function bar(pc) { return '<div class="bar"><i style="width:' + pc + '%"></i></div>'; }
+// إيموجي اليوم حسب اللي اتذاكر فيه فعلاً مقارنة بالهدف اليومي (مفيش رقم من عندنا)
+function dayEmoji(m, g) {
+  if (!m) return '🌙';
+  var pc = g ? Math.round(m * 100 / g) : 0;
+  if (pc >= 150) return '🏆';
+  if (pc >= 100) return '🌳';
+  if (pc >= 50) return '🌿';
+  return '🌱';
+}
+function weekStrip(goal) {
+  var names = ['الأحد', 'الاتنين', 'التلات', 'الأربع', 'الخميس', 'الجمعة', 'السبت'], out = [], now = new Date(), today = dkey(now);
+  for (var i = 6; i >= 0; i--) {
+    var d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i), k = dkey(d), m = S.mins[k] || 0;
+    var lab = !m ? names[d.getDay()] : m >= 60 ? ar(Math.floor(m / 60)) + 'س' + (m % 60 ? ' ' + ar(m % 60) + 'د' : '') : ar(m) + 'د';
+    out.push('<div class="wkd' + (k === today ? ' now' : '') + '"><b>' + dayEmoji(m, goal) + '</b><small>' + lab + '</small></div>');
+  }
+  return '<div class="wk" role="img" aria-label="آخر ٧ أيام">' + out.join('') + '</div>';
+}
 function reviewsDue() {
   var out = [], t = dkey(new Date());
   for (var sub in S.lessons) lessonsOf(sub).forEach(function (l) {
