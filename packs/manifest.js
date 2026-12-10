@@ -29,6 +29,13 @@ window.MZK_MANIFEST = [
   "bytes": 28457
  },
  {
+  "file": "arab-hw9.js",
+  "id": "arab-hw9",
+  "subject": "arab",
+  "week": 9,
+  "bytes": 24424
+ },
+ {
   "file": "chem-hw9.js",
   "id": null,
   "subject": "chem",
@@ -127,6 +134,13 @@ window.MZK_MANIFEST = [
   "bytes": 17600
  },
  {
+  "file": "mathp-hw2.js",
+  "id": "mathp-hw2",
+  "subject": "mathp",
+  "week": 2,
+  "bytes": 19138
+ },
+ {
   "file": "phys-hw1.js",
   "id": "phys-hw1",
   "subject": "phys",
@@ -139,5 +153,12 @@ window.MZK_MANIFEST = [
   "subject": "phys",
   "week": 2,
   "bytes": 19036
+ },
+ {
+  "file": "phys-hw5.js",
+  "id": "phys-hw5",
+  "subject": "phys",
+  "week": 5,
+  "bytes": 31930
  }
 ];
