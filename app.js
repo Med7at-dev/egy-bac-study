@@ -274,6 +274,12 @@ function quizCard() {
   h += '</section>';
   return h + qlogCard();
 }
+// جملة الأسابيع الناقصة في درس: عربي، ولها ترجمة إنجليزية في en.js بمفتاح فيه {w}
+function lesGapTxt(miss) {
+  var KEY = 'الأسبوع {w}: مفيش ورقة في طبعة ٢٠٢٦/٢٠٢٧، فالأسئلة اللي هنا من الأسابيع اللي لها ورقة بس.';
+  if (typeof LANG !== 'undefined' && LANG === 'en' && typeof EN !== 'undefined' && EN[KEY]) return EN[KEY].replace('{w}', miss.join(', '));
+  return KEY.replace('{w}', miss.map(function (w) { return ar(w); }).join(' و'));
+}
 function viewQuiz() {
   var r = quizLesson(U.qz);
   if (!r) return '<p class="note">الاختبار مش موجود.</p>';
@@ -295,7 +301,7 @@ function viewQuiz() {
         (X.weeks || []).forEach(function (w) { if (!w.sheet) miss.push(w.week); });
       });
     }
-    if (miss.length) h += '<p class="note">' + esc('الأسبوع ' + miss.map(function (w) { return ar(w); }).join(' و') + ': مفيش ورقة في طبعة ٢٠٢٦/٢٠٢٧، فالأسئلة اللي هنا من الأسابيع اللي لها ورقة بس.') + '</p>';
+    if (miss.length) h += '<p class="note">' + esc(lesGapTxt(miss)) + '</p>';
   }
   h += '<div class="qtext">' + esc(bd(q.q)) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">' : '');
   if (q.kind === 'written') {

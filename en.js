@@ -1,5 +1,6 @@
 // generated from i18n/en.json - do not edit by hand
 EN = {
+  "الأسبوع {w}: مفيش ورقة في طبعة ٢٠٢٦/٢٠٢٧، فالأسئلة اللي هنا من الأسابيع اللي لها ورقة بس.": "Week {w}: no sheet in the 2026/2027 edition, so the questions here come only from the weeks that do have one.",
   "غير متاح": "Not available",
   "مكتبة الوزارة": "Ministry library",
   "المنهج": "Syllabus",
