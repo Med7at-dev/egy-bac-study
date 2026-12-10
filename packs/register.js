@@ -40,6 +40,15 @@
     return b;
   }
 
+  // lesson tagging: which curriculum lesson each pack's items belong to.
+  // Only History is tagged so far; the map is filled from packs/lessons/<subject>.json.
+  var LESSON_OF = { 'hist-hw1': 'hi2-01', 'hist-hw2': 'hi2-01', 'hist-hw3': 'hi2-02' };
+  function stampLessons(lesson) {
+    var les = LESSON_OF[lesson.id];
+    if (!les || !lesson.qs) return;
+    for (var i = 0; i < lesson.qs.length; i++) if (!lesson.qs[i].les) lesson.qs[i].les = les;
+  }
+
   var MZK = (typeof window !== 'undefined' && window.MZK) || {};
   MZK.packs = MZK.packs || [];
   MZK.SUBJECTS = SUBJECTS;
@@ -57,6 +66,7 @@
     for (var i = 0; i < b.lessons.length; i++) {
       if (b.lessons[i].id === pack.lesson.id) return { ok: false, dup: true };
     }
+    stampLessons(pack.lesson);
     if (pack.week !== undefined && pack.week !== null) wk[pack.lesson.id] = +pack.week;
     b.lessons.push(pack.lesson);
     // order registered packs by week inside the slots they occupy; every other lesson keeps its place
