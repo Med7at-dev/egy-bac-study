@@ -5,7 +5,7 @@ window.MZK_MANIFEST = [
   "id": "arab-hw1",
   "subject": "arab",
   "week": 1,
-  "bytes": 18318
+  "bytes": 18504
  },
  {
   "file": "arab-hw10.js",
@@ -61,7 +61,7 @@ window.MZK_MANIFEST = [
   "id": "arab-hw5",
   "subject": "arab",
   "week": 5,
-  "bytes": 22210
+  "bytes": 23384
  },
  {
   "file": "arab-hw6.js",
@@ -82,7 +82,7 @@ window.MZK_MANIFEST = [
   "id": "arab-hw8",
   "subject": "arab",
   "week": 8,
-  "bytes": 26254
+  "bytes": 26505
  },
  {
   "file": "arab-hw9.js",
@@ -195,6 +195,13 @@ window.MZK_MANIFEST = [
   "subject": "mathp",
   "week": 2,
   "bytes": 17063
+ },
+ {
+  "file": "mathp-hw3.js",
+  "id": "mathp-hw3",
+  "subject": "mathp",
+  "week": 3,
+  "bytes": 15788
  },
  {
   "file": "phys-hw1.js",
