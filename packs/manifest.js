@@ -5,91 +5,91 @@ window.MZK_MANIFEST = [
   "id": "arab-hw1",
   "subject": "arab",
   "week": 1,
-  "bytes": 19512
+  "bytes": 18318
  },
  {
   "file": "arab-hw10.js",
   "id": "arab-hw10",
   "subject": "arab",
   "week": 10,
-  "bytes": 45787
+  "bytes": 42621
  },
  {
   "file": "arab-hw11.js",
   "id": "arab-hw11",
   "subject": "arab",
   "week": 11,
-  "bytes": 25510
+  "bytes": 22479
  },
  {
   "file": "arab-hw12.js",
   "id": "arab-hw12",
   "subject": "arab",
   "week": 12,
-  "bytes": 30712
+  "bytes": 27986
  },
  {
   "file": "arab-hw13.js",
   "id": "arab-hw13",
   "subject": "arab",
   "week": 13,
-  "bytes": 25294
+  "bytes": 22952
  },
  {
   "file": "arab-hw2.js",
   "id": "arab-hw2",
   "subject": "arab",
   "week": 2,
-  "bytes": 34703
+  "bytes": 32745
  },
  {
   "file": "arab-hw3.js",
   "id": "arab-hw3",
   "subject": "arab",
   "week": 3,
-  "bytes": 33952
+  "bytes": 31834
  },
  {
   "file": "arab-hw4.js",
   "id": "arab-hw4",
   "subject": "arab",
   "week": 4,
-  "bytes": 29745
+  "bytes": 27566
  },
  {
   "file": "arab-hw5.js",
   "id": "arab-hw5",
   "subject": "arab",
   "week": 5,
-  "bytes": 24081
+  "bytes": 22210
  },
  {
   "file": "arab-hw6.js",
   "id": "arab-hw6",
   "subject": "arab",
   "week": 6,
-  "bytes": 34972
+  "bytes": 31758
  },
  {
   "file": "arab-hw7.js",
   "id": "arab-hw7",
   "subject": "arab",
   "week": 7,
-  "bytes": 44742
+  "bytes": 40109
  },
  {
   "file": "arab-hw8.js",
   "id": "arab-hw8",
   "subject": "arab",
   "week": 8,
-  "bytes": 28457
+  "bytes": 26254
  },
  {
   "file": "arab-hw9.js",
   "id": "arab-hw9",
   "subject": "arab",
   "week": 9,
-  "bytes": 24424
+  "bytes": 22680
  },
  {
   "file": "chem-hw9.js",
