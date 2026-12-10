@@ -8,6 +8,13 @@ window.MZK_MANIFEST = [
   "bytes": 19512
  },
  {
+  "file": "arab-hw10.js",
+  "id": "arab-hw10",
+  "subject": "arab",
+  "week": 10,
+  "bytes": 45787
+ },
+ {
   "file": "arab-hw2.js",
   "id": "arab-hw2",
   "subject": "arab",
