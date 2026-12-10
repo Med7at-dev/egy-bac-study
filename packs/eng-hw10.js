@@ -192,7 +192,7 @@
         kind: 'written',
         k: 'app',
         src: GB,
-        ans: 'الإجابة: None of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
+        ans: 'الإجابة: No girl of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */

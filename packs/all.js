@@ -6007,7 +6007,7 @@
         kind: 'written',
         k: 'app',
         src: GB,
-        ans: 'الإجابة: None of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
+        ans: 'الإجابة: No girl of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -6517,7 +6517,7 @@
         kind: 'written',
         k: 'app',
         src: GB,
-        ans: 'الإجابة: I am a kind person, am I not?\nالسبب: الجملة مثبتة، فالمذيّل يكون منفيًا، والصيغة الكاملة للمذيّل المنفي بعد "I am" هي "am I not?" وهي نفسها "aren\'t I?" في الكلام غير الرسمي. فالمذيّل المطبوع "am I" يكتمل بـ"not"، والمعنى لا يتغيّر.',
+        ans: 'الإجابة: I am not a kind person, am I?\nالسبب: المذيّل المطبوع "am I?" مذيّل مثبت، ولا يصح بعد جملة مثبتة، فلا بد أن تُنفى الجملة نفسها: "I am not a kind person, am I?". أما الجملة الأصلية فمذيّلها "aren\'t I?" منفي بعد جملة مثبتة، والمطلوب هنا عكس ذلك مع الإبقاء على المذيّل المطبوع كما هو.',
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 3) The students have tidied the library, haven\'t they? (……., hasn\'t it?)',
@@ -6758,7 +6758,7 @@
         kind: 'written',
         k: 'app',
         src: GB,
-        ans: 'الإجابة: I am a kind person, am I not?\nالسبب: الجملة مثبتة، فالمذيّل يكون منفيًا، والصيغة الكاملة للمذيّل المنفي بعد "I am" هي "am I not?" وهي نفسها "aren\'t I?" في الكلام غير الرسمي. فالمذيّل المطبوع "am I" يكتمل بـ"not"، والمعنى لا يتغيّر.',
+        ans: 'الإجابة: I am not a kind person, am I?\nالسبب: المذيّل المطبوع "am I?" مذيّل مثبت، ولا يصح بعد جملة مثبتة، فلا بد أن تُنفى الجملة نفسها: "I am not a kind person, am I?". أما الجملة الأصلية فمذيّلها "aren\'t I?" منفي بعد جملة مثبتة، والمطلوب هنا عكس ذلك مع الإبقاء على المذيّل المطبوع كما هو.',
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 3) The students have tidied the library, haven\'t they? (hasn\'t it?)',
@@ -6939,7 +6939,7 @@
 
       /* ===== الواجب المنزلي — قطعة القراءة، أسئلة الاختيار ===== */
       {
-        q: 'Read the passage, then choose the correct answer:\n1. Why has the demand for water increased?',
+        q: 'Read the passage, then choose the correct answer:\n«Water is one of the most valuable resources on Earth. People, animals, and plants all need water to survive, but many countries are facing serious water problems.\nIn the past, people depended mainly on rivers, lakes, and rainfall to obtain fresh water. As populations grew and cities became larger, the demand for water increased.\nAgriculture also uses a large amount of water because crops need regular irrigation.\nIn some areas, climate change has made the situation more difficult by causing longer periods of drought and changing rainfall patterns.\nScientists and governments are therefore looking for new ways to save and manage water. Modern technologies can help farmers use water more efficiently through systems such as drip irrigation.\nThis method delivers small amounts of water directly to the roots of plants, reducing waste.\nPeople can also help by repairing leaking taps, using less water at home, and avoiding unnecessary waste.\nIn addition, some countries have built desalination plants that remove salt from seawater and make it suitable for human use. However, these solutions can be expensive and require large amounts of energy.\nProtecting rivers and lakes from pollution is also essential because polluted water can harm humans, animals, and the environment.\nSchools and communities can play an important role by teaching people about the value of water and encouraging responsible use.\nSaving water is not only the responsibility of governments; every individual can make a difference. If people use water carefully today, future generations will have a better chance of finding enough clean water for their needs.\nProtecting this precious resource requires cooperation, awareness, and responsible action from everyone.»\n1. Why has the demand for water increased?',
         o: ['Because populations have grown and cities have become larger.', 'Because people have stopped using water.', 'Because rainfall has increased everywhere.', 'Because agriculture no longer needs water.'],
         a: 0,
         k: 'app',
@@ -6948,7 +6948,7 @@
         nx: ['', 'الناس لم يتوقفوا عن استخدام الماء', 'القطعة تقول إن المطر تغيرت أنماطه ولم يزد في كل مكان', 'الزراعة تستهلك كميات كبيرة من الماء']
       },
       {
-        q: 'Read the passage, then choose the correct answer:\n2. Drip irrigation helps farmers to ................. .',
+        q: 'Read the passage, then choose the correct answer:\n«Water is one of the most valuable resources on Earth. People, animals, and plants all need water to survive, but many countries are facing serious water problems.\nIn the past, people depended mainly on rivers, lakes, and rainfall to obtain fresh water. As populations grew and cities became larger, the demand for water increased.\nAgriculture also uses a large amount of water because crops need regular irrigation.\nIn some areas, climate change has made the situation more difficult by causing longer periods of drought and changing rainfall patterns.\nScientists and governments are therefore looking for new ways to save and manage water. Modern technologies can help farmers use water more efficiently through systems such as drip irrigation.\nThis method delivers small amounts of water directly to the roots of plants, reducing waste.\nPeople can also help by repairing leaking taps, using less water at home, and avoiding unnecessary waste.\nIn addition, some countries have built desalination plants that remove salt from seawater and make it suitable for human use. However, these solutions can be expensive and require large amounts of energy.\nProtecting rivers and lakes from pollution is also essential because polluted water can harm humans, animals, and the environment.\nSchools and communities can play an important role by teaching people about the value of water and encouraging responsible use.\nSaving water is not only the responsibility of governments; every individual can make a difference. If people use water carefully today, future generations will have a better chance of finding enough clean water for their needs.\nProtecting this precious resource requires cooperation, awareness, and responsible action from everyone.»\n2. Drip irrigation helps farmers to ................. .',
         o: ['increase water waste', 'use water more efficiently', 'pollute rivers', 'stop growing crops'],
         a: 1,
         k: 'app',
@@ -6957,7 +6957,7 @@
         nx: ['القطعة تقول reducing waste، أي تقليل الهدر لا زيادته', '', 'التلويث خطر تذكره القطعة لا فائدة للري', 'الري بالتنقيط يخدم الزراعة ولا يوقفها']
       },
       {
-        q: 'Read the passage, then choose the correct answer:\n3. What do desalination plants do?',
+        q: 'Read the passage, then choose the correct answer:\n«Water is one of the most valuable resources on Earth. People, animals, and plants all need water to survive, but many countries are facing serious water problems.\nIn the past, people depended mainly on rivers, lakes, and rainfall to obtain fresh water. As populations grew and cities became larger, the demand for water increased.\nAgriculture also uses a large amount of water because crops need regular irrigation.\nIn some areas, climate change has made the situation more difficult by causing longer periods of drought and changing rainfall patterns.\nScientists and governments are therefore looking for new ways to save and manage water. Modern technologies can help farmers use water more efficiently through systems such as drip irrigation.\nThis method delivers small amounts of water directly to the roots of plants, reducing waste.\nPeople can also help by repairing leaking taps, using less water at home, and avoiding unnecessary waste.\nIn addition, some countries have built desalination plants that remove salt from seawater and make it suitable for human use. However, these solutions can be expensive and require large amounts of energy.\nProtecting rivers and lakes from pollution is also essential because polluted water can harm humans, animals, and the environment.\nSchools and communities can play an important role by teaching people about the value of water and encouraging responsible use.\nSaving water is not only the responsibility of governments; every individual can make a difference. If people use water carefully today, future generations will have a better chance of finding enough clean water for their needs.\nProtecting this precious resource requires cooperation, awareness, and responsible action from everyone.»\n3. What do desalination plants do?',
         o: ['They clean polluted rivers only.', 'They produce rainfall.', 'They remove salt from seawater.', 'They increase water pollution.'],
         a: 2,
         k: 'app',
@@ -6966,7 +6966,7 @@
         nx: ['تنظيف الأنهار ليس من عمل محطات التحلية', 'إنتاج المطر ليس من عملها', '', 'التحلية حل للماء ولا تزيد التلوث']
       },
       {
-        q: 'Read the passage, then choose the correct answer:\n4. Which of the following is mentioned as a way to save water at home?',
+        q: 'Read the passage, then choose the correct answer:\n«Water is one of the most valuable resources on Earth. People, animals, and plants all need water to survive, but many countries are facing serious water problems.\nIn the past, people depended mainly on rivers, lakes, and rainfall to obtain fresh water. As populations grew and cities became larger, the demand for water increased.\nAgriculture also uses a large amount of water because crops need regular irrigation.\nIn some areas, climate change has made the situation more difficult by causing longer periods of drought and changing rainfall patterns.\nScientists and governments are therefore looking for new ways to save and manage water. Modern technologies can help farmers use water more efficiently through systems such as drip irrigation.\nThis method delivers small amounts of water directly to the roots of plants, reducing waste.\nPeople can also help by repairing leaking taps, using less water at home, and avoiding unnecessary waste.\nIn addition, some countries have built desalination plants that remove salt from seawater and make it suitable for human use. However, these solutions can be expensive and require large amounts of energy.\nProtecting rivers and lakes from pollution is also essential because polluted water can harm humans, animals, and the environment.\nSchools and communities can play an important role by teaching people about the value of water and encouraging responsible use.\nSaving water is not only the responsibility of governments; every individual can make a difference. If people use water carefully today, future generations will have a better chance of finding enough clean water for their needs.\nProtecting this precious resource requires cooperation, awareness, and responsible action from everyone.»\n4. Which of the following is mentioned as a way to save water at home?',
         o: ['Leaving taps running', 'Using more water than necessary', 'Repairing leaking taps', 'Polluting lakes'],
         a: 2,
         k: 'app',

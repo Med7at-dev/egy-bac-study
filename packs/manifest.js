@@ -110,7 +110,7 @@ window.MZK_MANIFEST = [
   "id": "eng-hw10",
   "subject": "eng",
   "week": 10,
-  "bytes": 14881
+  "bytes": 14884
  },
  {
   "file": "eng-hw11.js",
@@ -124,21 +124,21 @@ window.MZK_MANIFEST = [
   "id": "eng-hw12",
   "subject": "eng",
   "week": 12,
-  "bytes": 16690
+  "bytes": 16739
  },
  {
   "file": "eng-hw13.js",
   "id": "eng-hw13",
   "subject": "eng",
   "week": 13,
-  "bytes": 16687
+  "bytes": 16736
  },
  {
   "file": "eng-hw2.js",
   "id": "eng-hw2",
   "subject": "eng",
   "week": 2,
-  "bytes": 18932
+  "bytes": 25960
  },
  {
   "file": "eng-hw3.js",

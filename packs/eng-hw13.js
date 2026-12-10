@@ -172,7 +172,7 @@
         kind: 'written',
         k: 'app',
         src: GB,
-        ans: 'الإجابة: I am a kind person, am I not?\nالسبب: الجملة مثبتة، فالمذيّل يكون منفيًا، والصيغة الكاملة للمذيّل المنفي بعد "I am" هي "am I not?" وهي نفسها "aren\'t I?" في الكلام غير الرسمي. فالمذيّل المطبوع "am I" يكتمل بـ"not"، والمعنى لا يتغيّر.',
+        ans: 'الإجابة: I am not a kind person, am I?\nالسبب: المذيّل المطبوع "am I?" مذيّل مثبت، ولا يصح بعد جملة مثبتة، فلا بد أن تُنفى الجملة نفسها: "I am not a kind person, am I?". أما الجملة الأصلية فمذيّلها "aren\'t I?" منفي بعد جملة مثبتة، والمطلوب هنا عكس ذلك مع الإبقاء على المذيّل المطبوع كما هو.',
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 3) The students have tidied the library, haven\'t they? (hasn\'t it?)',
