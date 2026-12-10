@@ -246,7 +246,10 @@ function quizCard() {
   h += '<section class="card lift"><h2>📝 اختبارات الدروس</h2><p class="note">الأسئلة منقولة حرفيًا من كتاب الوزارة، وكل سؤال مكتوب معاه صفحة الكتاب وصفحة الـ PDF. الوزارة مش منزّلة مفتاح إجابة للأسئلة دي، فالإجابة الصح والشرح من التطبيق ومكتوب عليهم كده — مش منقولين عن الوزارة.</p>';
   keys.forEach(function (sub) {
     var d = by[sub];
-    h += '<div class="grp">' + esc(sub) + ' · ' + esc(d.src) + '</div>';
+    if (!d || !d.lessons || !d.lessons.length) return;
+    var nl = d.lessons.length, nq = 0;
+    d.lessons.forEach(function (l) { nq += (l.qs || []).length; });
+    h += '<div class="grp">' + esc(sub) + ' · ' + (nl ? ar(nl) + ' درس · ' + qCount(nq) : 'مفيش أسئلة') + ' · ' + esc(d.src) + '</div>';
     d.lessons.forEach(function (l) {
       var n = l.qs.length, st = quizStat(l.id);
       h += '<div class="row"><div class="grow"><b>' + esc(l.t) + '</b><small>' +
