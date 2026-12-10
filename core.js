@@ -25,7 +25,7 @@ var FOCUS = [25, 45, 60];
 // ===== الحفظ على الموبايل =====
 var KEY = 'egy-bac-study.v1';
 var S = { settings: { study: { on: false, t: '17:00' }, exam: { on: true }, focus: { on: true }, usage: { on: false, h: 4 }, dnd: { on: false }, alarm: { on: true } }, sess: {}, profile: { grade: '', track: '', elective: '', electives: {}, custom: [] }, tasks: [], exams: [], mins: {}, lessons: {}, notes: [], mist: [], rem: [], smins: {}, stop: {}, jk: {}, mg: {}, papers: [], auto: { b: 90 }, todos: [], quiz: {}, qlog: {} };
-var APP_VERSION = '1.2.37';
+var APP_VERSION = '1.2.38';
 // عنوان استقبال الاقتراحات والشكاوى
 var FEEDBACK_TO = 'mimoprograming847@gmail.com';
 try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) { for (var k in S) if (saved[k] !== undefined) S[k] = saved[k]; } } catch (e) {}
@@ -108,6 +108,13 @@ var T = { sub: '', mode: 'focus', blen: 5, len: 25, left: 25 * 60, running: fals
 var AR = '٠١٢٣٤٥٦٧٨٩';
 function ar(n) { if (typeof LANG !== 'undefined' && LANG === 'en') return String(n); return String(n).replace(/\d/g, function (d) { return AR[+d]; }); }
 function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+/* bd: wrap every number (optional sign, optional decimal part) in a bidi isolate
+   (U+2066 ... U+2069) so that inside RTL prose a negative sign stays before its
+   digits instead of flipping to the far side. Use as esc(bd(text)): bd first,
+   because escaping turns an apostrophe into &#39; and the digits inside that
+   entity must not be isolated. */
+var NUMTOK = /([-+\u2212]?\d+(?:[.,]\d+)?)/g;
+function bd(s) { return String(s == null ? '' : s).replace(NUMTOK, '\u2066$1\u2069'); }
 function dkey(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
 function daysUntil(iso) { var p = iso.split('-').map(Number), n = new Date(); return Math.round((new Date(p[0], p[1] - 1, p[2]) - new Date(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); }
 function addDays(key, n) { var p = key.split('-').map(Number), d = new Date(p[0], p[1] - 1, p[2] + n); return dkey(d); }

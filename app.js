@@ -270,12 +270,12 @@ function viewQuiz() {
   var qpg = q.pg || l.pg, qpdf = q.pdf || l.pdf;
   var srcLine = q.src ? esc(q.src) : ('كتاب الوزارة صفحة ' + esc(qpg) + ' · PDF صفحة ' + esc(qpdf));
   h += '<p class="note">' + esc(r.sub) + ' · سؤال ' + ar(i + 1) + ' من ' + ar(n) + ' · ' + srcLine + '</p>';
-  h += '<div class="qtext">' + esc(q.q) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">' : '');
+  h += '<div class="qtext">' + esc(bd(q.q)) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">' : '');
   if (q.kind === 'written') {
     var done = !!(S.qlog && S.qlog[U.qz + '#' + i] && S.qlog[U.qz + '#' + i].done);
     if (!U.qshow) h += '<button class="btn" type="button" data-a="qzshow">شوف الحل</button>';
     if (U.qshow) {
-      h += '<div class="callout qok"><b>الحل</b></div><div class="why"><p>' + esc(q.ans) + '</p>' +
+      h += '<div class="callout qok"><b>الحل</b></div><div class="why"><p>' + esc(bd(q.ans)) + '</p>' +
         (q.f ? '<div class="eq" dir="ltr">' + esc(q.f) + '</div>' : '') +
         '<p class="note">الحل ده من التطبيق مش من الوزارة. راجع ' + (q.src ? esc(q.src) : 'كتاب الوزارة صفحة ' + esc(qpg)) + '.</p></div>';
     }
@@ -289,14 +289,14 @@ function viewQuiz() {
   q.o.forEach(function (o, k) {
     var cls = 'opt';
     if (picked !== null) { if (k === q.a) cls += ' ok'; else if (k === picked) cls += ' bad'; }
-    h += '<button class="' + cls + '" type="button" data-a="qzpick" data-v="' + k + '"' + (picked !== null ? ' disabled' : '') + '><i>' + 'ABCD'.charAt(k) + '</i><span>' + esc(o) + '</span></button>';
+    h += '<button class="' + cls + '" type="button" data-a="qzpick" data-v="' + k + '"' + (picked !== null ? ' disabled' : '') + '><i>' + 'ABCD'.charAt(k) + '</i><span>' + esc(bd(o)) + '</span></button>';
   });
   h += '</div>';
   if (picked !== null) {
     var right = picked === q.a;
     h += '<div class="callout ' + (right ? 'qok' : 'qbad') + '"><b>' + (right ? 'صح ✓' : 'غلط ✗') + '</b> الإجابة الصح: <span class="eqi" dir="ltr">' + esc(q.o[q.a]) + '</span></div>';
-    h += '<div class="why"><p>' + esc(q.w) + '</p>' + (q.f ? '<div class="eq" dir="ltr">' + esc(q.f) + '</div>' : '');
-    if (q.nx && q.nx[picked] && !right) h += '<p class="note">اختيارك: ' + esc(q.nx[picked]) + '</p>';
+    h += '<div class="why"><p>' + esc(bd(q.w)) + '</p>' + (q.f ? '<div class="eq" dir="ltr">' + esc(q.f) + '</div>' : '');
+    if (q.nx && q.nx[picked] && !right) h += '<p class="note">اختيارك: ' + esc(bd(q.nx[picked])) + '</p>';
     h += '<p class="note">الإجابة والشرح من التطبيق مش من الوزارة. راجع ' + (q.src ? esc(q.src) : 'كتاب الوزارة صفحة ' + esc(qpg)) + '.</p></div>';
     h += (i + 1 < n) ? '<button class="btn" type="button" data-a="qznext">السؤال اللي بعده</button>' : '<button class="btn" type="button" data-a="qzend">خلصت الاختبار</button>';
   }
@@ -333,10 +333,10 @@ function viewQlog() {
   if (!bad.length) return h + '<p class="note">مفيش غلطات محفوظة.</p><button class="btn ghost" type="button" data-a="qlogback">رجوع</button></section>';
   bad.forEach(function (x) {
     h += '<div class="qlogi"><div class="qlsub">' + esc(x.l.t) + ' · ' + (x.q.src ? esc(x.q.src) : 'كتاب صفحة ' + esc(x.q.pg || x.l.pg)) + '</div>' +
-      '<div class="qtext">' + esc(x.q.q) + '</div>' +
+      '<div class="qtext">' + esc(bd(x.q.q)) + '</div>' +
       '<div class="qla"><b>الإجابة الصح:</b> <span class="eqi" dir="ltr">' + esc(x.q.o[x.q.a]) + '</span></div>' +
-      (x.q.nx && x.q.nx[x.r.o] ? '<div class="qla bad">اختيارك: ' + esc(x.q.nx[x.r.o]) + '</div>' : '') +
-      '<div class="why"><p>' + esc(x.q.w) + '</p>' + (x.q.f ? '<div class="eq" dir="ltr">' + esc(x.q.f) + '</div>' : '') + '</div>' +
+      (x.q.nx && x.q.nx[x.r.o] ? '<div class="qla bad">اختيارك: ' + esc(bd(x.q.nx[x.r.o])) + '</div>' : '') +
+      '<div class="why"><p>' + esc(bd(x.q.w)) + '</p>' + (x.q.f ? '<div class="eq" dir="ltr">' + esc(x.q.f) + '</div>' : '') + '</div>' +
       '<button class="btn sec sm" type="button" data-a="qzopen" data-v="' + esc(x.l.id) + '">جرّب الدرس تاني</button></div>';
   });
   h += '<p class="note">الإجابة والشرح من التطبيق مش من الوزارة.</p><button class="btn ghost" type="button" data-a="qlogback">رجوع</button></section>';
