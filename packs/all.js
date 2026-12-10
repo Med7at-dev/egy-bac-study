@@ -5332,7 +5332,6 @@
    "src": "الأداء المنزلي — الأسبوع التاسع · PDF صفحة ٢",
    "img": "minlib/q/w9-q1-graphs.png",
    "w": "عناصر المجموعة 2A لها إلكترونان في مستوى الطاقة الأخير دائمًا، أي أن عدد إلكترونات التكافؤ ثابت يساوي 2 مهما تغير العدد الذري. في الشكل المحور الرأسي X هو العدد الذري والمحور الأفقي Y هو عدد إلكترونات التكافؤ، فالعلاقة الصحيحة يصورها خط رأسي عند Y = 2، وهو الشكل (ب). أما (أ) فخط هابط معناه أن العدد الذري يقل بزيادة إلكترونات التكافؤ، و(ج) خط أفقي معناه أن العدد الذري ثابت، و(د) خط صاعد من نقطة الأصل يجعلهما متناسبان طرديًا، ولا واحد منها يعبر عن ثبات عدد إلكترونات التكافؤ.",
-   "f": "group 2A: valence electrons constant at 2 while Z increases → vertical line at fixed Y",
    "nx": [
     "خط هابط معناه أن العدد الذري يقل بزيادة عدد إلكترونات التكافؤ، وهذا ليس حال المجموعة 2A",
     "",
@@ -5352,7 +5351,7 @@
    "k": "app",
    "src": "الأداء المنزلي — الأسبوع التاسع · PDF صفحة ٢",
    "w": "آخر إلكترون في (X) في المستوى الفرعي 2p، وتوزيعه ينتهي بـ 2p5 فيكون (X) هو الفلور 9F، والعنصر التالي له (Y) هو النيون 10Ne وتوزيعه ينتهي بـ 2p6. آخر إلكترون في النيون يقع في المستوى الفرعي 2p أيضًا، أي n = 2 و ℓ = 1 و mℓ = +1، وهذا ما تحققه العبارة (أ) وحدها؛ فالعبارات (ب) و(ج) و(د) تجعل الإلكترون في المستوى الفرعي s (ℓ = 0) وفي مستوى طاقة مختلف عن مستوى إلكترونات التكافؤ في النيون. وملاحظة على الورقة نفسها: العبارة (أ) تطبع ms = +1/2، والمعروف أن الإلكترون السادس في المستوى الفرعي 2p يأخذ ms = -1/2، فأعداد الكم الثلاثة الأولى هي التي تحدد الإجابة، وقيمة ms المطبوعة غير دقيقة.",
-   "f": "X = F (2p5), Y = Ne (2p6): last e⁻ has n=2, l=1, mℓ=+1; option أ matches those three",
+   "f": "X = F (2p5), Y = Ne (2p6)",
    "nx": [
     "",
     "ℓ = 0 يعني المستوى الفرعي 2s، وليس مستوى إلكترونات التكافؤ في النيون",
@@ -5372,7 +5371,7 @@
    "k": "app",
    "src": "الأداء المنزلي — الأسبوع التاسع · PDF صفحة ٢",
    "w": "العدد الذري = 54 (زينون) + 2 + 14 + 2 = 72، وهو عنصر الهافنيوم. أعلى مستوى طاقة رئيسي مشغول هو 6، فالعنصر في الدورة السادسة. وآخر إلكترون دخل المستوى الفرعي 5d، وعناصر الفئة d تقع في المجموعات 3B حتى 2B، وبعدد إلكترونين في 5d يكون العنصر في المجموعة 4B. فالإجابة هي الدورة 6 والمجموعة 4B، وهي العبارة (د). وملاحظة على الورقة: المطلوب في السؤال «الدورة ثم المجموعة»، بينما العبارات كلها تطبع المجموعة ثم الدورة، والعبارة (د) وحدها تحمل الزوج الصحيح 4B و 6.",
-   "f": "Z = 54+2+14+2 = 72 (Hf): period 6, group 4B",
+   "f": "Z = 54+2+14+2 = 72 (Hf)",
    "nx": [
     "الدورة 5 والمجموعة 4B تعني أن أعلى مستوى مشغول هو 5، وهنا المستوى 6 مشغول",
     "المجموعة 5A عناصر ممثلة ينتهي توزيعها بالمستوى الفرعي p",
@@ -5392,7 +5391,7 @@
    "k": "app",
    "src": "الأداء المنزلي — الأسبوع التاسع · PDF صفحة ٢",
    "w": "العدد الذري = 54 + 2 + 7 + 1 = 64، وهو الجادولينيوم. آخر إلكترون دخل المستوى الفرعي 4f، وعناصر الفئة f التي يتتابع فيها امتلاء 4f هي اللانثانيدات، أي العناصر الانتقالية الداخلية من اللانثانيدات، وهي العبارة (ب). وليست انتقالية رئيسية لأن المستوى الفرعي الممتلئ الأخير f وليس d، وليست ممثلة لأن عناصر الفئة f ليست من الفئتين s أو p، وليست من الاكتنيدات لأن الاكتنيدات يتتابع فيها امتلاء 5f.",
-   "f": "Z = 64 (Gd), last e⁻ in 4f → lanthanide, inner transition",
+   "f": "Z = 64 (Gd)",
    "nx": [
     "العناصر الانتقالية الرئيسية آخر إلكترون فيها في المستوى الفرعي d",
     "",
@@ -5412,7 +5411,7 @@
    "k": "app",
    "src": "الأداء المنزلي — الأسبوع التاسع · PDF صفحة ٢",
    "w": "عدد البروتونات هو العدد الذري، أي Z = 9، وتوزيعه الإلكتروني 2 , 7، فعدد إلكترونات التكافؤ 7 وآخر مستوى مشغول هو الثاني، فيقع في المجموعة 17 (المجموعة 7A) والدورة الثانية، وهو الفلور. والعبارة (ب) هي الصحيحة. (أ) المجموعة 1 عناصرها لها إلكترون تكافؤ واحد، و(ج) المجموعة 7 عناصرها في الفئة d وعدد إلكترونات التكافؤ فيها مختلف، و(د) المجموعة 13 عناصرها لها ثلاثة إلكترونات تكافؤ.",
-   "f": "Z = 9 → 2,7 → group 17 (halogens)",
+   "f": "Z = 9 → 2,7",
    "nx": [
     "عناصر المجموعة 1 لها إلكترون تكافؤ واحد فقط",
     "",
@@ -5433,7 +5432,6 @@
    "src": "الأداء المنزلي — الأسبوع التاسع · PDF صفحة ٣",
    "img": "minlib/q/w9-q6-table.png",
    "w": "من الشكل: (A) توزيعه 2 , 8 , 8 فهو الأرجون، الدورة الثالثة والمجموعة 0. (B) توزيعه 2 , 7 فهو الفلور، الدورة الثانية والمجموعة 7A. (C) توزيعه 2 , 8 , 8 , 1 فهو البوتاسيوم، الدورة الرابعة والمجموعة 1A. (D) توزيعه 2 , 8 , 4 فهو السيليكون، الدورة الثالثة والمجموعة 4A. (E) توزيعه 2 , 8 , 5 فهو الفوسفور، الدورة الثالثة والمجموعة 5A. والشكل (ب) وحده يضعها في مواضعها: C في خلية المجموعة 1A بالدورة الرابعة أسفل العمود الأول، وD وE في صف الدورة الثالثة بالعمودين الرابع والخامس على الترتيب، وB في صف الدورة الثانية بالعمود السابع، وA في نهاية صف الدورة الثالثة في عمود الغازات النبيلة. أما (أ) فيضع B وE في صف الدورة الثالثة مع A ويضع C داخل صف الفئة d، و(ج) يجعل D وE في عمود واحد على دورتين مختلفتين ويضع B وA في صف الفئة d، و(د) يضع D أعلى C في عمود المجموعة 1A ويضع E وA وB في صف الفئة d. وملاحظة على الورقة: رقم هذا السؤال مطبوع «5-» مع أن ترقيم صفحة ٢ انتهى عند السؤال 5، وهو تكرار في الترقيم لم يُصلَح هنا.",
-   "f": "A=Ar, B=F, C=K, D=Si, E=P → option ب places all five in the right period and group",
    "nx": [
     "B وE في صف الدورة الثالثة مع A، وC داخل صف الفئة d — مواضع خاطئة",
     "",
@@ -5447,7 +5445,6 @@
    "k": "app",
    "src": "الأداء المنزلي — الأسبوع التاسع · PDF صفحة ٣",
    "ans": "1- لأن المستوى الفرعي (s) يتسع لإلكترونين فقط، فيمتلئ عمودان في الجدول الدوري هما المجموعة 1A والمجموعة 2A.\n2- لأن الدورة الأولى تحتوي على عنصري الهيدروجين والهيليوم فقط، والهيدروجين في المجموعة 1A والهيليوم غاز نبيل، ومستوى الطاقة الأول لا يحتوي على مستوى فرعي من النوع (p) حتى تنتهي به إلكترونات عنصر.\n3- لأن المستوى الفرعي (d) يتسع لعدد 10 إلكترونات، فتشغل عناصر الفئة (d) عشرة أعمدة في الجدول الدوري وهي المجموعات من 3B إلى 2B.\n4- لأن المستوى الفرعي (f) يتسع لعدد 14 إلكترونًا، ويوجد في الجدول الدوري مستويان فرعيان من النوع (f) هما 4f و 5f، فيكون مجموع عناصر الفئة (f) 14 + 14 = 28 عنصرًا.\n5- لأن عناصر المجموعة الواحدة لها نفس عدد إلكترونات التكافؤ في مستوى الطاقة الأخير، فتتشابه في طريقة فقدها أو اكتسابها للإلكترونات ومن ثم في خواصها الكيميائية.",
-   "f": "s = 2 columns (s holds 2e⁻); period 1 has no p; d = 10 columns (10e⁻); f = 2×14 = 28; same group = same valence electrons"
   },
   {
    "q": "أي من العناصر الاتية تتشابه في خواصها الفيزيائية و الكيميائية؟",
@@ -5462,7 +5459,6 @@
    "src": "التقييم الأسبوعي — الأسبوع التاسع · PDF صفحة ٥",
    "img": "minlib/q/w9-q7-table.png",
    "w": "من الجدول: R توزيعه 1s² 2s² 2p⁵ فالعدد الذري 9 وهو الفلور وينتهي بـ 2p⁵، وT توزيعه 2 , 8 وهو النيون، وX توزيعه 1s² 2s² 2p⁶ 3s² وهو الماغنسيوم، وZ توزيعه 2 , 8 , 7 وهو الكلور. التشابه في الخواص الفيزيائية والكيميائية يكون بين عناصر المجموعة الواحدة، والفلور والكلور كلاهما في المجموعة 17 ولهما 7 إلكترونات تكافؤ، فالإجابة (ج). أما (أ) و(ب) فتجمعان عناصر من مجموعات ودورات مختلفة، و(د) يجمع بين فلز وفلز آخر في مجموعتين مختلفتين (2A و 7A).",
-   "f": "R = F and Z = Cl, both group 17 → similar properties",
    "nx": [
     "R فلور في المجموعة 17 وT نيون غاز نبيل في المجموعة 0، فلا تتشابه خواصهما",
     "T نيون غاز نبيل وX ماغنسيوم فلز في المجموعة 2A",
@@ -5482,7 +5478,6 @@
    "k": "app",
    "src": "التقييم الأسبوعي — الأسبوع التاسع · PDF صفحة ٥",
    "w": "الفوسفور توزيعه 1s² 2s² 2p⁶ 3s² 3p³، فآخر إلكترون له في المستوى الفرعي 3p وعدد إلكترونات التكافؤ 5، فهو في المجموعة 15. والعنصر الذي يشبهه في الخواص هو الذي ينتهي توزيعه بالمستوى الفرعي 3p أيضًا، أي n = 3 و ℓ = 1، وهو العبارة (ج). و(أ) ℓ = 2 يعني المستوى الفرعي 3d، و(ب) n = 4 و ℓ = 0 يعني المستوى الفرعي 4s في الدورة الرابعة، و(د) n = 2 و ℓ = 1 يعني المستوى الفرعي 2p في الدورة الثانية. وملاحظة على الورقة: العبارة (ب) تطبع ℓ = 0 مع mℓ = -1، وهذه مجموعة أعداد كمية غير صحيحة لأن mℓ للمستوى الفرعي s يساوي صفرًا فقط.",
-   "f": "P ends in 3p³ → same group needs n=3, l=1 (option ج)",
    "nx": [
     "ℓ = 2 يعني المستوى الفرعي 3d وليس مستوى إلكترونات التكافؤ في الفوسفور",
     "n = 4 و ℓ = 0 يعني 4s في الدورة الرابعة، ومجموعته مختلفة عن 15",
@@ -5502,7 +5497,6 @@
    "k": "app",
    "src": "التقييم الأسبوعي — الأسبوع التاسع · PDF صفحة ٥",
    "w": "التوزيع ينتهي بالمستوى الفرعي 4f، وعناصر الفئة f التي يتتابع فيها امتلاء 4f هي اللانثانيدات، وهي العناصر الانتقالية الداخلية من الانثانيدات، فالإجابة (د). والعدد الذري لهذا العنصر = 54 + 2 + 7 + 1 = 64 وهو الجادولينيوم، وهو في الدورة السادسة لا الرابعة ولا الخامسة، وليس من الاكتنيدات لأن الاكتنيدات يتتابع فيها امتلاء 5f.",
-   "f": "ends in 4f⁷ → lanthanide (inner transition), Z = 64 Gd",
    "nx": [
     "الدورة الرابعة عناصرها لا تحتوي على المستوى الفرعي 4f المشغول",
     "الدورة الخامسة عناصرها تنتهي بالمستوى 5s و5p و4d",
@@ -5523,7 +5517,6 @@
    "src": "التقييم الأسبوعي — الأسبوع التاسع · PDF صفحة ٥",
    "img": "minlib/q/w9-q10-table.png",
    "w": "من الشكل: L في عمود المجموعة 1A بالدورة الثالثة، وM في عمود المجموعة 1A بالدورة الرابعة، وQ في أول أعمدة الفئة d فهو عنصر انتقالي، وR في عمود المجموعة 7A بالدورة الثانية، وT في عمود الغازات النبيلة بالدورة الثانية. والعناصر الممثلة هي عناصر الفئتين s و p ما عدا الغازات النبيلة، فتجتمع الصفة في L وM وR فقط، وهي العبارة (ج). و(أ) خطأ لأن Q عنصر انتقالي، و(ب) خطأ لأن T غاز نبيل وليس من العناصر الممثلة، و(د) خطأ لأن R في المجموعة 7A وليس غازًا نبيلًا؛ الغاز النبيل الوحيد في الشكل هو T.",
-   "f": "L, M (s-block) and R (group 7A) are representative; Q is transition, T is noble",
    "nx": [
     "Q يقع في أعمدة الفئة d فهو عنصر انتقالي وليس ممثلًا",
     "T غاز نبيل، والغازات النبيلة مستبعدة من العناصر الممثلة",
@@ -5537,7 +5530,6 @@
    "k": "app",
    "src": "التقييم الأسبوعي — الأسبوع التاسع · PDF صفحة ٦",
    "ans": "1- (a) التوزيع ينتهي بالمستوى الفرعي 2p، فالعنصر من الفئة p ومن العناصر الممثلة، وهو لافلز (النيتروجين 7N).\n(b) التوزيع ينتهي بالمستوى الفرعي 3d بعد 4s، فالعنصر من الفئة d ومن العناصر الانتقالية الرئيسية (المنجنيز 25Mn).\n(C) التوزيع ينتهي بالمستوى الفرعي 4p وهو ممتلئ، فالعنصر من الفئة p ومن العناصر الممثلة، وهو غاز نبيل (الكريبتون 36Kr).\n2- توزيع اللانثانوم [Xe] 6s² 5d¹، والإلكترون الذي له أعلى طاقة هو إلكترون 5d، وأعداد الكم له: n = 5 ، ℓ = 2 ، mℓ = -2 ، ms = -1/2. وموضع العنصر: الدورة السادسة، والمجموعة 3B، وهو أول عناصر اللانثانيدات (العناصر الانتقالية الداخلية).\n3- العنصر في المجموعة 2A والدورة الرابعة هو الكالسيوم 20Ca وتوزيعه [Ar] 4s²، وإلكترونات التكافؤ هما إلكترونَا المستوى الفرعي 4s، وطبقًا لمبدأ استبعاد باولي لا يمكن أن يتفق الإلكترونان في أعداد الكم الأربعة، فيكونان: الإلكترون الأول n = 4 ، ℓ = 0 ، mℓ = 0 ، ms = +1/2، والإلكترون الثاني n = 4 ، ℓ = 0 ، mℓ = 0 ، ms = -1/2.\n4- تُقرأ العبارة على أن المقصود مستوى الطاقة الرئيسي الثالث، وهو المستوى الذي يسبق المستوى الأخير في عنصر من الدورة الرابعة، ويحتوي على 14 إلكترونًا، فيكون توزيعه 3s² 3p⁶ 3d⁶، ومنه توزيع العنصر 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s² وهو الحديد 26Fe، والعنصر الذي يليه في نفس الدورة هو الكوبالت 27Co وتوزيعه 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁷ 4s². وملاحظة على الورقة: لو أُخذت العبارة على ظاهرها حرفيًا بأن المستوى «الثالث قبل الأخير» بالعد من المستوى الأخير للداخل، لكان المقصود مستوى الطاقة الثاني، وهو لا يتسع لأكثر من 8 إلكترونات، فلا يوجد عنصر يحقق ذلك، وبهذا القراءة لا تحدد بيانات الورقة إجابة.",
-   "f": "N = p/nonmetal; Mn = d/transition; Kr = p/noble; La: n=5,l=2,mℓ=-2,ms=-½, period 6 group 3B; Ca 4s² pair ms ±½; level 3 with 14e⁻ → Fe, then Co"
   },
   {
    "q": "السؤال الثالث: أكتب المصطلح العلمي:\n1- عناصر يتتابع فيها إمتلاء المستوي الفرعي (4f)\n2- عناصر يتتابع فيها إمتلاء المستوي الفرعي (5f)\n3- عناصر الفئة (s) و الفئة (p) ماعدا الغازات النبيلة\n4- عناصر يتتابع فيها إمتلاء المستوي الفرعي (d)\n5- عناصر الفئة (f) من الجدول الدوري",
@@ -5545,7 +5537,6 @@
    "k": "app",
    "src": "التقييم الأسبوعي — الأسبوع التاسع · PDF صفحة ٦",
    "ans": "1- اللانثانيدات.\n2- الاكتنيدات.\n3- العناصر الممثلة.\n4- العناصر الانتقالية (الرئيسية).\n5- العناصر الانتقالية الداخلية.",
-   "f": "4f = lanthanides; 5f = actinides; s+p minus noble gases = representative; d = transition; f = inner transition"
   }
  ]
 };
@@ -5582,7 +5573,6 @@
         k: 'app',
         src: CP2,
         w: 'الجملة تقول إن الشركتين عملتا معًا في مشروع واحد، فالكلمة المطلوبة تعني العمل المشترك: "co-operation". أما "location" فمعناها مكان ولا علاقة لها بإتمام المشروع، و"procession" موكب في احتفال، و"aggression" عدوان، وهو عكس ما تحتاجه شركتان لإتمام مشروع ناجح.',
-        f: 'two companies + one project → co-operation (working together)',
         nx: ['مكان، ولا علاقة له بإتمام المشروع', 'موكب في احتفال، ولا معنى له هنا', '', 'عدوان، وهو عكس التعاون المطلوب']
       },
       {
@@ -5592,7 +5582,6 @@
         k: 'app',
         src: CP2,
         w: 'الطرق والمستشفيات والمدارس هي الأنظمة الأساسية التي تحتاجها الدولة، وهذا معنى "infrastructure". و"partnership" شراكة بين طرفين، و"solidarity" تضامن بين الناس، و"resources" الموارد كالماء والمعادن، وليست الطرق والمباني نفسها.',
-        f: 'roads + hospitals + schools = infrastructure (basic systems)',
         nx: ['', 'شراكة بين طرفين، وليست أنظمة الدولة الأساسية', 'تضامن بين الناس', 'موارد مثل الماء والمعادن، وليست الطرق والمباني']
       },
       {
@@ -5602,7 +5591,6 @@
         k: 'app',
         src: CP2,
         w: 'كلمتا "between them" و"to promote trade and investment" تدلان على أن الدول تعمل معًا، فالكلمة هي "partnership". و"aggression" عدوان، و"isolation" انعزال وهو عكس التبادل التجاري، و"displacement" تهجير.',
-        f: 'trade and investment between countries → partnership',
         nx: ['عدوان، وهو نقيض التعاون التجاري', '', 'انعزال، وهو عكس التبادل التجاري', 'تهجير، ولا علاقة له بالاتفاق التجاري']
       },
       {
@@ -5612,7 +5600,6 @@
         k: 'app',
         src: CP2,
         w: '"Textiles" تعني الأقمشة والملابس المصنوعة منها، ومصر تصدّر منها كميات كبيرة، فالتعبير هو "high-quality textiles". و"electronics" ممكنة لغويًا لكنها ليست الصناعة التي تذكرها الوحدة لمصر، و"toys" ضيقة جدًا لتكون صادرًا وطنيًا رئيسيًا، و"texts" نصوص مكتوبة وليست سلعًا تُصدَّر.',
-        f: 'Egypt exports textiles (cloth and clothes)',
         nx: ['ممكنة لغويًا لكنها ليست الصادر الذي تذكره الوحدة لمصر', '', 'ضيقة جدًا لتكون صادرًا وطنيًا رئيسيًا', 'نصوص مكتوبة، وليست سلعًا تُصدَّر']
       },
       {
@@ -5622,7 +5609,6 @@
         k: 'app',
         src: CP2,
         w: '"Mutual trust" تعني أن كل طرف يثق في الآخر، وهذا ما تصفه عبارة "between the two sides". و"unilateral" من جانب واحد فقط، فلا تصف شيئًا بين طرفين، و"individual" فردي، و"independent" مستقل، وليست صفة للثقة المتبادلة.',
-        f: 'trust between two sides = mutual trust',
         nx: ['', 'من جانب واحد فقط، والسؤال يقول between the two sides', 'فردي، وليس بين طرفين', 'مستقل، وليست صفة للثقة المتبادلة']
       },
       {
@@ -5632,7 +5618,6 @@
         k: 'app',
         src: CP2,
         w: '"Geographical position" هي التعبير الثابت لموقع الدولة على الخريطة، والجزء الثاني من الجملة يفسر أهمية هذا الموقع للتجارة. و"displacement" تهجير أو إزاحة، و"isolation" انعزال وهو عكس دور مصر التجاري، و"operation" طريقة عمل شيء.',
-        f: "geographical position = where a country lies on the map",
         nx: ['تهجير أو إزاحة، وليست موقعًا جغرافيًا', 'انعزال، وهو عكس دور مصر التجاري', '', 'طريقة عمل شيء، ولا تصف موقع الدولة']
       },
       {
@@ -5642,7 +5627,6 @@
         k: 'app',
         src: CP2,
         w: '"Gateway" تعني مدخلًا أو ممرًا، والقناة هي الممر الذي تعبر منه السفن من بحر إلى آخر، فالتعبير "an important gateway for ships". و"barrier" و"obstacle" تعنيان شيئًا يمنع المرور، وهو عكس وظيفة القناة، و"door" تُستخدم للأبواب والغرف لا للممرات البحرية.',
-        f: 'canal = gateway for ships (a way through)',
         nx: ['حاجز يمنع المرور، وهو عكس وظيفة القناة', 'عائق يمنع المرور', 'تُستخدم للأبواب والغرف، لا للممرات البحرية', '']
       },
       {
@@ -5652,7 +5636,6 @@
         k: 'app',
         src: CP2,
         w: '"Initiatives" تعني خططًا أو إجراءات جديدة تُتخذ لحل مشكلة، وهذا يناسب "several new ... to encourage young people to start businesses". و"failures" إخفاقات، و"limitations" قيود تعوق المشروعات، و"speeches" خطب لا تقدم دعمًا فعليًا.',
-        f: 'new plans to encourage business = initiatives',
         nx: ['إخفاقات، ولا تشجع أحدًا', '', 'قيود، وهي تعوق المشروعات', 'خطب وكلمات، ولا تقدم دعمًا فعليًا']
       },
       {
@@ -5662,7 +5645,6 @@
         k: 'app',
         src: CP2,
         w: '"Stability" تعني الاستقرار، وهي القرين الطبيعي لكلمة "peace" وعكس "years of conflict". و"destruction" دمار و"distraction" تشتيت، وكلتاهما سلبية ولا تقترنان بالسلام، و"resource" مفردة ولا تناسب التركيب "peace and ...".',
-        f: 'peace and stability (opposite of conflict)',
         nx: ['دمار، وهو نتيجة الصراع لا نقيضه', 'تشتيت، ولا يقترن بالسلام', '', 'مورد، ومفرده لا يناسب peace and ...']
       },
       {
@@ -5672,7 +5654,6 @@
         k: 'app',
         src: CP2,
         w: '"Includes" تعني أن السعر يشمل هذه الأشياء كجزء من الإجمالي، وهو معنى الجملة. و"consists" يجب أن يتبعها "of" قبل القائمة: "consists of transportation..."، فلا تصح وحدها هنا، و"forms" تعني يشكّل أو يصنع، و"contains" تُستخدم للأشياء داخل وعاء مادي، والسعر لا يحتوي أشياء.',
-        f: 'price + list of items → includes',
         nx: ['يحتاج of قبل القائمة: consists of transportation', 'يعني يشكّل أو يصنع', 'تُستخدم للأشياء داخل وعاء مادي', '']
       },
 
@@ -5683,7 +5664,6 @@
         k: 'app',
         src: HW3,
         ans: 'Egypt is one of the most important countries in the world for several reasons.\n\nFirst, it has a unique geographical position. It lies where Africa, Asia and Europe meet, and it controls the Suez Canal, one of the busiest shipping routes in the world. Ships travelling between Europe and Asia pass through the canal, so Egypt plays a big part in international trade.\n\nSecond, Egypt has a long history and a rich culture. The pyramids, the temples and the museums attract millions of tourists every year, and tourism brings foreign currency and creates jobs.\n\nThird, Egypt has a large population and a growing economy. It exports textiles, fruit and vegetables, and it is developing new projects in industry and technology. It also co-operates with African countries in trade, education and health.\n\nFinally, Egypt is a centre of education, medicine and art in the region, and many students come from other countries to study in its universities. Because of all these things, Egypt is an important country, and its role in the world will grow.\n\n(نموذج إجابة من ١٧٤ كلمة، والورقة تطلب نحو ١٨٠ كلمة. الموضوع مطبوع على الورقة كما هو مكتوب أعلاه.)',
-        f: 'essay ~180 words: position and Suez Canal, history and tourism, exports and African co-operation, regional centre'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -5694,7 +5674,6 @@
         k: 'app',
         src: GA,
         w: 'التعبير "I used to walk" يدل على عادة متكررة في الماضي توقفت، وعبارة "When I lived in Alexandria" تحدد تلك الفترة الماضية. و"used for" تحتاج صيغة -ing مثل "used for walking"، و"am used to" في المضارع وتحتاج أيضًا -ing، و"used" وحدها لا تعطي معنى العادة في الماضي.',
-        f: 'past habit that has stopped = used to + infinitive',
         nx: ['يحتاج -ing: used for walking', 'مضارع ويحتاج -ing: am used to walking', 'لا تعطي معنى العادة في الماضي', '']
       },
       {
@@ -5704,7 +5683,6 @@
         k: 'app',
         src: GA,
         w: 'فعلان منتهيان بالترتيب: "packed her suitcase and took a taxi"، والماضي البسيط يُستخدم لكل خطوة في القصة. و"had taken" تجعل الركوب قبل التجهيز، و"was taking" تدل على استمرار لا على خطوة منتهية، و"taken" اسم مفعول يحتاج فعلًا مساعدًا.',
-        f: 'two finished past actions in order → past simple',
         nx: ['', 'يجعل الركوب قبل التجهيز', 'يدل على استمرار الفعل لا إتمامه', 'اسم مفعول يحتاج فعلًا مساعدًا']
       },
       {
@@ -5714,7 +5692,6 @@
         k: 'app',
         src: GA,
         w: '"in 1954" زمن ماض منته، فالمطلوب الماضي البسيط "won". و"wins" مضارع، و"was winning" تدل على استمرار حول ذلك الوقت لا على حدث منته، و"has won" مضارع تام، والمضارع التام لا يُستخدم مع زمن ماض محدد.',
-        f: 'finished past time (in 1954) → past simple won',
         nx: ['مضارع، والزمن ماض منته', 'يدل على استمرار لا على حدث منته', '', 'مضارع تام، ولا يُستخدم مع زمن ماض محدد']
       },
       {
@@ -5724,7 +5701,6 @@
         k: 'app',
         src: GA,
         w: 'ثلاثة أفعال منتهية بالترتيب: "finished ... checked ... and went"، والماضي البسيط يحفظ تتابع الأحداث. و"going" بلا فعل صحيح فتصبح الجملة بلا زمن، و"was going" استمراري ويقطع تتابع الخطوات المنتهية، و"gone" اسم مفعول يحتاج "have" أو "had".',
-        f: 'list of finished actions → past simple went',
         nx: ['', 'لا فعل صحيح به', 'استمراري، ويقطع تتابع الأحداث المنتهية', 'اسم مفعول يحتاج فعلًا مساعدًا']
       },
       {
@@ -5734,7 +5710,6 @@
         k: 'app',
         src: GA,
         w: 'بعد "I\'d rather" + شخص مختلف نستخدم الماضي البسيط للحديث عن الحاضر أو المستقبل: "I\'d rather you took". و"will take" و"to take" لا تأتيان في هذا التركيب أصلًا، و"take" تصح فقط عندما يكون الفاعل واحدًا: "I\'d rather take this opportunity".',
-        f: "I'd rather + person + past simple (unreal present/future)",
         nx: ['لا يأتي will بعد I\'d rather you', 'تصلح فقط عندما يكون الفاعل واحدًا: I\'d rather take', '', 'لا يأتي to بعد I\'d rather you']
       },
 
@@ -5746,7 +5721,6 @@
         k: 'app',
         src: GB,
         w: 'الهدف هو "to reduce the effects of climate change"، فالصفة يجب أن تكون إيجابية: "sustainable" تعني قابلة للاستمرار دون إضرار بالبيئة. و"harmful" و"dangerous" تزيد المشكلة، و"temporary" مؤقت وليست صفة حل.',
-        f: 'ways to reduce climate change → sustainable',
         nx: ['ضار، ويزيد المشكلة', 'مؤقت، وليس حلًا مستدامًا', 'خطير، ويزيد المشكلة', '']
       },
       {
@@ -5756,7 +5730,6 @@
         k: 'app',
         src: GB,
         w: '"We were having dinner" هو الفعل الأطول المستمر، و"the electricity went off" هو الفعل القصير الذي قطعه، فالقاعدة: ماضٍ مستمر + ماضٍ بسيط. و"goes" مضارع، و"was going" تجعل الفعلين ممتدين معًا، و"going" بلا فعل صحيح.',
-        f: 'long action (past continuous) interrupted by short action (past simple)',
         nx: ['مضارع، والجملة كلها في الماضي', 'يجعل الفعلين ممتدين معًا', '', 'لا فعل صحيح به']
       },
       {
@@ -5766,7 +5739,6 @@
         k: 'app',
         src: GB,
         w: 'المشروع "creates jobs"، وهذا هو التركيب الثابت لفرص العمل الجديدة. و"ignore" يتجاهل، و"waste" يهدر، و"destroy" يدمّر، ولا واحد منها ينتج آلاف الوظائف لأهل المكان.',
-        f: 'project + jobs → create jobs',
         nx: ['', 'يتجاهل، ولا ينتج وظائف', 'يهدر، ولا ينتج وظائف', 'يدمّر، وهو عكس المطلوب']
       },
       {
@@ -5776,7 +5748,6 @@
         k: 'app',
         src: GB,
         w: 'الجسر هو متلقي الفعل (شخص بناه)، فالمطلوب المبني للمجهول، و"more than a century ago" زمن ماض منته: "was built". و"is built" مضارع مبني للمجهول، و"were built" جمع و"the historic bridge" مفرد، و"was building" تجعل الجسر هو الذي يبني.',
-        f: 'receiver of the action + finished past → was built (passive)',
         nx: ['', 'مبني للمجهول في المضارع', 'جمع، والفاعل مفرد', 'يجعل الجسر هو الذي يبني']
       },
       {
@@ -5786,7 +5757,6 @@
         k: 'app',
         src: GB,
         w: '"Promote" تعني تدعم وتشجع، فالبرنامج الذي "promotes exercise" يشجع الطلاب على ممارسة الرياضة بانتظام. و"reduce" و"prevent" و"ignore" كلها عكس تشجيع الطلاب على الرياضة.',
-        f: 'encourage exercise → promote',
         nx: ['يقلل، وهو عكس التشجيع', 'يمنع، وهو عكس التشجيع', 'يتجاهل، وهو عكس التشجيع', '']
       },
 
@@ -5798,7 +5768,6 @@
         k: 'app',
         src: GC,
         w: '"Nowadays" تحتاج المضارع البسيط، والكلمة المحذوفة بعد الفراغ هي "overweight" التي تحتاج الفعل "be": "nowadays I am not [overweight]". و"don\'t" تحتاج فعلًا حركيًا بعدها، و"haven\'t" تحتاج اسم مفعول، و"won\'t" مستقبل ويتعارض مع "nowadays".',
-        f: 'nowadays + adjective → be in the present: am not',
         nx: ['يحتاج فعلًا حركيًا بعده', 'يحتاج اسم مفعول بعده', '', 'مستقبل، ويتعارض مع nowadays']
       },
       {
@@ -5808,7 +5777,6 @@
         k: 'app',
         src: GC,
         w: '"When I was ten" زمن ماض منته، فالمطلوب الماضي البسيط "took". و"take" مضارع، و"were taking" جمع مستمر و"my family" تأخذ فعلًا مفردًا، و"are taking" مضارع مستمر يتعارض مع زمن الماضي.',
-        f: 'finished past time → past simple took',
         nx: ['', 'مضارع، والزمن ماض', 'جمع، وmy family مفرد', 'مضارع مستمر، ويتعارض مع زمن الماضي']
       },
       {
@@ -5818,7 +5786,6 @@
         k: 'app',
         src: GC,
         w: 'الرجل متلقي الفعل والجملة تقول "by the police"، فالمطلوب المبني للمجهول، والزمن ماضٍ ("a few hours later" بعد "broke"): "was arrested". و"arrested" مبني للمعلوم ويعني أن الرجل هو من قبض على غيره، و"arresting" بلا فعل مساعد، و"be arrested" بلا زمن ويحتاج "was".',
-        f: 'by the police + past time → was arrested (passive)',
         nx: ['مبني للمعلوم، ويعني أن الرجل هو من قبض', '', 'لا فعل مساعد معه', 'بلا زمن، ويحتاج was']
       },
       {
@@ -5828,7 +5795,6 @@
         k: 'app',
         src: GC,
         w: 'المال الذي يُمنح للطلاب المتفوقين ليدرسوا في الجامعة هو "scholarship". و"taxes" ضرائب تُدفع للحكومة، و"salaries" أجور مقابل عمل، و"debts" ديون تُسَدّ.',
-        f: 'money to study at university = scholarship',
         nx: ['ضرائب تُدفع للحكومة', 'أجور مقابل عمل', 'ديون تُسَدّ', '']
       },
       {
@@ -5838,7 +5804,6 @@
         k: 'app',
         src: GC,
         w: '"Empower" تعني تمنح الشخص القدرة والثقة على فعل شيء، وهذا يناسب "develop their skills and find better jobs". و"limit" و"ignore" و"weaken" سلبية وتناقض الهدف في الجملة. وملاحظة على الورقة: هذا البند مرقوم "5.8." مع أن Group (C) يحتوي خمسة بنود فقط.',
-        f: 'give power to develop skills → empower',
         nx: ['يحدّ، ويعوق التطوير', 'يتجاهل، ولا يمنح قدرة', '', 'يضعف، وهو عكس المطلوب']
       }
     ]
@@ -5878,7 +5843,6 @@
         k: 'app',
         src: CP10,
         w: '"monitor the patients\' progress" أي يتابع تقدم المرضى، وهو عمل الطبيب. و"occur" يحدث، و"damage" يتلف، و"destroy" يدمر.',
-        f: 'the doctor monitors progress',
         nx: ['يحدث، ولا معنى له هنا', 'يتلف، وهو نقيض المتابعة', '', 'يدمر، وهو نقيض المتابعة']
       },
       {
@@ -5888,7 +5852,6 @@
         k: 'app',
         src: CP10,
         w: 'الأقمار الصناعية تتبع مسار الأعاصير: "help scientists to track hurricanes"، أي ترصد حركتها خطوة بخطوة. و"drill" يحفر أو يتدرب، و"shift" ينقل أو يغيّر. والخيار "forecast" يتصل بالتنبؤ بالطقس، لكن الفعل الذي يصف ما تفعله الأقمار الصناعية نفسها هو "track".',
-        f: 'satellites track hurricanes',
         nx: ['يحفر أو يتدرب، ولا معنى له هنا', 'ينقل أو يغيّر، ولا يعني التتبع', '', 'يتنبأ، وهو عمل العلماء لا الأقمار نفسها']
       },
       {
@@ -5898,7 +5861,6 @@
         k: 'app',
         src: CP10,
         w: '"Earthquakes usually occur suddenly" أي تحدث الزلازل فجأة، و"occur" تعني يحدث. و"advance" يتقدم، و"make" يصنع، و"issue" يصدر.',
-        f: 'earthquakes occur suddenly',
         nx: ['يتقدم، ولا يعني الحدوث', 'يصنع، ولا يصلح مع earthquakes', 'يصدر، ولا يصلح مع earthquakes', '']
       },
       {
@@ -5908,7 +5870,6 @@
         k: 'app',
         src: CP10,
         w: 'ما يسبب الزلازل عند حركته هو "Tectonic plates" أي الصفائح التكتونية. و"Kits" حقائب أو أطقم، و"Documents" مستندات، و"Humidity" رطوبة.',
-        f: 'tectonic plates cause earthquakes',
         nx: ['', 'حقائب أو أطقم، ولا تسبب زلازل', 'مستندات، ولا تسبب زلازل', 'رطوبة، ولا تسبب زلازل']
       },
       {
@@ -5918,7 +5879,6 @@
         k: 'app',
         src: CP10,
         w: '"After days of rain, the sun came out eventually" أي ظهرت الشمس في النهاية بعد أيام من المطر. و"humidity" رطوبة، و"friendly" ودود، و"quickly" بسرعة ولا تناسب "after days of rain".',
-        f: 'eventually = in the end',
         nx: ['', 'رطوبة، وهي اسم لا ظرف', 'ودود، ولا يصف ظهور الشمس', 'بسرعة، ولا يناسب بعد أيام من المطر']
       },
       {
@@ -5928,7 +5888,6 @@
         k: 'app',
         src: CP10,
         w: 'ما يُجهَّز للطوارئ هو "emergency kit" أي حقيبة طوارئ. و"prediction" تنبؤ، و"forecast" توقعات الطقس، و"shift" تغيير أو وردية.',
-        f: 'an emergency kit ready',
         nx: ['تنبؤ، ولا يُجهَّز', 'توقعات، ولا تُجهَّز', '', 'تغيير أو وردية، ولا معنى له هنا']
       },
       {
@@ -5938,7 +5897,6 @@
         k: 'app',
         src: CP10,
         w: 'من يدرس الطقس ويقدم تقارير عنه هم "Meteorologists" أي علماء الأرصاد الجوية. و"Evacuations" عمليات إخلاء، و"Kits" حقائب، و"Documents" مستندات، ولا واحدة تصف أشخاصًا.',
-        f: 'meteorologists study and report the weather',
         nx: ['', 'عمليات إخلاء، وليست أشخاصًا', 'حقائب، وليست أشخاصًا', 'مستندات، وليست أشخاصًا']
       },
       {
@@ -5948,7 +5906,6 @@
         k: 'app',
         src: CP10,
         w: 'المقارنة بين سيارتين تحتاج صيغة المقارنة مع "than": "Our car is bigger than yours". و"bigger" بلا than، و"the biggest" تفضيل، و"better" بلا than.',
-        f: 'bigger than (comparison between two)',
         nx: ['', 'ناقصة، وتحتاج than', 'تفضيل، ولا يصلح للمقارنة بين اثنين', 'ناقصة، وتحتاج than']
       },
       {
@@ -5958,7 +5915,6 @@
         k: 'app',
         src: CP10,
         w: 'المقارنة بين نوعين من الاختبارات تحتاج "more difficult than": "Maths tests are more difficult than English tests"، ويؤكدها "I find them complicated". و"difficult" بلا مقارنة، و"more difficult" بلا than، و"less difficult" تعني أقل صعوبة وهو نقيض المراد.',
-        f: 'more difficult than',
         nx: ['صفة بلا مقارنة', 'ناقصة، وتحتاج than', '', 'تعني أقل صعوبة، وهو نقيض المراد']
       },
       {
@@ -5968,7 +5924,6 @@
         k: 'app',
         src: CP10,
         w: 'لتحديد مقدار الزيادة قبل صيغة المقارنة نستخدم "a little": "a little hotter than yesterday". و"little" بلا أداة لا تصلح هنا، و"less" و"the least" تعنيان الأقل ولا تصلحان قبل "hotter".',
-        f: 'a little hotter than',
         nx: ['', 'ناقصة، وتحتاج a', 'تعني أقل، ولا تصلح قبل hotter', 'تفضيل، ولا يصلح هنا']
       },
 
@@ -5979,7 +5934,6 @@
         k: 'app',
         src: HW10,
         ans: 'نموذج مقال (١٧٩ كلمة، والورقة تطلب نحو ١٨٠):\n\nThe Importance of Eating Healthy Food\n\nWhat we put on our plate affects far more than our weight. Healthy food gives the body steady energy, so a student who eats a proper breakfast can follow a lesson instead of fighting sleep. It also builds strong bones and muscles, and it protects the heart and the brain over the years. Poor food works the other way: too much sugar and oil leads to weight gain, weak teeth and illnesses that cost a family a great deal of money and worry.\n\nEating well does not have to be expensive. Beans, eggs, vegetables, fruit and fresh bread cost less than packaged snacks and fizzy drinks, and water is the cheapest drink of all. The real difficulty is habit, so the change should start small: one home-cooked meal a day, a piece of fruit instead of sweets, and reading the labels before buying.\n\nFamilies, schools and the government all have a part to play. A country whose people eat well spends less on hospitals and gets more work and better study from them.\n\nملاحظة على البناء: مقدمة عن أثر الغذاء، ثم فوائد الغذاء الصحي وأضرار غيره، ثم تكلفته وحلول العادة، ثم دور الأسرة والمدرسة والدولة.',
-        f: 'essay: effect on body, cost, habits, shared responsibility'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -5989,7 +5943,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Ayman is older than Ali.\nالسبب: "Ali isn\'t as young as Ayman" تعني أن عليًا أكبر سنًا من أيمن، أي أن أيمن أصغر؛ فإعادة الصياغة بالبدء بأيمن تحتاج نقيض "young" وهو "older".',
-        f: 'isn\'t as young as → Ayman is older than Ali'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n2) Homework is more important than watching television. (less)',
@@ -5997,7 +5950,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Watching television is less important than homework.\nالسبب: الكلمة المطلوبة "less" تقلب طرفي المقارنة، فيصبح التلفاز أقل أهمية من الواجب، وهو المعنى نفسه.',
-        f: 'more important → less important (sides swapped)'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n3) Mohamed Salah is a quick runner on the pitch. (quickly)',
@@ -6005,7 +5957,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Mohamed Salah runs quickly on the pitch.\nالسبب: الكلمة المطلوبة "quickly" ظرف، فيُحوَّل التركيب من "is a quick runner" إلى فعل + ظرف: "runs quickly".',
-        f: 'is a quick runner → runs quickly'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n4) Huda is the most beautiful girl in the village. (No girl)',
@@ -6013,7 +5964,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: No girl in the village is as beautiful as Huda.\nالسبب: التفضيل "the most beautiful" يُعاد صياغته بنفي التساوي: "No girl ... is as beautiful as Huda". ويصح أيضًا: No girl in the village is more beautiful than Huda.',
-        f: 'superlative → No girl is as beautiful as'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n5) Eman behaves politely with her classmates. (polite)',
@@ -6021,7 +5971,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Eman is polite with her classmates.\nالسبب: الكلمة المطلوبة "polite" صفة، فتأتي بعد فعل الكينونة "is" لتصف إيمان نفسها، بدلًا من الظرف "politely" الذي يصف سلوكها.',
-        f: 'behaves politely → is polite'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -6031,7 +5980,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: Ahmed is the best in the class.\nالسبب: نفي وجود من هو أفضل منه في الفصل يعني أنه الأفضل، فيُصاغ بالتفضيل "the best".',
-        f: 'No one is better than → Ahmed is the best'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n2) Nobody in our village is wealthier than my uncle. (My uncle)',
@@ -6039,7 +5987,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: My uncle is the wealthiest man in our village.\nالسبب: نفي وجود من هو أغنى منه في القرية يعني أنه الأغنى فيها، فيُصاغ بالتفضيل "the wealthiest".',
-        f: 'Nobody is wealthier than → My uncle is the wealthiest'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n3) Mona isn\'t as old as Amira. (Amira)',
@@ -6047,7 +5994,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: Amira is older than Mona.\nالسبب: "Mona isn\'t as old as Amira" تعني أن منى أصغر، أي أن أميرة أكبر، فتُصاغ بالبدء بأميرة مع نقيض "old" وهو "older".',
-        f: 'isn\'t as old as → Amira is older than Mona'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n4) Eman behaves politely with her classmates. (polite)',
@@ -6055,7 +6001,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: Eman is polite with her classmates.\nالسبب: الكلمة المطلوبة "polite" صفة، فتأتي بعد فعل الكينونة "is" لتصف إيمان نفسها بدلًا من الظرف "politely".',
-        f: 'behaves politely → is polite'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n5) Sarah is the oldest of the three sisters. (No girl)',
@@ -6063,7 +6008,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: None of the three sisters is as old as Sarah.\nالسبب: التفضيل "the oldest" يُعاد صياغته بنفي التساوي: "No girl ... is as old as Sarah". ويصح أيضًا: Sarah is older than both of her sisters.',
-        f: 'superlative → No girl is as old as Sarah'
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -6073,7 +6017,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: She is the most beautiful girl I\'ve ever seen in the village.\nالسبب: التركيب "such a beautiful girl" مع "never" يعني أنها الأجمل في تجربة المتكلم، فتُصاغ بالتفضيل "the most beautiful" مع "I\'ve ever seen".',
-        f: 'such a beautiful girl + never → the most beautiful I have ever seen'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n2) No one is taller than Hassan in the class. (the tallest)',
@@ -6081,7 +6024,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: Hassan is the tallest in the class.\nالسبب: نفي وجود من هو أطول منه في الفصل يعني أنه الأطول، فيُصاغ بالتفضيل "the tallest".',
-        f: 'No one is taller than → Hassan is the tallest'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n3) Watching television makes me happier than doing homework. (Doing homework)',
@@ -6089,7 +6031,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: Doing homework makes me less happy than watching television.\nالسبب: البدء بـ"Doing homework" يقلب المقارنة، فيصبح الواجب أقل إسعادًا من التلفاز: "less happy than".',
-        f: 'happier than → less happy than (reversed)'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n4) My car is less expensive than your car. (as……..as)',
@@ -6097,7 +6038,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: My car is not as expensive as your car.\nالسبب: "less expensive than" تعني أن سيارتي أرخص، أي أنها ليست بغلو سيارة الطرف الآخر: "not as expensive as".',
-        f: 'less expensive than → not as expensive as'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in the brackets to give the same meaning:\n5) The Nile is the longest river in the word. (longer)',
@@ -6105,7 +6045,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: The Nile is longer than any other river in the world.\nالسبب: التفضيل "the longest river" يُعاد صياغته بـ"longer than any other" للحفاظ على المعنى نفسه. وملاحظة على الورقة: تُطبع "in the word" وفيها كلمة "word" بدل "world"، وهو خطأ طباعي واضح، والصواب "in the world".',
-        f: 'the longest river → longer than any other river'
       }
     ]
   };
@@ -6144,7 +6083,6 @@
         k: 'app',
         src: CP11,
         w: '"Lies can spread quickly through social media" أي تنتشر الأكاذيب بسرعة عبر وسائل التواصل. و"spread" تعني ينتشر. وملاحظة على الورقة: الخيار "cite" مطبوع مرتين، في b وفي d، وكلاهما لا يصلح هنا لأن "cite" تعني يستشهد أو يذكر مصدرًا.',
-        f: 'lies spread quickly',
         nx: ['', 'يستشهد بمصدر، ولا يصف انتشار الكذب', 'يُثير أو يُحدِث، ولا يعني الانتشار', 'مطبوع مكررًا مثل b، ولا يصلح هنا']
       },
       {
@@ -6154,7 +6092,6 @@
         k: 'app',
         src: CP11,
         w: 'الجملة منفية بـ"haven\'t seen"، والسؤال المذيّل يكون مثبتًا وبالفعل المساعد نفسه: "We haven\'t seen that movie, have we?" أي ألم نشاهد هذا الفيلم؟',
-        f: 'negative statement → positive tag with the same auxiliary',
         nx: ['', 'المذيّل يجب أن يكون مثبتًا بعد جملة منفية', 'الفعل المساعد في الجملة هو have وليس do', 'الجملة في المضارع التام وليست في الماضي البسيط']
       },
       {
@@ -6164,7 +6101,6 @@
         k: 'app',
         src: CP11,
         w: '"Social media uses algorithms to show posts" أي تستخدم وسائل التواصل الخوارزميات لعرض المنشورات، وهي برامج ترتّب ما يظهر لك. و"drills" تدريبات، و"guidelines" إرشادات، و"plates" أطباق أو صفائح.',
-        f: 'social media uses algorithms',
         nx: ['تدريبات، ولا تعرض المنشورات', 'إرشادات، وهي قواعد لا برامج عرض', '', 'أطباق أو صفائح، ولا معنى لها هنا']
       },
       {
@@ -6174,7 +6110,6 @@
         k: 'app',
         src: CP11,
         w: '"The teacher held a debate about fake news" أي أقام المعلم مناظرة حول الأخبار المزيفة. و"held a debate" تعبير شائع. و"evacuation" إخلاء، و"disaster" كارثة، و"forecast" تنبؤ.',
-        f: 'held a debate',
         nx: ['', 'إخلاء، ولا يُقام حول موضوع للنقاش', 'كارثة، ولا تعني المناقشة', 'تنبؤ، ولا يُقام حول الأخبار المزيفة']
       },
       {
@@ -6184,7 +6119,6 @@
         k: 'app',
         src: CP11,
         w: '"Media manipulation is used to change people\'s opinions" أي يُستخدم التلاعب الإعلامي لتغيير آراء الناس، وهو عنوان الوحدة الخامسة نفسها: "Media Manipulation". و"forecast" تنبؤ، و"humidity" رطوبة، و"kit" حقيبة عُدّة.',
-        f: 'media manipulation changes opinions',
         nx: ['', 'تنبؤ، ولا يغيّر الآراء', 'رطوبة، ولا علاقة لها بالإعلام', 'حقيبة عُدّة، ولا معنى لها هنا']
       },
       {
@@ -6194,7 +6128,6 @@
         k: 'app',
         src: CP11,
         w: '"Governments use regulation to control harmful content" أي تستخدم الحكومات اللوائح لضبط المحتوى الضار. و"regulation" تعني لائحة أو تنظيم. و"triggers" محفّزات، و"perishable" سريع التلف، و"supplies" إمدادات.',
-        f: 'governments use regulation',
         nx: ['محفّزات، ولا تضبط المحتوى', 'سريع التلف، وهي صفة لا وسيلة ضبط', 'إمدادات، ولا علاقة لها بالمحتوى', '']
       },
       {
@@ -6204,7 +6137,6 @@
         k: 'app',
         src: CP11,
         w: 'الفعل "came" في الماضي البسيط، فالمذيّل يكون بـ"didn\'t" مع الضمير "he": "The boy came late to class, didn\'t he?"',
-        f: 'past simple → didn\'t + pronoun',
         nx: ['الفعل came وليس was', 'المذيّل يستخدم ضميرًا لا اسمًا', 'الجملة في الماضي وليست في المضارع', '']
       },
       {
@@ -6214,7 +6146,6 @@
         k: 'app',
         src: CP11,
         w: '"hardly" كلمة نفي في المعنى، فتُعامل الجملة كمنفية ويكون المذيّل مثبتًا: "He can hardly swim, can he?" أي إنه بالكاد يستطيع السباحة، أليس كذلك؟',
-        f: 'hardly makes the statement negative → positive tag',
         nx: ['المذيّل بعد hardly يكون مثبتًا', '', 'الفعل المساعد في الجملة هو can', 'الجملة في المضارع وليست في الماضي']
       },
       {
@@ -6224,7 +6155,6 @@
         k: 'app',
         src: CP11,
         w: '"Nobody" نفي في المعنى، والمذيّل يعود على الفاعل بضمير الجمع "they" ويكون مثبتًا: "Nobody ... believes ..., do they?" والفعل الرئيسي في الجملة "believes" في المضارع البسيط، فالمذيّل بـ"do".',
-        f: 'nobody → they, positive tag, present simple',
         nx: ['', 'المذيّل يعود على nobody بـthey لا على الفعل التابع', 'الجملة منفية في المعنى فالمذيّل مثبت', 'الفعل الرئيسي في المضارع لا في الماضي']
       },
       {
@@ -6234,7 +6164,6 @@
         k: 'app',
         src: CP11,
         w: 'الفعل الرئيسي في الجملة هو "was"، والمذيّل يعود على "One of the things" بالمفرد الغائب "it": "One of the things ... was breaking ice floes ..., wasn\'t it?"',
-        f: 'main verb was → wasn\'t it',
         nx: ['didn\'t I يعود على used to، وهي ليست الفعل الرئيسي هنا', '', 'الفعل was في الماضي وليس في المضارع', 'لا يوجد would في الجملة']
       },
 
@@ -6245,7 +6174,6 @@
         k: 'app',
         src: HW11,
         ans: 'الإجابة: ينبغي أن نبذل قصارى جهدنا لجذب المزيد والمزيد من السياح بهدف زيادة دخلنا القومي.\nالسبب: "do our best" = نبذل قصارى جهدنا، و"more and more tourists" = المزيد والمزيد من السياح، و"with the aim of increasing" = بهدف زيادة، و"our national income" = دخلنا القومي.',
-        f: 'do our best / with the aim of / national income'
       },
       {
         q: 'Translate into Arabic:\n2) We should honour great writers and thinkers, especially those who have published distinguished works.',
@@ -6253,7 +6181,6 @@
         k: 'app',
         src: HW11,
         ans: 'الإجابة: ينبغي أن نُكرم الكتاب والمفكرين العظماء، وخاصة الذين نشروا أعمالًا متميزة.\nالسبب: "honour" = يُكرم أو يُجِلّ، و"writers and thinkers" = الكتاب والمفكرين، و"especially those who" = وخاصة الذين، و"have published distinguished works" = نشروا أعمالًا بارزة أو متميزة.',
-        f: 'honour / thinkers / distinguished works'
       },
       {
         q: 'Translate into English:\n3) ان البدء في مدرسة جديدة أمر صعب للغاية لأنك لا تملك أصدقاء هناك لمساعدتك. من السهل جدًا أن تشعر بالتوتر، لكن الأمور ستصبح أسهل.',
@@ -6261,7 +6188,6 @@
         k: 'app',
         src: HW11,
         ans: 'الإجابة: Starting at a new school is very difficult because you have no friends there to help you. It is very easy to feel nervous, but things will get easier.\nالسبب: "البدء في مدرسة جديدة" تُترجم بـ"Starting at a new school" وفاعلها فعل مُصدر، و"صعب للغاية" = very difficult، و"لا تملك أصدقاء هناك لمساعدتك" = you have no friends there to help you، و"من السهل جدًا أن تشعر بالتوتر" = It is very easy to feel nervous، و"ستصبح أسهل" = will get easier.',
-        f: 'starting at a new school / feel nervous / get easier'
       },
       {
         q: 'Translate into English:\n4) تمتلك مصر كل مقومات السياحة البيئية مثل المحميات الطبيعية والواحات الرائعة والشواطىء البعيدة عن المناطق المأهولة بالسكان.',
@@ -6269,7 +6195,6 @@
         k: 'app',
         src: HW11,
         ans: 'الإجابة: Egypt has all the elements of eco-tourism, such as natural reserves, wonderful oases and beaches far from inhabited areas.\nالسبب: "تمتلك كل مقومات" = has all the elements of، و"السياحة البيئية" = eco-tourism، و"المحميات الطبيعية" = natural reserves، و"الواحات الرائعة" = wonderful oases، و"الشواطىء البعيدة عن المناطق المأهولة بالسكان" = beaches far from inhabited areas.',
-        f: 'eco-tourism / natural reserves / inhabited areas'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -6280,7 +6205,6 @@
         k: 'app',
         src: GA,
         w: '"The news is only reliable if it comes from experts" أي الخبر موثوق فقط إذا جاء من خبراء. و"reliable" تعني موثوقًا. و"perishable" سريع التلف، و"misleading" مضلل، و"sensational" مثير أو مبالغ فيه.',
-        f: 'reliable news from experts',
         nx: ['سريع التلف، وهي صفة للطعام لا للخبر', 'مضلل، وهو نقيض المعنى المقصود', '', 'مثير، ولا يعني الموثوقية']
       },
       {
@@ -6290,7 +6214,6 @@
         k: 'app',
         src: GA,
         w: '"The act of taking something away" هو الإزالة أو الإبعاد، أي "removal"، وهي الاسم من الفعل "remove" الذي يعني يُزيل. و"arrival" وصول، و"survival" بقاء، و"refusal" رفض.',
-        f: 'taking away = removal',
         nx: ['وصول، وهو نقيض الإزالة', 'بقاء، ولا يعني الإزالة', 'رفض، ولا يعني الإزالة', '']
       },
       {
@@ -6300,7 +6223,6 @@
         k: 'app',
         src: GA,
         w: '"they refused to cite the information they mentioned before" أي رفضوا أن يستشهدوا بالمعلومات التي ذكروها سابقًا. و"cite" تعني يستشهد أو يذكر مصدرًا، وهي من مفردات الوحدة. و"follow" يتبع، و"sting" يلسع، و"pay" يدفع.',
-        f: 'cite information',
         nx: ['', 'يتبع، ولا يصلح مع ذكر المصدر', 'يلسع، ولا معنى له هنا', 'يدفع، ولا معنى له هنا']
       },
       {
@@ -6310,7 +6232,6 @@
         k: 'app',
         src: GA,
         w: '"hardly" تجعل الجملة منفية في المعنى، فالمذيّل يكون مثبتًا وبالفعل "did" لأن "ate" في الماضي: "You hardly ate anything at the party, did you?"',
-        f: 'hardly → positive tag, past simple',
         nx: ['', 'المذيّل بعد hardly يكون مثبتًا', 'المذيّل يعود على you لا على I', 'الفعل في الماضي فيكون did']
       },
       {
@@ -6320,7 +6241,6 @@
         k: 'app',
         src: GA,
         w: '"Yara\'s got" هي صيغة مختصرة لـ"Yara has got"، والفعل المساعد هو "has"، فالمذيّل "hasn\'t she": "Yara\'s got a new laptop, hasn\'t she?"',
-        f: "Yara's got = has got → hasn't she",
         nx: ['الفعل المساعد has وليس did', 'المذيّل يجب أن يكون منفيًا بعد جملة مثبتة', '', 'الفعل المساعد has وليس is']
       },
 
@@ -6332,7 +6252,6 @@
         k: 'app',
         src: GB,
         w: '"Some parents are very strict to ensure their children won\'t do something wrong" أي بعض الآباء حازمون جدًا لضمان ألا يخطئ أطفالهم. و"strict" صفة تعني حازمًا. و"district" منطقة، و"restriction" قيد، و"restricted" مقيَّد.',
-        f: 'parents are strict',
         nx: ['منطقة، وهي اسم لا صفة', '', 'قيد، وهي اسم لا صفة', 'مقيَّد، ولا تصف الآباء في هذا المعنى']
       },
       {
@@ -6342,7 +6261,6 @@
         k: 'app',
         src: GB,
         w: '"When you\'re obliged to do something, it\'s compulsory to do it" أي عندما تكون مُلزمًا بعمل شيء فهو إلزامي. و"compulsory" تعني إلزاميًا، وهي مقابل "obliged". و"optional" اختياري، و"forbidden" محرَّم، و"unnecessary" غير ضروري.',
-        f: 'obliged = compulsory',
         nx: ['اختياري، وهو نقيض الإلزام', 'محرَّم، ولا يعني الإلزام', '', 'غير ضروري، وهو نقيض الإلزام']
       },
       {
@@ -6352,7 +6270,6 @@
         k: 'app',
         src: GB,
         w: 'الجملة منفية بـ"am not"، فالمذيّل يكون مثبتًا بنفس الفعل المساعد وبضمير المتكلم: "I am not very good at painting, am I?"',
-        f: 'negative statement with am → positive tag am I',
         nx: ['', 'صيغة غير صحيحة، والمذيّل يكون مثبتًا', 'المذيّل يعود على I لا على you', 'المذيّل يجب أن يكون مثبتًا بعد جملة منفية']
       },
       {
@@ -6362,7 +6279,6 @@
         k: 'app',
         src: GB,
         w: '"We asked an expert about the issue" أي سألنا خبيرًا عن المسألة. و"expert" تعني خبيرًا، وهي تبدأ بحرف متحرك فتأخذ "an". و"misprint" خطأ مطبعي، و"algorithm" خوارزمية، و"deception" خداع.',
-        f: 'asked an expert',
         nx: ['', 'خطأ مطبعي، ولا يُسأل عن مسألة', 'خوارزمية، ولا تُسأل', 'خداع، ولا يُسأل']
       },
       {
@@ -6372,7 +6288,6 @@
         k: 'app',
         src: GB,
         w: '"The new app uses algorithms to recommend videos" أي يستخدم التطبيق الجديد الخوارزميات لاقتراح الفيديوهات. و"algorithms" جمع "algorithm" أي خوارزمية. و"drills" تدريبات، و"perishable" سريع التلف، و"kits" حقائب عُدّة.',
-        f: 'app uses algorithms',
         nx: ['تدريبات، ولا تقترح الفيديوهات', 'سريع التلف، وهي صفة لا وسيلة', '', 'حقائب عُدّة، ولا معنى لها هنا']
       },
 
@@ -6384,7 +6299,6 @@
         k: 'app',
         src: GC,
         w: '"People had a heated debate about censorship" أي دار بين الناس نقاش حاد حول الرقابة. و"a heated debate" تعبير ثابت معناه مناظرة محتدة. و"supplies" إمدادات، و"shift" تغيّر أو وردية، و"intensity" شدة.',
-        f: 'a heated debate',
         nx: ['', 'إمدادات، ولا يدور حول موضوع', 'تغيّر أو وردية، ولا يدور حول موضوع', 'شدة، وهي اسم لا شيء يُدار']
       },
       {
@@ -6394,7 +6308,6 @@
         k: 'app',
         src: GC,
         w: 'الجملة منفية بـ"am not"، فالمذيّل يكون مثبتًا وبضمير المتكلم "I" مع الفعل "am": "I am not travelling with you tomorrow, am I?"',
-        f: 'negative statement with am → am I',
         nx: ['صيغة غير صحيحة، والمذيّل مثبت', 'المذيّل يعود على I لا على you', '', 'المذيّل يجب أن يكون مثبتًا بعد جملة منفية']
       },
       {
@@ -6404,7 +6317,6 @@
         k: 'app',
         src: GC,
         w: '"seldom" تجعل الجملة منفية في المعنى، فالمذيّل يكون مثبتًا وبالفعل "does" لأن "sleeps" في المضارع البسيط: "He seldom sleeps after lunch, does he?"',
-        f: 'seldom → positive tag, present simple',
         nx: ['', 'المذيّل يعود على he لا على they', 'الفعل الرئيسي sleeps فيكون does', 'الجملة منفية في المعنى فالمذيّل مثبت بـdoes']
       },
       {
@@ -6414,7 +6326,6 @@
         k: 'app',
         src: GC,
         w: '"Always check sources before sharing a story" أي تحقق من المصادر دائمًا قبل مشاركة خبر. و"sources" جمع "source" أي مصدر. و"disasters" كوارث، و"transparency" شفافية، و"kit" حقيبة عُدّة.',
-        f: 'check sources',
         nx: ['', 'كوارث، ولا تُتحقق قبل النشر', 'شفافية، وهي صفة لا شيء يُتحقق منه', 'حقيبة عُدّة، ولا معنى لها هنا']
       },
       {
@@ -6424,7 +6335,6 @@
         k: 'app',
         src: GC,
         w: '"Advertisements try to affect our emotions" أي تحاول الإعلانات التأثير في مشاعرنا. و"emotions" جمع "emotion" أي مشاعر. و"plates" أطباق، و"perishable" سريع التلف، و"humidity" رطوبة.',
-        f: 'ads affect our emotions',
         nx: ['', 'أطباق، ولا تتأثر بالإعلانات', 'سريع التلف، وهي صفة لا اسم مشاعر', 'رطوبة، ولا علاقة لها بالإعلانات']
       }
     ]
@@ -6464,7 +6374,6 @@
         k: 'app',
         src: CP12,
         w: '"Dangerous posts may need removal from the internet" أي قد تحتاج المنشورات الخطرة إلى إزالة من الإنترنت. و"removal" الاسم من "remove" أي يُزيل. و"shift" تغيّر أو وردية، و"strike" إضراب أو ضربة، و"supplies" إمدادات.',
-        f: 'posts need removal',
         nx: ['تغيّر أو وردية، ولا معنى لها هنا', 'إضراب أو ضربة، ولا معنى لها هنا', '', 'إمدادات، ولا معنى لها هنا']
       },
       {
@@ -6474,7 +6383,6 @@
         k: 'app',
         src: CP12,
         w: '"The news channel follows strict regulations" أي تتبع القناة الإخبارية لوائح صارمة. و"regulations" جمع "regulation" أي لائحة أو تنظيم. و"spreads" انتشار، و"misprints" أخطاء مطبعية، و"emotions" مشاعر.',
-        f: 'follows strict regulations',
         nx: ['', 'انتشار، ولا تُتبع', 'أخطاء مطبعية، ولا تُتبع', 'مشاعر، ولا تُتبع']
       },
       {
@@ -6484,7 +6392,6 @@
         k: 'app',
         src: CP12,
         w: '"Honest reporting requires transparency and accuracy" أي يحتاج التقرير الصادق إلى شفافية ودقة. و"transparency" تعني شفافية، وهي من مفردات الوحدة. و"misprints" أخطاء مطبعية، و"supplies" إمدادات، و"strikes" إضرابات.',
-        f: 'transparency and accuracy',
         nx: ['أخطاء مطبعية، وهي نقيض الصدق', '', 'إمدادات، ولا علاقة لها بالتقارير', 'إضرابات، ولا علاقة لها بالتقارير']
       },
       {
@@ -6494,7 +6401,6 @@
         k: 'app',
         src: CP12,
         w: 'الفعل "warn" يأخذ حرف الجر "about": "warn our children about the bad effects" أي نحذّر أطفالنا من الآثار السيئة. ويأتي أيضًا "warn somebody of something"، وأما "warn against" فتعني ينصح بالابتعاد عن شيء.',
-        f: 'warn somebody about something',
         nx: ['حرف جر غير صحيح مع warn', 'حرف جر غير صحيح مع warn', '', 'حرف جر غير صحيح مع warn']
       },
       {
@@ -6504,7 +6410,6 @@
         k: 'app',
         src: CP12,
         w: '"it\'s necessary to verify the facts before sharing the news" أي من الضروري التحقق من الحقائق قبل نشر الخبر. و"verify" تعني يتحقق من. و"disappear" يختفي، و"discourage" يُثبّط، و"modify" يُعدّل.',
-        f: 'verify the facts',
         nx: ['يختفي، ولا يصلح مع facts', 'يُثبّط، ولا يصلح مع facts', '', 'يُعدّل، وهو تغيير للحقائق لا تحقق منها']
       },
       {
@@ -6514,7 +6419,6 @@
         k: 'app',
         src: CP12,
         w: 'الجملة منفية بـ"am not"، فالمذيّل يكون مثبتًا وبضمير المتكلم: "I am not pleased with the latest news, am I?"',
-        f: 'negative statement with am → positive tag am I',
         nx: ['صيغة غير صحيحة، والمذيّل يكون مثبتًا', 'المذيّل يعود على I لا على you', '', 'المذيّل يجب أن يكون مثبتًا بعد جملة منفية']
       },
       {
@@ -6524,7 +6428,6 @@
         k: 'app',
         src: CP12,
         w: '"seldom" تجعل الجملة منفية في المعنى، فالمذيّل يكون مثبتًا وبالفعل "does" لأن "sleeps" في المضارع البسيط: "He seldom sleeps after lunch, does he?" وملاحظة: هذا البند مطبوع كما هو في ورقة الأسبوع الحادي عشر (Group C البند ٣)، أي تكرار من الوزارة لا خطأ.',
-        f: 'seldom → positive tag, present simple',
         nx: ['', 'المذيّل يعود على he لا على they', 'الفعل الرئيسي sleeps فيكون does', 'الجملة منفية في المعنى فالمذيّل مثبت بـdoes']
       },
       {
@@ -6534,7 +6437,6 @@
         k: 'app',
         src: CP12,
         w: 'الشرط الثاني يستخدم "would" في جواب الشرط، والجملة مثبتة فالمذيّل يكون منفيًا: "you would play the final match, wouldn\'t you?"',
-        f: 'would + positive statement → wouldn\'t you',
         nx: ['الجملة في الشرط الثاني لا في الماضي البسيط', 'الجملة في الشرط الثاني لا في الماضي البسيط', 'المذيّل يجب أن يكون منفيًا بعد جملة مثبتة', '']
       },
       {
@@ -6544,7 +6446,6 @@
         k: 'app',
         src: CP12,
         w: '"It\'s just rained" هي "It has just rained" في المضارع التام، فالفعل المساعد "has" والمذيّل "hasn\'t it" لأن الجملة مثبتة: "It\'s just rained, hasn\'t it?"',
-        f: "It's just rained = has rained → hasn't it",
         nx: ['', 'الفعل المساعد has وليس is', 'المذيّل يجب أن يكون منفيًا بعد جملة مثبتة', 'الفعل المساعد has وليس is']
       },
       {
@@ -6554,7 +6455,6 @@
         k: 'app',
         src: CP12,
         w: '"You\'d better" هي "You had better"، والفعل المساعد فيها "had"، فالمذيّل "hadn\'t you": "You\'d better stay in bed for two days, hadn\'t you?"',
-        f: "You'd better = had better → hadn't you",
         nx: ['you\'d هنا had وليس would', '', 'المذيّل يجب أن يكون منفيًا بعد جملة مثبتة', 'you\'d هنا had وليس would']
       },
 
@@ -6565,7 +6465,6 @@
         k: 'app',
         src: HW12,
         ans: 'مقال نموذجي (١٦٨ كلمة، والورقة تطلب نحو ١٨٠):\n\nEgypt has always been at the heart of the Arab world, and I think three things explain why. First, its position. Egypt sits between Africa and Asia, and the Suez Canal carries a large share of world trade, so what happens in Egypt is felt far beyond its borders. Second, its culture. Al-Azhar has taught students from every Arab country for more than a thousand years, and Egyptian films, songs and books have shaped the way Arabs speak and think for generations. Third, its diplomacy. The Arab League has its headquarters in Cairo, and Egypt has often helped Arab countries settle their differences and speak to the world with one voice. Egypt also sends teachers, doctors and engineers to work across the region, and their work builds strong ties between ordinary people. Finally, the Egyptian army has taken part in peacekeeping and has stood by Arab causes in hard times. For all these reasons, I believe Egypt will remain a leading Arab country for many years to come.\n\nملاحظة على البناء: مقدمة تحدد الموضوع، ثم أسباب مرتبة (الموقع، الثقافة، الدبلوماسية، الكوادر، الجيش) بروابط واضحة First / Second / Third / Finally، ثم خاتمة تعيد الفكرة نفسها.',
-        f: 'position + culture + diplomacy, linked and concluded'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -6575,7 +6474,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Maher always shouts at his brother, doesn\'t he?\nالسبب: "always" كلمة مثبتة، فتصبح الجملة مثبتة ويصبح المذيّل منفيًا: "doesn\'t he". والمذيّل يأخذ الفعل المساعد "does" لأن الفعل "shouts" في المضارع البسيط. والملاحظة التي يفرضها البند نفسه: "always" نقيض "never"، فالمعنى ينقلب، وهذا ما تطلبه الكلمة المطبوعة بين القوسين.',
-        f: 'always → positive statement → negative tag'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (A) 2) They are fixing the car, aren\'t they? (isn\'t it?)',
@@ -6583,7 +6481,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: The car is being fixed, isn\'t it?\nالسبب: المذيّل المطلوب "isn\'t it?" يعود على مفرد غائب، فيجب أن يصبح فاعل الجملة "the car" في صيغة المبني للمجهول: "is being fixed". والمعنى لم يتغيّر: ما زال الحديث عن إصلاح السيارة، لكن السيارة صارت هي الفاعل.',
-        f: 'they are fixing the car → the car is being fixed'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (A) 3) Let\'s visit our friend in the hospital, shall we? (We suggest)',
@@ -6591,7 +6488,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: We suggest visiting our friend in the hospital.\nالسبب: "Let\'s ... , shall we?" عرض أو اقتراح، ويُعاد صياغته بـ"We suggest + الفعل + ing" لأن "suggest" يأخذ المصدر بـing. ويمكن أيضًا: "We suggest that we (should) visit our friend in the hospital."',
-        f: "Let's ... shall we? → We suggest + verb-ing"
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (A) 4) Hamza is a good English speaker, isn\'t he? (doesn\'t he?)',
@@ -6599,7 +6495,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Hamza speaks English well, doesn\'t he?\nالسبب: المذيّل المطلوب "doesn\'t he?" يحتاج فعلًا في المضارع البسيط، فنحوّل "is a good English speaker" إلى "speaks English well"، والمعنى واحد.',
-        f: 'is a good speaker → speaks well'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (A) 5) We all were at school yesterday, weren\'t we? (Everyone…)',
@@ -6607,7 +6502,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Everyone was at school yesterday, weren\'t they?\nالسبب: "Everyone" فاعل مفرد فيأخذ فعلًا مفردًا "was"، لكن المذيّل يعود عليه بضمير الجمع "they": "weren\'t they?" والمعنى لم يتغيّر.',
-        f: 'everyone + singular verb, plural tag'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -6617,7 +6511,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: Habiba is always on time for school, isn\'t she?\nالسبب: المذيّل المطلوب "isn\'t she?" مذيّل منفي، ولا يأتي إلا بعد جملة مثبتة بها الفعل "is". وكلمة "never" نفي، فكانت تفرض مذيّلًا مثبتًا "does she?" كما في الجملة الأصلية. لذلك لا يمكن الإبقاء على "never" مع المذيّل المطبوع، فتُستبدل بـ"is always on time" أي إنها لا تتأخر أبدًا، وهذا نفس معنى الجملة الأصلية، فتصبح الجملة مثبتة ويصح بعدها "isn\'t she?".',
-        f: 'never + does she? → always + is late + isn\'t she?'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 2) I am a kind person, aren\'t I? (………., am I?)',
@@ -6625,7 +6518,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: I am a kind person, am I not?\nالسبب: الجملة مثبتة، فالمذيّل يكون منفيًا، والصيغة الكاملة للمذيّل المنفي بعد "I am" هي "am I not?" وهي نفسها "aren\'t I?" في الكلام غير الرسمي. فالمذيّل المطبوع "am I" يكتمل بـ"not"، والمعنى لا يتغيّر.',
-        f: "aren't I? → am I not?"
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 3) The students have tidied the library, haven\'t they? (……., hasn\'t it?)',
@@ -6633,7 +6525,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: The library has been tidied, hasn\'t it?\nالسبب: المذيّل المطلوب "hasn\'t it?" يعود على مفرد غائب، فيصبح "the library" هو الفاعل في المبني للمجهول: "has been tidied". والمعنى واحد: الطلاب رتّبوا المكتبة.',
-        f: 'students have tidied the library → the library has been tidied'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 4) Rukia isn\'t a good painter, is she? (……., does she?)',
@@ -6641,7 +6532,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: Rukia doesn\'t paint well, does she?\nالسبب: المذيّل المطلوب "does she?" يحتاج فعلًا في المضارع البسيط، فنحوّل "isn\'t a good painter" إلى "doesn\'t paint well". والجملة تبقى منفية فيكون المذيّل مثبتًا، والمعنى واحد.',
-        f: "isn't a good painter → doesn't paint well"
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 5) If I were you, I\'d help them, wouldn\'t I? (………., shouldn\'t you?)',
@@ -6649,7 +6539,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: You should help them, shouldn\'t you?\nالسبب: المذيّل المطلوب "shouldn\'t you?" يخاطب "you" لا "I"، فتصبح النصيحة موجهة إلى المخاطب مباشرة بـ"should": "You should help them, shouldn\'t you?" والمعنى هو النصيحة نفسها التي كان يعطيها المتكلم في "If I were you, I\'d help them".',
-        f: "If I were you, I'd help → you should help, shouldn't you?"
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -6659,7 +6548,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: They are usually quiet in the classroom, aren\'t they?\nالسبب: المذيّل المطلوب "aren\'t they?" مذيّل منفي لا يأتي إلا بعد جملة مثبتة، وكلمة "rarely" نفي تفرض مذيّلًا مثبتًا "do they?" كما في الأصل. فلا يمكن الإبقاء على "rarely" مع المذيّل المطبوع، فنستبدلها بـ"are usually quiet" أي إنهم نادرًا ما يُحدثون ضجيجًا، وهذا نفس معنى الجملة الأصلية، فتصبح الجملة مثبتة ويصح بعدها "aren\'t they?".',
-        f: 'rarely + do they? → positive statement + aren\'t they?'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (C) 2) Selim did the English homework, didn\'t he? (………….., wasn\'t it?)',
@@ -6667,7 +6555,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: The English homework was done by Selim, wasn\'t it?\nالسبب: المذيّل المطلوب "wasn\'t it?" يعود على مفرد غائب، فيصبح "the English homework" هو الفاعل في المبني للمجهول الماضي: "was done by Selim". والمعنى واحد.',
-        f: 'Selim did the homework → the homework was done by Selim'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (C) 3) They aren\'t bad boys, are they? (……….., aren\'t they?)',
@@ -6675,7 +6562,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: They are good boys, aren\'t they?\nالسبب: المذيّل المطلوب "aren\'t they?" منفي، فيحتاج جملة مثبتة. و"aren\'t bad" تعني أنهم طيبون، فنستبدلها بـ"are good" فتصبح الجملة مثبتة ويصح المذيّل، والمعنى محفوظ.',
-        f: "aren't bad → are good"
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (C) 4) Parking here is banned, isn\'t it? (……………., must you?)',
@@ -6683,7 +6569,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: You mustn\'t park here, must you?\nالسبب: المذيّل المطلوب "must you?" مذيّل مثبت، فيحتاج جملة منفية بها "must" وفاعلها "you": "You mustn\'t park here". و"mustn\'t" تعني ممنوع، وهي نفس معنى "is banned".',
-        f: 'is banned → you mustn\'t park'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (C) 5) Hala has gone to the market, hasn\'t she? (…………., didn\'t she?)',
@@ -6691,7 +6576,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: Hala went to the market, didn\'t she?\nالسبب: المذيّل المطلوب "didn\'t she?" يحتاج الماضي البسيط، فنحوّل "has gone" إلى "went". والمعنى واحد: هي ذهبت إلى السوق.',
-        f: 'has gone → went'
       }
     ]
   };
@@ -6731,7 +6615,6 @@
         k: 'app',
         src: CP13,
         w: '"The act of taking something away" هو الإزالة أو الإبعاد، أي "removal"، وهي الاسم من الفعل "remove" أي يُزيل. و"arrival" وصول، و"survival" بقاء، و"refusal" رفض. وملاحظة: البند مطبوع كما هو في ورقة الأسبوع الحادي عشر (Group A البند ٢).',
-        f: 'taking away = removal',
         nx: ['وصول، وهو نقيض الإزالة', 'بقاء، ولا يعني الإزالة', 'رفض، ولا يعني الإزالة', '']
       },
       {
@@ -6741,7 +6624,6 @@
         k: 'app',
         src: CP13,
         w: '"Some parents are very strict to ensure their children won\'t do something wrong" أي بعض الآباء حازمون جدًا لضمان ألا يخطئ أطفالهم. و"strict" صفة تعني حازمًا. و"district" منطقة، و"restriction" قيد، و"restricted" مقيَّد.',
-        f: 'parents are strict',
         nx: ['منطقة، وهي اسم لا صفة', '', 'قيد، وهي اسم لا صفة', 'مقيَّد، ولا تصف الآباء في هذا المعنى']
       },
       {
@@ -6751,7 +6633,6 @@
         k: 'app',
         src: CP13,
         w: '"they refused to cite the information they mentioned before" أي رفضوا أن يستشهدوا بالمعلومات التي ذكروها سابقًا. و"cite" تعني يستشهد أو يذكر مصدرًا. و"follow" يتبع، و"sting" يلسع، و"pay" يدفع.',
-        f: 'cite information',
         nx: ['', 'يتبع، ولا يصلح مع ذكر المصدر', 'يلسع، ولا معنى له هنا', 'يدفع، ولا معنى له هنا']
       },
       {
@@ -6761,7 +6642,6 @@
         k: 'app',
         src: CP13,
         w: 'الفعل "warn" يأخذ حرف الجر "about": "warn our children about the bad effects" أي نحذّر أطفالنا من الآثار السيئة. وأما "warn against" فتعني ينصح بالابتعاد عن شيء.',
-        f: 'warn somebody about something',
         nx: ['حرف جر غير صحيح مع warn', 'حرف جر غير صحيح مع warn', '', 'حرف جر غير صحيح مع warn']
       },
       {
@@ -6771,7 +6651,6 @@
         k: 'app',
         src: CP13,
         w: '"it\'s necessary to verify the facts before sharing the news" أي من الضروري التحقق من الحقائق قبل نشر الخبر. و"verify" تعني يتحقق من. و"disappear" يختفي، و"discourage" يُثبّط، و"modify" يُعدّل.',
-        f: 'verify the facts',
         nx: ['يختفي، ولا يصلح مع facts', 'يُثبّط، ولا يصلح مع facts', '', 'يُعدّل، وهو تغيير للحقائق لا تحقق منها']
       },
       {
@@ -6781,7 +6660,6 @@
         k: 'app',
         src: CP13,
         w: 'الجملة منفية بـ"am not"، فالمذيّل يكون مثبتًا وبضمير المتكلم: "I am not travelling with you tomorrow, am I?"',
-        f: 'negative statement with am → positive tag am I',
         nx: ['صيغة غير صحيحة، والمذيّل يكون مثبتًا', 'المذيّل يعود على I لا على you', '', 'المذيّل يجب أن يكون مثبتًا بعد جملة منفية']
       },
       {
@@ -6791,7 +6669,6 @@
         k: 'app',
         src: CP13,
         w: '"seldom" تجعل الجملة منفية في المعنى، فالمذيّل يكون مثبتًا وبالفعل "does" لأن "sleeps" في المضارع البسيط: "He seldom sleeps after lunch, does he?"',
-        f: 'seldom → positive tag, present simple',
         nx: ['', 'المذيّل يعود على he لا على they', 'الفعل الرئيسي sleeps فيكون does', 'الجملة منفية في المعنى فالمذيّل مثبت بـdoes']
       },
       {
@@ -6801,7 +6678,6 @@
         k: 'app',
         src: CP13,
         w: 'الشرط الثاني يستخدم "would" في جواب الشرط، والجملة مثبتة فالمذيّل يكون منفيًا: "you would play the final match, wouldn\'t you?"',
-        f: 'would + positive statement → wouldn\'t you',
         nx: ['الجملة في الشرط الثاني لا في الماضي البسيط', 'الجملة في الشرط الثاني لا في الماضي البسيط', 'المذيّل يجب أن يكون منفيًا بعد جملة مثبتة', '']
       },
       {
@@ -6811,7 +6687,6 @@
         k: 'app',
         src: CP13,
         w: '"It\'s just rained" هي "It has just rained" في المضارع التام، فالفعل المساعد "has" والمذيّل "hasn\'t it" لأن الجملة مثبتة: "It\'s just rained, hasn\'t it?"',
-        f: "It's just rained = has rained → hasn't it",
         nx: ['', 'الفعل المساعد has وليس is', 'المذيّل يجب أن يكون منفيًا بعد جملة مثبتة', 'الفعل المساعد has وليس is']
       },
       {
@@ -6821,7 +6696,6 @@
         k: 'app',
         src: CP13,
         w: '"You\'d better" هي "You had better"، والفعل المساعد فيها "had"، فالمذيّل "hadn\'t you": "You\'d better stay in bed for two days, hadn\'t you?"',
-        f: "You'd better = had better → hadn't you",
         nx: ['you\'d هنا had وليس would', '', 'المذيّل يجب أن يكون منفيًا بعد جملة مثبتة', 'you\'d هنا had وليس would']
       },
 
@@ -6832,7 +6706,6 @@
         k: 'app',
         src: HW13,
         ans: 'مقال نموذجي (١٧١ كلمة، والورقة تطلب نحو ١٨٠):\n\nIf I had a free invitation to spend a week anywhere, I would choose Japan. I have wanted to see it since I watched a film about its old temples and its fast trains in the same hour. If I flew there, I would start in Kyoto, where wooden temples stand beside quiet gardens, and I would walk the streets early in the morning before the visitors arrive. Then I would take the bullet train to Tokyo, because I want to see how a city of millions still runs on time. I would eat what local people eat: noodles from a small shop, fresh fish at a market, and sweets whose names I cannot pronounce. One day I would spend in the countryside near Mount Fuji, walking and taking photographs. A week would not be enough, but it would teach me something no book can: how a nation keeps its old traditions while it builds the future. If I had that invitation, I would not waste a single hour of it.\n\nملاحظة على البناء: الموضوع شرطي من النوع الثاني، فالمقال يستخدم "would + المصدر" في كل الأفكار (would choose / would start / would take)، ثم خاتمة تعيد الجملة الشرطية نفسها.',
-        f: 'second conditional throughout, reasons linked, closing paragraph'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -6842,7 +6715,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Maher always shouts at his brother, doesn\'t he?\nالسبب: "always" كلمة مثبتة، فتصبح الجملة مثبتة ويصبح المذيّل منفيًا: "doesn\'t he"، والمذيّل يأخذ "does" لأن الفعل "shouts" في المضارع البسيط. وملاحظة: "always" نقيض "never"، فالمعنى ينقلب، وهذا ما تطلبه الكلمة المطبوعة بين القوسين. وبنود هذه المجموعة مطبوعة كما هي في ورقة الأسبوع الثاني عشر.',
-        f: 'always → positive statement → negative tag'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (A) 2) They are fixing the car, aren\'t they? (isn\'t it?)',
@@ -6850,7 +6722,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: The car is being fixed, isn\'t it?\nالسبب: المذيّل المطلوب "isn\'t it?" يعود على مفرد غائب، فيجب أن يصبح فاعل الجملة "the car" في صيغة المبني للمجهول: "is being fixed". والمعنى لم يتغيّر: ما زال الحديث عن إصلاح السيارة.',
-        f: 'they are fixing the car → the car is being fixed'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (A) 3) Let\'s visit our friend in the hospital, shall we? (We suggest)',
@@ -6858,7 +6729,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: We suggest visiting our friend in the hospital.\nالسبب: "Let\'s ... , shall we?" عرض أو اقتراح، ويُعاد صياغته بـ"We suggest + الفعل + ing" لأن "suggest" يأخذ المصدر بـing. ويمكن أيضًا: "We suggest that we (should) visit our friend in the hospital."',
-        f: "Let's ... shall we? → We suggest + verb-ing"
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (A) 4) Hamza is a good English speaker, isn\'t he? (doesn\'t he?)',
@@ -6866,7 +6736,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Hamza speaks English well, doesn\'t he?\nالسبب: المذيّل المطلوب "doesn\'t he?" يحتاج فعلًا في المضارع البسيط، فنحوّل "is a good English speaker" إلى "speaks English well"، والمعنى واحد.',
-        f: 'is a good speaker → speaks well'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (A) 5) We all were at school yesterday, weren\'t we? (Everyone…)',
@@ -6874,7 +6743,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Everyone was at school yesterday, weren\'t they?\nالسبب: "Everyone" فاعل مفرد فيأخذ فعلًا مفردًا "was"، لكن المذيّل يعود عليه بضمير الجمع "they": "weren\'t they?" والمعنى لم يتغيّر.',
-        f: 'everyone + singular verb, plural tag'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -6884,7 +6752,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: Habiba is always on time for school, isn\'t she?\nالسبب: المذيّل المطلوب "isn\'t she?" مذيّل منفي، ولا يأتي إلا بعد جملة مثبتة بها الفعل "is". وكلمة "never" نفي، فكانت تفرض مذيّلًا مثبتًا "does she?" كما في الجملة الأصلية. لذلك لا يمكن الإبقاء على "never" مع المذيّل المطبوع، فتُستبدل بـ"is always on time" أي إنها لا تتأخر أبدًا، وهذا نفس معنى الجملة الأصلية، فتصبح الجملة مثبتة ويصح بعدها "isn\'t she?".',
-        f: 'never + does she? → always + is late + isn\'t she?'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 2) I am a kind person, aren\'t I? (am I?)',
@@ -6892,7 +6759,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: I am a kind person, am I not?\nالسبب: الجملة مثبتة، فالمذيّل يكون منفيًا، والصيغة الكاملة للمذيّل المنفي بعد "I am" هي "am I not?" وهي نفسها "aren\'t I?" في الكلام غير الرسمي. فالمذيّل المطبوع "am I" يكتمل بـ"not"، والمعنى لا يتغيّر.',
-        f: "aren't I? → am I not?"
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 3) The students have tidied the library, haven\'t they? (hasn\'t it?)',
@@ -6900,7 +6766,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: The library has been tidied, hasn\'t it?\nالسبب: المذيّل المطلوب "hasn\'t it?" يعود على مفرد غائب، فيصبح "the library" هو الفاعل في المبني للمجهول: "has been tidied". والمعنى واحد: الطلاب رتّبوا المكتبة.',
-        f: 'students have tidied the library → the library has been tidied'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 4) Rukia isn\'t a good painter, is she? (does she?)',
@@ -6908,7 +6773,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: Rukia doesn\'t paint well, does she?\nالسبب: المذيّل المطلوب "does she?" يحتاج فعلًا في المضارع البسيط، فنحوّل "isn\'t a good painter" إلى "doesn\'t paint well". والجملة تبقى منفية فيكون المذيّل مثبتًا، والمعنى واحد.',
-        f: "isn't a good painter → doesn't paint well"
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (B) 5) If I were you, I\'d help them, wouldn\'t I? (shouldn\'t you?)',
@@ -6916,7 +6780,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: You should help them, shouldn\'t you?\nالسبب: المذيّل المطلوب "shouldn\'t you?" يخاطب "you" لا "I"، فتصبح النصيحة موجهة إلى المخاطب مباشرة بـ"should": "You should help them, shouldn\'t you?" والمعنى هو النصيحة نفسها التي كان يعطيها المتكلم في "If I were you, I\'d help them".',
-        f: "If I were you, I'd help → you should help, shouldn't you?"
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -6926,7 +6789,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: They are usually quiet in the classroom, aren\'t they?\nالسبب: المذيّل المطلوب "aren\'t they?" مذيّل منفي لا يأتي إلا بعد جملة مثبتة، وكلمة "rarely" نفي تفرض مذيّلًا مثبتًا "do they?" كما في الأصل. فلا يمكن الإبقاء على "rarely" مع المذيّل المطبوع، فنستبدلها بـ"are usually quiet" أي إنهم نادرًا ما يُحدثون ضجيجًا، وهذا نفس معنى الجملة الأصلية، فتصبح الجملة مثبتة ويصح بعدها "aren\'t they?". وبنود هذه المجموعة مطبوعة كما هي في ورقة الأسبوع الثاني عشر.',
-        f: 'rarely + do they? → positive statement + aren\'t they?'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (C) 2) Selim did the English homework, didn\'t he? (wasn\'t it?)',
@@ -6934,7 +6796,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: The English homework was done by Selim, wasn\'t it?\nالسبب: المذيّل المطلوب "wasn\'t it?" يعود على مفرد غائب، فيصبح "the English homework" هو الفاعل في المبني للمجهول الماضي: "was done by Selim". والمعنى واحد.',
-        f: 'Selim did the homework → the homework was done by Selim'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (C) 3) They aren\'t bad boys, are they? (aren\'t they?)',
@@ -6942,7 +6803,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: They are good boys, aren\'t they?\nالسبب: المذيّل المطلوب "aren\'t they?" منفي، فيحتاج جملة مثبتة. و"aren\'t bad" تعني أنهم طيبون، فنستبدلها بـ"are good" فتصبح الجملة مثبتة ويصح المذيّل، والمعنى محفوظ.',
-        f: "aren't bad → are good"
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (C) 4) Parking here is banned, isn\'t it? (must you?)',
@@ -6950,7 +6810,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: You mustn\'t park here, must you?\nالسبب: المذيّل المطلوب "must you?" مذيّل مثبت، فيحتاج جملة منفية بها "must" وفاعلها "you": "You mustn\'t park here". و"mustn\'t" تعني ممنوع، وهي نفس معنى "is banned".',
-        f: 'is banned → you mustn\'t park'
       },
       {
         q: 'Rewrite the following sentences using the word(s) in brackets to give the same meaning:\nGroup (C) 5) Hala has gone to the market, hasn\'t she? (didn\'t she?)',
@@ -6958,7 +6817,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: Hala went to the market, didn\'t she?\nالسبب: المذيّل المطلوب "didn\'t she?" يحتاج الماضي البسيط، فنحوّل "has gone" إلى "went". والمعنى واحد: هي ذهبت إلى السوق.',
-        f: 'has gone → went'
       }
     ]
   };
@@ -6996,7 +6854,6 @@
         k: 'app',
         src: CP2,
         ans: 'الإجابتان الصحيحتان: a) teamwork و c) collaboration.\nالكلمتان تعنيان العمل المشترك مع الآخرين، وهو معنى "cooperation" في الجملة: "Successful teamwork requires cooperation between all members".\nأما b) conflict فمعناها صراع، وd) disagreement خلاف، وe) competition منافسة، وكلها تدل على التعارض أو التنافس لا على العمل معًا، فهي أضداد وليست مرادفات.',
-        f: 'synonyms of cooperation = teamwork, collaboration'
       },
       {
         q: 'Choose the TWO correct answers out of the FIVE options given:\n2) The two students have a mutual interest in learning foreign languages. The antonyms of the word "mutual" are ............. and ............. .\na) shared   b) individual   c) common   d) personal   e) joint',
@@ -7004,7 +6861,6 @@
         k: 'app',
         src: CP2,
         ans: 'الإجابتان الصحيحتان: b) individual و d) personal.\n"Mutual" تعني مشتركًا بين طرفين، كما في الجملة: "The two students have a mutual interest in learning foreign languages". ونقيض المشترك ما يدل على فرد واحد، وهو معنى "individual" و"personal".\nأما a) shared وc) common وe) joint فكلها تعني مشتركًا، أي أنها مرادفات للكلمة لا أضداد لها.',
-        f: 'antonyms of mutual = individual, personal'
       },
 
       /* ===== الأداء الصفي — صفحة ٢: اختر الإجابة الصحيحة ===== */
@@ -7015,7 +6871,6 @@
         k: 'app',
         src: CP2,
         w: 'التعبير الثابت هو "economic stability"، أي الاستقرار الاقتصادي، وهو ما يجذب المستثمرين ويخلق وظائف جديدة كما تقول الجملة: "is necessary for a country to attract investors and create new jobs". و"mission" مهمة، و"gateway" مدخل أو ممر، و"experience" خبرة، ولا واحدة منها سببًا لجذب المستثمرين.',
-        f: 'economic stability → attracts investors',
         nx: ['مهمة، ولا تجذب المستثمرين', 'مدخل أو ممر، ولا تعني الاستقرار', '', 'خبرة، وليست صفة للاقتصاد هنا']
       },
       {
@@ -7025,7 +6880,6 @@
         k: 'app',
         src: CP2,
         w: 'الفعل "formed" يقترن بكلمة "partnership": كوّنت الشركتان شراكة لتطوير تطبيق تعليمي جديد. و"target" هدف، و"launch" إطلاق، و"infrastructure" بنية أساسية، ولا يصح أي منها بعد "formed a/an" بهذا المعنى.',
-        f: 'formed a partnership',
         nx: ['', 'هدف، ولا يُقال formed a target بمعنى الشراكة', 'إطلاق، ويأتي مع launch لا formed', 'بنية أساسية، ولا تعني الشراكة بين شركتين']
       },
       {
@@ -7035,7 +6889,6 @@
         k: 'app',
         src: CP2,
         w: '"Cultural integration" تعني الاندماج الثقافي، وهو ما يجعل الناس من خلفيات مختلفة يتفهمون ويحترمون بعضهم، كما تقول الجملة: "understand and respect each other". و"mission" مهمة، و"violence" عنف وهو نقيض الاحترام، و"gateway" مدخل.',
-        f: 'cultural integration → understanding between backgrounds',
         nx: ['مهمة، ولا تعني الاندماج', '', 'عنف، وهو نقيض الاحترام المذكور', 'مدخل، ولا علاقة له بالثقافات']
       },
       {
@@ -7045,7 +6898,6 @@
         k: 'app',
         src: CP2,
         w: 'حالة المريض بعد العلاج توصف بأنها "stable"، أي مستقرة، وهذا ما يوضحه "after receiving treatment". و"targeted" مستهدف، و"competed" متنافس، و"launched" مُطلَق، ولا واحدة منها تصف حالة مريض.',
-        f: 'condition was stable after treatment',
         nx: ['مستهدف، ولا تصف حالة المريض', 'متنافس، ولا معنى لها هنا', 'مُطلَق، وتُستخدم للمنتجات لا للحالة الصحية', '']
       },
       {
@@ -7055,7 +6907,6 @@
         k: 'app',
         src: CP2,
         w: '"Enhance" تعني تحسّن أو تزيد قيمة شيء، والرياضة المنتظمة "enhance your physical and mental health". و"dismiss" يستبعد أو يصرف، و"target" يستهدف، و"boast" يفخر، ولا واحدة تعني التحسين.',
-        f: 'enhance health = improve it',
         nx: ['يستبعد أو يصرف، وهو عكس التحسين', 'يستهدف، ولا يعني التحسين', '', 'يفخر، ولا علاقة له بالصحة']
       },
       {
@@ -7065,7 +6916,6 @@
         k: 'app',
         src: CP2,
         w: 'التركيب الثابت هو "is targeted at + -ing": الحملة موجَّهة إلى تشجيع الشباب على القراءة، كما في "at encouraging young people to read more books". و"supported" مدعومة، و"integrated" مندمجة، و"limited" محدودة، ولا يصلح أي منها مع "at encouraging".',
-        f: 'is targeted at + -ing (aimed at)',
         nx: ['مدعومة، ولا تأتي مع at encouraging', '', 'مندمجة، ولا تأتي مع at encouraging', 'محدودة، ولا تعطي معنى التوجيه']
       },
       {
@@ -7075,7 +6925,6 @@
         k: 'app',
         src: CP2,
         w: 'الشركة تطلق منتجًا جديدًا: "launch a new product"، وهو التركيب الشائع لإطلاق منتج في السوق، ويؤكده "next month". و"announce" تعلن فقط ولا تعني الطرح نفسه، و"integrate" تدمج، و"destroy" تدمر.',
-        f: 'launch a new product',
         nx: ['تعلن، ولا تعني طرح المنتج في السوق', 'تدمج، ولا معنى لها مع منتج جديد', '', 'تدمر، وهو نقيض الإطلاق']
       },
       {
@@ -7085,7 +6934,6 @@
         k: 'app',
         src: CP2,
         w: 'التركيب "a gateway to" يعني مدخلًا أو طريقًا إلى شيء، والإنترنت أصبح مدخلًا إلى المعرفة والمعلومات: "a gateway to knowledge and information from around the world". و"mission" مهمة، و"stability" استقرار، و"target" هدف، ولا تأتي أي منها بمعنى المدخل.',
-        f: 'a gateway to knowledge',
         nx: ['مهمة، ولا تعني المدخل إلى شيء', 'استقرار، ولا علاقة له بالمعرفة', 'هدف، ولا تعني المدخل', '']
       },
 
@@ -7097,7 +6945,6 @@
         k: 'app',
         src: HW,
         w: 'القطعة تقول: "As populations grew and cities became larger, the demand for water increased"، فالإجابة (a). و(b) خطأ لأن الناس لم يتوقفوا عن استخدام الماء بل زاد استخدامهم، و(c) خطأ لأن القطعة تقول إن تغير المناخ سبب فترات جفاف أطول وغيّر أنماط المطر، و(d) خطأ لأن الزراعة "uses a large amount of water".',
-        f: 'passage: "As populations grew and cities became larger, the demand for water increased"',
         nx: ['', 'الناس لم يتوقفوا عن استخدام الماء', 'القطعة تقول إن المطر تغيرت أنماطه ولم يزد في كل مكان', 'الزراعة تستهلك كميات كبيرة من الماء']
       },
       {
@@ -7107,7 +6954,6 @@
         k: 'app',
         src: HW,
         w: 'القطعة تقول: "Modern technologies can help farmers use water more efficiently through systems such as drip irrigation"، فالإجابة (b). و(a) خطأ لأن الطريقة "reducing waste"، و(c) خطأ لأن تلويث الأنهار مذكور كخطر يجب منعه، و(d) خطأ لأن الري بالتنقيط يوصل الماء إلى الجذور ولا يوقف الزراعة.',
-        f: 'drip irrigation → use water more efficiently',
         nx: ['القطعة تقول reducing waste، أي تقليل الهدر لا زيادته', '', 'التلويث خطر تذكره القطعة لا فائدة للري', 'الري بالتنقيط يخدم الزراعة ولا يوقفها']
       },
       {
@@ -7117,7 +6963,6 @@
         k: 'app',
         src: HW,
         w: 'القطعة تقول: "some countries have built desalination plants that remove salt from seawater and make it suitable for human use"، فالإجابة (c). و(a) خطأ لأن المحطات لا تنظف الأنهار، و(b) خطأ لأنها لا تنتج مطرًا، و(d) خطأ لأنها حل لمشكلة الماء لا سبب لزيادة التلوث.',
-        f: 'desalination = removing salt from seawater',
         nx: ['تنظيف الأنهار ليس من عمل محطات التحلية', 'إنتاج المطر ليس من عملها', '', 'التحلية حل للماء ولا تزيد التلوث']
       },
       {
@@ -7127,7 +6972,6 @@
         k: 'app',
         src: HW,
         w: 'القطعة تقول: "People can also help by repairing leaking taps, using less water at home, and avoiding unnecessary waste"، فالإجابة (c). و(a) و(b) و(d) كلها إهدار أو تلويث، وهي عكس ما تطلبه القطعة.',
-        f: 'home water saving: repairing leaking taps',
         nx: ['ترك الصنابير مفتوحة إهدار', 'استخدام ماء أكثر من اللازم إهدار', '', 'تلويث البحيرات خطر لا وسيلة توفير']
       },
 
@@ -7138,7 +6982,6 @@
         k: 'app',
         src: HW,
         ans: 'Because polluted water can harm humans, animals and the environment.\nالقطعة: "Protecting rivers and lakes from pollution is also essential because polluted water can harm humans, animals, and the environment."',
-        f: 'polluted water harms humans, animals and the environment'
       },
       {
         q: 'Answer the following question:\n6. How can schools and communities help solve water problems?',
@@ -7146,7 +6989,6 @@
         k: 'app',
         src: HW,
         ans: 'By teaching people about the value of water and encouraging responsible use.\nالقطعة: "Schools and communities can play an important role by teaching people about the value of water and encouraging responsible use."',
-        f: 'schools: teach the value of water and encourage responsible use'
       },
       {
         q: 'Answer the following question:\n7. What might happen to future generations if people continue to waste water?',
@@ -7154,7 +6996,6 @@
         k: 'app',
         src: HW,
         ans: 'They might not find enough clean water for their needs.\nالقطعة: "If people use water carefully today, future generations will have a better chance of finding enough clean water for their needs"؛ فإهدار الماء يقلل هذه الفرصة، ويصبح من الصعب على الأجيال القادمة أن تجد ما يكفيها من الماء النظيف.',
-        f: 'wasting water → future generations may lack clean water'
       },
       {
         q: 'Answer the following question:\n8. Do you think individuals can make a real difference in saving water? Justify your answer.',
@@ -7162,7 +7003,6 @@
         k: 'app',
         src: HW,
         ans: 'Yes, they can. The passage says: "Saving water is not only the responsibility of governments; every individual can make a difference", and it gives practical examples: repairing leaking taps, using less water at home and avoiding unnecessary waste. These small actions, repeated by many people, reduce the demand on rivers, lakes and other water sources.\n(السؤال رأي، فيُقبل أي رأي مؤيد بتبرير من القطعة، وهذا نموذج.)',
-        f: 'yes + "every individual can make a difference" + the passage examples'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٥ ===== */
@@ -7172,7 +7012,6 @@
         k: 'app',
         src: GA,
         ans: 'The house is being cleaned by my mother right now.\nالجملة أصلها مبني للمعلوم في المضارع المستمر، فنحوّلها إلى المبني للمجهول: is being + cleaned، ونضيف الفاعل بعد by.',
-        f: 'present continuous passive: is being cleaned by'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n2. We have arranged to travel to Sharm next month. (travelling)',
@@ -7180,7 +7019,6 @@
         k: 'app',
         src: GA,
         ans: 'We are travelling to Sharm next month.\nالترتيب المستقبلي المتفق عليه يُعبَّر عنه بالمضارع المستمر: are travelling + ظرف الزمن المستقبلي.',
-        f: 'arrangement → present continuous: are travelling'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n3. Are the students being examined today? (examining)',
@@ -7188,7 +7026,6 @@
         k: 'app',
         src: GA,
         ans: 'Are they examining the students today?\nالمطلوب تحويل المبني للمجهول إلى المبني للمعلوم بالفعل examining؛ والفاعل غير مذكور في الأصل، فنستخدم they للفاعل غير المحدد.',
-        f: 'passive → active: Are they examining the students today?'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n4. The government has arranged to build a new hospital in our village next year. (built)',
@@ -7196,7 +7033,6 @@
         k: 'app',
         src: GA,
         ans: 'A new hospital is going to be built in our village next year.\nالترتيب المستقبلي مع المبني للمجهول: is going to be + built. ويصح أيضًا: A new hospital is to be built in our village next year.',
-        f: 'arrangement + passive: is going to be built'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n5. The new sports centre is scheduled to open next Saturday. (opening)',
@@ -7204,7 +7040,6 @@
         k: 'app',
         src: GA,
         ans: 'The new sports centre is opening next Saturday.\nالحدث المستقبلي المقرر في جدول يُعبَّر عنه بالمضارع المستمر: is opening.',
-        f: 'scheduled future → present continuous: is opening'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٥ ===== */
@@ -7214,7 +7049,6 @@
         k: 'app',
         src: GB,
         ans: 'The students are being prepared for the exam now.\nمبني للمجهول في المضارع المستمر: are being + prepared، والمفعول به في الأصل يصبح فاعل الجملة الجديدة.',
-        f: 'present continuous passive: are being prepared'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n2. What is being built by the company? (building)',
@@ -7222,7 +7056,6 @@
         k: 'app',
         src: GB,
         ans: 'What is the company building?\nتحويل سؤال مبني للمجهول إلى المبني للمعلوم: الفاعل (the company) يأتي بعد الفعل المساعد is، ثم الفعل building في صيغة -ing.',
-        f: 'passive question → active: What is the company building?'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n3. We have arranged to have my sister\'s wedding party next week. (We...)',
@@ -7230,7 +7063,6 @@
         k: 'app',
         src: GB,
         ans: "We are having my sister's wedding party next week.\nالترتيب المستقبلي يُعبَّر عنه بالمضارع المستمر: are having، والبداية المطلوبة هي We.",
-        f: 'arrangement → present continuous: We are having'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n4. Who is helping you today? (helped)',
@@ -7238,7 +7070,6 @@
         k: 'app',
         src: GB,
         ans: 'Who are you being helped by today?\nسؤال مبني للمجهول في المضارع المستمر: are you being helped، ويأتي الفاعل بعد by في نهاية السؤال. ويصح أيضًا: By whom are you being helped today?',
-        f: 'passive question: Who are you being helped by?'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n5. The doctor is in the hospital, examining the patients. (examining)',
@@ -7246,7 +7077,6 @@
         k: 'app',
         src: GB,
         ans: 'The doctor is examining the patients in the hospital.\nعبارة -ing كانت وصفًا لحال الطبيب، فنجعلها الفعل الأساسي في المضارع المستمر، وننقل مكان الفعل إلى آخر الجملة.',
-        f: 'participial phrase → main verb: is examining'
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٥ ===== */
@@ -7256,7 +7086,6 @@
         k: 'app',
         src: GC,
         ans: 'What is Yumna doing?\nتحويل سؤال المبني للمجهول إلى المبني للمعلوم: Yumna تصبح الفاعل بعد is، والفعل doing في صيغة -ing.',
-        f: 'passive → active: What is Yumna doing?'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n2-She often disturbs me, and this annoys me. (always)',
@@ -7264,7 +7093,6 @@
         k: 'app',
         src: GC,
         ans: 'She is always disturbing me.\nالمضارع المستمر مع always يعبّر عن عادة مزعجة متكررة، وهو المعنى المقصود من "and this annoys me".',
-        f: 'always + present continuous = annoying habit: is always disturbing'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n3. Nada has arranged to meet her cousins next Friday. (meeting)',
@@ -7272,7 +7100,6 @@
         k: 'app',
         src: GC,
         ans: 'Nada is meeting her cousins next Friday.\nالترتيب المستقبلي يُعبَّر عنه بالمضارع المستمر: is meeting.',
-        f: 'arrangement → present continuous: is meeting'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n4. Ahmed hasn\'t finished doing his homework yet. (still)',
@@ -7280,7 +7107,6 @@
         k: 'app',
         src: GC,
         ans: 'Ahmed is still doing his homework.\n"still" مع المضارع المستمر تعني أن العمل ما زال جاريًا، وهي نفس دلالة "hasn\'t finished ... yet".',
-        f: 'not finished yet = is still doing'
       },
       {
         q: "Rewrite the following sentence using the word(s) in brackets to give the same meaning:\n2- The teacher is in the classroom, checking the students' homework. (checking))",
@@ -7288,7 +7114,6 @@
         k: 'app',
         src: GC,
         ans: "The teacher is checking the students' homework in the classroom.\nعبارة -ing كانت وصفًا للحال، فنجعلها الفعل الأساسي في المضارع المستمر وننقل المكان إلى آخر الجملة. وملاحظة على الورقة: هذا البند مطبوع برقم «2-» بدل «5-»، وبقوسين مغلقين بعد (checking))، وهي أخطاء طبع تُركت كما هي.",
-        f: 'participial phrase → main verb: is checking'
       }
     ]
   };
@@ -7325,7 +7150,6 @@
         k: 'app',
         src: CP2,
         ans: 'الإجابتان الصحيحتان: a) hinder و d) prevent.\n"Empower" تعني تمنح الشخص القدرة على فعل شيء، كما في "We want to empower individuals to get the skills needed". ونقيضها ما يعني المنع أو الإعاقة: "hinder" يعوق، و"prevent" يمنع.\nأما b) permit وc) allow وe) grant فكلها تعني تسمح أو تمنح، أي أنها مرادفات للكلمة لا أضداد لها.',
-        f: 'antonyms of empower = hinder, prevent'
       },
       {
         q: 'Choose the TWO correct answers out of the FIVE options given:\n2) The two brothers established their own business. The synonyms of "established" are ........... .\na) removed   b) set up   c) ruined   d) destroyed   e) based',
@@ -7333,7 +7157,6 @@
         k: 'app',
         src: CP2,
         ans: 'الإجابتان الصحيحتان: b) set up و e) based.\n"Established their own business" تعني أسّسا مشروعهما الخاص، ومن مرادفات "establish": "set up" (يؤسس) و"base" (يقيم أو يؤسس على أساس).\nأما a) removed فمعناها أزال، وc) ruined أفسد، وd) destroyed دمّر، وكلها تعني الهدم والإزالة، أي نقيض التأسيس.',
-        f: 'synonyms of established = set up, based'
       },
 
       /* ===== الأداء الصفي — صفحة ٢: اختر الإجابة الصحيحة ===== */
@@ -7344,7 +7167,6 @@
         k: 'app',
         src: CP2,
         w: 'الفعل "offering" يحتاج مفعولًا هو الشيء الذي تُقدّمه مصر: "scholarships" أي منح دراسية، وهو ما يناسب "to African students who want to study at Egyptian universities". و"school" مدرسة، و"scholar" عالم أو باحث وهو شخص لا شيء يُمنح، و"school shops" لا معنى لها هنا.',
-        f: 'offering scholarships to students',
         nx: ['مدرسة، ولا تُقدَّم كمنحة', 'عالم أو باحث، وهو شخص لا شيء يُمنح', '', 'لا معنى لها في هذه الجملة']
       },
       {
@@ -7354,7 +7176,6 @@
         k: 'app',
         src: CP2,
         w: 'التركيب "serves as a strategic gateway between" يعني أنها مدخل أو ممر استراتيجي بين القارات، وهو دور مصر الجغرافي. و"barrier" حاجز يمنع المرور، و"border" حدود سياسية بين دولتين لا بين ثلاث مناطق، و"economy" اقتصاد.',
-        f: 'a strategic gateway between three regions',
         nx: ['حاجز يمنع المرور، وهو نقيض المدخل', '', 'حدود بين دولتين، ولا تصف موقعًا بين ثلاث مناطق', 'اقتصاد، وليس موقعًا جغرافيًا']
       },
       {
@@ -7364,7 +7185,6 @@
         k: 'app',
         src: CP2,
         w: 'التعريف المطبوع "arrangements where two or more parties cooperate to advance their mutual interests" هو تعريف "Partnerships" أي الشراكات، وفيه كلمتا "cooperate" و"mutual interests". و"Funding" التمويل، و"Infrastructures" البنية الأساسية، و"Yields" العوائد أو المحاصيل.',
-        f: 'partnerships = parties cooperate for mutual interests',
         nx: ['', 'التمويل، ولا يعني التعاون بين أطراف', 'البنية الأساسية، ولا تعني الاتفاق بين أطراف', 'العوائد، ولا تعني الشراكة']
       },
       {
@@ -7374,7 +7194,6 @@
         k: 'app',
         src: CP2,
         w: 'اجتماع الرئيسين يُسمى "summit" أي قمة: "agreed to hold a summit in spring". و"position" موقف أو مكانة، و"priority" أولوية، و"initiative" مبادرة، ولا واحدة منها تعني لقاء القادة.',
-        f: 'presidents meet at a summit',
         nx: ['موقف أو مكانة، وليس لقاءً', '', 'أولوية، وليست اجتماعًا', 'مبادرة، وليست لقاءً بين رئيسين']
       },
       {
@@ -7384,7 +7203,6 @@
         k: 'app',
         src: CP2,
         w: 'المطلوب تشجيع الزراعة المستدامة: "promote sustainable agriculture". و"import" يستورد، و"avoid" يتجنب، و"combat" يحارب، ولا واحدة منها تعني التشجيع أو الدعم.',
-        f: 'promote sustainable agriculture',
         nx: ['يستورد، ولا يعني التشجيع', 'يتجنب، وهو نقيض التشجيع', '', 'يحارب، وهو نقيض الدعم']
       },
       {
@@ -7394,7 +7212,6 @@
         k: 'app',
         src: CP2,
         w: 'كلمة "now" مع فاعل جمع "They" ومفعول "a new bridge" تحتاج المضارع المستمر المبني للمعلوم: "are building". و"build" مضارع بسيط لا يناسب "now"، و"is built" و"are built" مبنيان للمجهول، ولا يصحان هنا لأن المفعول "a new bridge" مذكور بعد الفعل.',
-        f: 'now + plural subject + object → are building (active continuous)',
         nx: ['مضارع بسيط، ولا يناسب now', '', 'مبني للمجهول ومفرد، والمفعول مذكور بعده', 'مبني للمجهول، والمفعول مذكور بعده']
       },
       {
@@ -7404,7 +7221,6 @@
         k: 'app',
         src: CP2,
         w: 'الإنجليزية هي التي تُدرَّس ولا تدرّس غيرها، فالمطلوب المبني للمجهول، و"right now" تحتاج المضارع المستمر: "is being taught". و"is teaching" و"are teaching" مبنيان للمعلوم، و"is taught" مضارع بسيط مبني للمجهول ولا يناسب "right now".',
-        f: 'right now + passive → is being taught',
         nx: ['مبني للمعلوم، ويعني أن الإنجليزية تدرّس غيرها', 'مبني للمعلوم وجمع، والفاعل مفرد', '', 'مبني للمجهول في المضارع البسيط، ولا يناسب right now']
       },
       {
@@ -7414,7 +7230,6 @@
         k: 'app',
         src: CP2,
         w: 'الطرق تُنظَّف ولا تنظف غيرها، فالمطلوب المبني للمجهول، و"today" مع الحدث الجاري تحتاج المضارع المستمر، والفاعل جمع: "are being cleaned". و"are cleaning" مبني للمعلوم، و"is being cleaned" مفرد، و"was cleaned" ماضٍ.',
-        f: 'plural subject + passive continuous → are being cleaned',
         nx: ['مبني للمعلوم، ويعني أن الطرق تنظف غيرها', 'مفرد، والفاعل جمع', '', 'ماضٍ، والزمن مضارع']
       },
 
@@ -7425,7 +7240,6 @@
         k: 'app',
         src: HW3,
         ans: 'Because Fogg was a man of very few words who lived by strict routine. He did not need a long conversation: he wanted a servant who was exact and punctual, Passepartout arrived at the time Fogg had fixed, and his references were acceptable. Once those conditions were met, Fogg engaged him at once, so the interview ended almost as soon as it began.\n(نموذج إجابة مبني على أحداث القصة، فالورقة تضع الأسئلة دون نص.)',
-        f: 'Fogg: few words, strict routine, wanted an exact servant → short interview'
       },
       {
         q: 'Answer the following question:\n2) What kind of jobs had Passepartout tried before?',
@@ -7433,7 +7247,6 @@
         k: 'app',
         src: HW3,
         ans: 'He had tried many different jobs before he came to London. He had been a wandering singer, a circus rider, a gymnast and a fireman in Paris, and he had also worked as a servant. He was a man who had moved from one trade to another until he decided to settle down in a quiet, regular life with Fogg.\n(نموذج إجابة مبني على أحداث القصة.)',
-        f: 'singer, circus rider, gymnast, fireman, servant'
       },
       {
         q: 'Answer the following question:\n3) What differences can you see between Fogg and Passepartout\'s personalities?',
@@ -7441,7 +7254,6 @@
         k: 'app',
         src: HW3,
         ans: 'Fogg is calm, silent, exact and methodical. He does everything at the same hour every day and shows almost no emotion. Passepartout is the opposite: lively, talkative, curious and emotional. He acts quickly and expresses his feelings, while Fogg keeps his under control. Fogg plans everything in advance, whereas Passepartout often reacts to events as they happen.',
-        f: 'Fogg: calm, exact, unemotional; Passepartout: lively, curious, emotional'
       },
       {
         q: 'Answer the following question:\n4) How important is punctuality in today\'s world compared to Fogg\'s time?',
@@ -7449,7 +7261,6 @@
         k: 'app',
         src: HW3,
         ans: 'Punctuality matters at least as much today, and in some ways more. Work, schools, transport and business all run on exact times, and a delay in one place can affect people in another part of the world. In Fogg\'s time people depended on clocks and printed timetables, while today phones and alerts make it much easier to keep an appointment, so lateness is harder to excuse.\n(سؤال رأي، وهذا نموذج إجابة بتبرير.)',
-        f: 'punctuality at least as important now; easier to keep, harder to excuse'
       },
       {
         q: 'Answer the following question:\n5) What might be the advantages and disadvantages of Fogg\'s Personality?',
@@ -7457,7 +7268,6 @@
         k: 'app',
         src: HW3,
         ans: 'Advantages: he is completely reliable, he keeps his word, he plans carefully, and he stays calm in a crisis, which is why he could cross the world on a fixed timetable and why people trusted him.\nDisadvantages: he is rigid and cold, he finds it hard to show feeling or to change a plan, and people may see him as unfriendly or unsympathetic. His exactness is a strength at work and a weakness in close relationships.',
-        f: 'advantages: reliable, calm, well planned; disadvantages: rigid, cold, inflexible'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -7468,7 +7278,6 @@
         k: 'app',
         src: GA,
         w: 'الفقرة الأخيرة في المقال هي الخاتمة "Conclusion"، وفيها تُجمع الفكرة العامة. و"Body paragraph" فقرة من صلب الموضوع، و"Introduction" المقدمة وهي أول فقرة لا آخرها، و"Exposition" العرض.',
-        f: 'last paragraph = conclusion',
         nx: ['', 'فقرة من صلب الموضوع، وليست الأخيرة', 'المقدمة، وهي أول فقرة', 'العرض، وليس اسمًا للفقرة الأخيرة']
       },
       {
@@ -7478,7 +7287,6 @@
         k: 'app',
         src: GA,
         w: 'الخطة الجديدة تهدف إلى "reduce crime" أي تقليل الجريمة، وهذا هو المعنى المنطقي لخطة يعلنها المحافظ. و"decide" يقرر، و"improve" يحسّن، و"increase" يزيد، وهو نقيض المطلوب في خطة لمكافحة الجريمة.',
-        f: 'plan to reduce crime',
         nx: ['يقرر، ولا يصح مع crime', 'يحسّن، ولا تُحسَّن الجريمة', 'يزيد، وهو نقيض هدف الخطة', '']
       },
       {
@@ -7488,7 +7296,6 @@
         k: 'app',
         src: GA,
         w: 'الحدث مرتب ومتفق عليه في المستقبل القريب ("next week")، فيُعبَّر عنه بالمضارع المستمر: "are studying". و"studying" بلا فعل مساعد فلا تصح، و"going to study" بلا are (الصواب "are going to study")، و"study" مضارع بسيط لا يعبّر عن ترتيب مستقبلي. وملاحظة على الورقة: خيارات هذا السؤال مطبوعة بترتيب مقلوب (c ثم d ثم b ثم a) في الورقة المطبوعة.',
-        f: 'future arrangement → present continuous: are studying',
         nx: ['بلا فعل مساعد', '', 'بلا are، والصواب are going to study', 'مضارع بسيط، ولا يعبّر عن ترتيب']
       },
       {
@@ -7497,7 +7304,6 @@
         k: 'app',
         src: GA,
         ans: 'الترجمة: «إذا أردتَ أن تحقق النجاح، فعليك أن تصنعه بنفسك. وينبغي أن تتحلى أيضًا بالصبر والرغبة والطموح والثقة بالنفس.»\nملاحظات: "make it on your own" أي تحققه بنفسك دون الاعتماد على غيرك، و"willingness" الرغبة أو الاستعداد، و"self-confidence" الثقة بالنفس.',
-        f: 'make it on your own = achieve it yourself; willingness = readiness'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -7508,7 +7314,6 @@
         k: 'app',
         src: GB,
         w: 'الفقرة الأولى في المقال هي المقدمة "Introduction"، وفيها يُطرح الموضوع. و"Conclusion" الخاتمة وهي الأخيرة، و"Body paragraph" فقرة من صلب الموضوع، و"Exposition" العرض.',
-        f: 'first paragraph = introduction',
         nx: ['الخاتمة، وهي الفقرة الأخيرة', 'فقرة من صلب الموضوع', '', 'العرض، وليس اسمًا للفقرة الأولى']
       },
       {
@@ -7518,7 +7323,6 @@
         k: 'app',
         src: GB,
         w: 'الجملة تصف دعم الحكومة للجمعيات الخيرية ماليًا: "supports ... financially". و"opposes" تعارض، و"allows" تسمح، و"protected" ماضٍ لا يناسب الجملة التي تصف حقيقة عامة في المضارع.',
-        f: 'supports charitable organizations financially',
         nx: ['', 'تعارض، وهو نقيض الدعم المالي', 'تسمح، ولا يعني دعمًا ماليًا', 'ماضٍ، والجملة تصف حقيقة عامة']
       },
       {
@@ -7528,7 +7332,6 @@
         k: 'app',
         src: GB,
         w: 'زيارة العم مرتبة في وقت محدد اليوم ("this afternoon")، فالمضارع المستمر هو الأدق: "is visiting". و"visits" مضارع بسيط، و"is going to visit" تعبير عن نية، و"will visit" قرار لحظي أو توقع، وكلها أقل دقة من المضارع المستمر في الترتيب المؤكد.',
-        f: 'fixed arrangement this afternoon → is visiting',
         nx: ['مضارع بسيط، ولا يعبّر عن ترتيب اليوم', '', 'نية، والزيارة مرتبة بالفعل', 'قرار لحظي أو توقع']
       },
       {
@@ -7537,7 +7340,6 @@
         k: 'app',
         src: GB,
         ans: 'الترجمة: «يقضي بعض الشباب وقتًا طويلًا على الإنترنت في أيامنا هذه وهم غير مدركين للأخطار الكامنة فيه. وهم عرضة للكثير من أنواع الجرائم.»\nملاحظات: "unaware of" غير مدركين لـ، و"potential dangers" الأخطار المحتملة أو الكامنة، و"vulnerable to" عرضة لـ.',
-        f: 'unaware of = not knowing; vulnerable to = likely to be harmed by'
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -7548,7 +7350,6 @@
         k: 'app',
         src: GC,
         w: 'المقال يتكون على الأقل من ثلاث فقرات: مقدمة ثم صلب الموضوع ثم خاتمة، فالإجابة "three paragraphs". و"two sentences" و"three sentences" عدد جمل لا فقرات، و"just two topics" لا تصف تركيب المقال.',
-        f: 'essay = at least three paragraphs',
         nx: ['عدد جمل، والمقال يقاس بالفقرات', 'عدد جمل، والمقال يقاس بالفقرات', '', 'لا تصف تركيب المقال']
       },
       {
@@ -7558,7 +7359,6 @@
         k: 'app',
         src: GC,
         w: 'الجسر يُبنى ولا يبني غيره، فالمطلوب المبني للمجهول، و"now" تحتاج المضارع المستمر: "is being built". و"is building" مبني للمعلوم، و"building" بلا فعل مساعد، و"is built" مضارع بسيط مبني للمجهول لا يناسب "now".',
-        f: 'now + passive → is being built',
         nx: ['', 'مبني للمعلوم، ويعني أن الجسر يبني غيره', 'بلا فعل مساعد', 'مضارع بسيط، ولا يناسب now']
       },
       {
@@ -7568,7 +7368,6 @@
         k: 'app',
         src: GC,
         w: '"since he started smoking" يفسر النتيجة: صحته تدهورت، أي "has declined". و"decided" قرر، و"improved" تحسنت وهو نقيض المعنى، و"increased" زادت ولا تُستخدم لوصف تدهور الصحة.',
-        f: 'health has declined since he started smoking',
         nx: ['قرر، ولا معنى لها مع الصحة', 'تحسنت، وهو نقيض ما تسبب به التدخين', 'زادت، ولا تصف تدهور الصحة', '']
       },
       {
@@ -7577,7 +7376,6 @@
         k: 'app',
         src: GC,
         ans: 'الترجمة: «تُعلّمنا الرياضة الانضباط وقيمة الوقت وروح الفريق، وهي أمور تساعدنا على التغلب على كل تحدٍّ وتحقيق النجاح في حياتنا.»\nملاحظات: "discipline" الانضباط، و"team spirit" روح الفريق، و"beat every challenge" التغلب على كل تحدٍّ.',
-        f: 'discipline, value of time, team spirit → beat challenges'
       }
     ]
   };
@@ -7620,7 +7418,6 @@
         k: 'app',
         src: CP4,
         w: 'التركيب "couldn\'t afford to buy" يعني لم نستطع تحمّل تكلفة الشراء، وهو ما يفسره "so we decided to keep our old one". و"risk" يخاطر، و"rent" يستأجر، و"waste" يهدر.',
-        f: 'couldn\'t afford to buy',
         nx: ['يخاطر، ولا يعني القدرة على الدفع', '', 'يستأجر، والجملة عن الشراء', 'يهدر، وهو نقيض المعنى']
       },
       {
@@ -7630,7 +7427,6 @@
         k: 'app',
         src: CP4,
         w: 'الفعل المطلوب يصف الحصول على شقة للسكن، و"last month" تحدد الماضي: "rented" أي استأجر. و"inspired" ألهم، و"evolved" تطوّر، و"assisted" ساعد.',
-        f: 'rented an apartment (past, last month)',
         nx: ['ألهم، ولا معنى لها مع الشقة', 'تطوّر، ولا تصف استئجار شقة', 'ساعد، ولا تصف السكن', '']
       },
       {
@@ -7640,7 +7436,6 @@
         k: 'app',
         src: CP4,
         w: 'الشيء الذي يُشترى لتُلبس في حفل زفاف هو "outfit" أي طقم ملابس، ويؤكده "to wear". و"pitch" عرض بيعي أو ملعب، و"target" هدف، و"inventory" جرد المخزون.',
-        f: 'bought an outfit to wear',
         nx: ['', 'عرض بيعي أو ملعب، ولا يُلبس', 'هدف، ولا يُلبس', 'جرد المخزون، ولا يُلبس']
       },
       {
@@ -7650,7 +7445,6 @@
         k: 'app',
         src: CP4,
         w: 'التركيب "commitment to helping" يعني التزامًا بمساعدة الفقراء، وهو ما جعله محترمًا عند الجميع. و"demand" طلب، و"struggle" كفاح، و"risk" مخاطرة، ولا واحدة تعني الالتزام.',
-        f: 'commitment to helping',
         nx: ['طلب، ولا يعني الالتزام', 'كفاح، ولا يعني التعهد بالمساعدة', '', 'مخاطرة، ولا تعني الالتزام']
       },
       {
@@ -7660,7 +7454,6 @@
         k: 'app',
         src: CP4,
         w: 'الجملة تصف شخصًا مستعدًا لتحمّل المخاطر والعمل الجاد لتطوير عمل جديد، وهذا تعريف "entrepreneur" أي رائد الأعمال. و"librarian" أمين مكتبة، و"gardener" بستاني، و"firefighter" رجل إطفاء. وملاحظة على الورقة: تُطبع "a ne business" وفيها حرف ساقط، والمقصود "a new business"، ولا يتأثر بها الجواب.',
-        f: 'risk-taker who builds a business = entrepreneur',
         nx: ['أمين مكتبة، ولا يطوّر عملًا جديدًا', '', 'بستاني، ولا يطوّر عملًا جديدًا', 'رجل إطفاء، ولا يطوّر عملًا جديدًا']
       },
       {
@@ -7670,7 +7463,6 @@
         k: 'app',
         src: CP4,
         w: '"I wish" مع حدث في الماضي ("yesterday") تحتاج الماضي التام للتعبير عن الأسف: "I wish I hadn\'t been so rude". و"haven\'t been" مضارع تام، و"wasn\'t" تعبّر عن الأسف على الحاضر لا على أمس، و"won\'t be" مستقبل.',
-        f: 'wish + past perfect for regret about the past',
         nx: ['', 'مضارع تام، ولا يعبّر عن الأسف على الماضي', 'تعبر عن الحاضر لا عن أمس', 'مستقبل، ولا يصح بعد wish هنا']
       },
       {
@@ -7680,7 +7472,6 @@
         k: 'app',
         src: CP4,
         w: 'التركيب "By the time the teacher arrived" يجعل النسيان حدثًا أسبق من الوصول، فيُصاغ بالماضي التام: "had forgotten". و"forgets" مضارع، و"has forgotten" مضارع تام، و"was forgetting" ماضٍ مستمر.',
-        f: 'by the time + past → past perfect had forgotten',
         nx: ['مضارع، والزمن ماضٍ', 'مضارع تام، والجملة في الماضي', 'ماضٍ مستمر، ولا يعبّر عن حدث أسبق', '']
       },
       {
@@ -7690,7 +7481,6 @@
         k: 'app',
         src: CP4,
         w: 'الرؤية السابقة ("before") سبقت اللقاء في المحطة، فتُصاغ بالماضي التام: "had seen". و"see" و"will see" و"am seeing" أزمنة لا تصف حدثًا أسبق في الماضي.',
-        f: 'realized that I had seen her before',
         nx: ['مضارع، والحدث أسبق من الماضي', '', 'مستقبل، ولا يصح هنا', 'مضارع مستمر، ولا يصح هنا']
       },
       {
@@ -7700,7 +7490,6 @@
         k: 'app',
         src: CP4,
         w: '"By the end of last year" تعني نهاية فترة ماضية، فالمطلوب الماضي التام: "had opened". و"opens" مضارع، و"was opening" ماضٍ مستمر، و"has opened" مضارع تام لا يناسب زمنًا ماضيًا منتهيًا.',
-        f: 'by the end of last year → past perfect',
         nx: ['مضارع، والزمن ماضٍ', 'ماضٍ مستمر، ولا يعني الإنجاز قبل نهاية العام', '', 'مضارع تام، ولا يناسب ماضيًا محددًا']
       },
       {
@@ -7710,7 +7499,6 @@
         k: 'app',
         src: CP4,
         w: 'بعد "No sooner" في بداية الجملة يُقلب الفعل المساعد والفاعل: "No sooner had she heard ... than she called". و"she had heard" بلا قلب، و"she has heard" و"has she heard" مضارع تام لا يناسب "called".',
-        f: 'No sooner had she heard ... than ...',
         nx: ['ترتيب عادي بلا قلب بعد No sooner', 'مضارع تام، والجملة في الماضي', 'مضارع تام، والجملة في الماضي', '']
       },
 
@@ -7722,7 +7510,6 @@
         k: 'app',
         src: HW4,
         w: 'ما يحققه الرياضي بالفوز في المسابقات الدولية هو "fame" أي الشهرة، وهو ما يفسر "dream of winning international competitions". و"resilience" مرونة، و"ancestor" سلف أو جد، و"competition" هي المسابقة نفسها لا ما يسعى إليه.',
-        f: 'hope to achieve fame',
         nx: ['مرونة، وليست ما يحققه الفوز', 'سلف أو جد، ولا معنى لها هنا', '', 'المسابقة نفسها، وليست النتيجة التي يسعى إليها']
       },
       {
@@ -7732,7 +7519,6 @@
         k: 'app',
         src: HW4,
         w: '"assist their classmates with the difficult project" أي يساعدون زملاءهم في المشروع الصعب، وهو ما يطلبه المعلم عادة من الطلاب الأقوى. و"evolve" يتطور، و"rent" يستأجر، و"inspire" يلهم.',
-        f: 'assist classmates with a project',
         nx: ['', 'يتطور، ولا يعني المساعدة', 'يستأجر، ولا معنى لها هنا', 'يلهم، وهو أقل دقة من المساعدة المطلوبة']
       },
       {
@@ -7742,7 +7528,6 @@
         k: 'app',
         src: HW4,
         w: 'التنافس بين فريقين على البطولة هو "competition". و"institution" مؤسسة، و"foundation" أساس أو مؤسسة، و"mobilization" تعبئة، ولا واحدة تعني التنافس بين فريقين.',
-        f: 'strong competition between two teams',
         nx: ['مؤسسة، ولا تعني التنافس', 'أساس أو مؤسسة، ولا تعني التنافس', 'تعبئة، ولا تعني التنافس', '']
       },
       {
@@ -7752,7 +7537,6 @@
         k: 'app',
         src: HW4,
         w: 'الأسف على شيء لم يحدث في الماضي ("earlier" و"became worse") يحتاج الماضي التام بعد "I wish": "I wish I had gone to the doctor earlier". و"go" مضارع، و"went" تعبّر عن الحاضر، و"have gone" مضارع تام.',
-        f: 'wish + had gone (regret about the past)',
         nx: ['مضارع، ولا يعبّر عن الأسف على الماضي', '', 'لا تعبّر عن الأسف على الماضي', 'مضارع تام، ولا يصح بعد wish هنا']
       },
       {
@@ -7762,7 +7546,6 @@
         k: 'app',
         src: HW4,
         w: '"used to + المصدر" تعبّر عن عادة في الماضي انتهت، ويؤكدها "when he was young". و"was used to" و"got used to" تعنيان التعوّد على شيء ويحتاجان بعدها صيغة -ing لا المصدر، و"used" وحدها بلا to لا تعبّر عن العادة.',
-        f: 'used to walk = past habit',
         nx: ['تعني التعوّد وتحتاج -ing', 'تعني التعوّد وتحتاج -ing', '', 'بلا to، ولا تعبّر عن عادة ماضية']
       },
       {
@@ -7777,7 +7560,6 @@
         k: 'app',
         src: HW4,
         w: 'الاختيار الأول ينقل النص كما هو: "You should practise exercises regularly" أي يجب أن تمارسها بانتظام، و"help you stay healthy" تساعدك على الحفاظ على صحتك، و"improve your physical fitness" تحسن لياقتك البدنية، و"give you more energy to do your daily activities" تمنحك طاقة أكبر لأنشطتك اليومية.',
-        f: 'option a keeps should + regularly + stay healthy + daily',
         nx: ['', 'نهي وضرر، وهو نقيض النص', 'أحيانًا وفقدان الصحة، وهو نقيض النص', 'توقف ونشاط أسبوعي، وهو نقيض النص']
       },
 
@@ -7788,7 +7570,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: institution.\n"a well-known educational institution" أي مؤسسة تعليمية معروفة، وهي المكان الذي يدرس فيه. والكلمات الباقية في الصندوق: domination وturned وresilience وcompetition، ولا واحدة تصف مكانًا للدراسة.',
-        f: 'educational institution'
       },
       {
         q: BOXA + '2. The company’s …… of the market made it difficult for other businesses to compete.',
@@ -7796,7 +7577,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: domination.\n"the company\'s domination of the market" أي سيطرة الشركة على السوق، وهي التي جعلت المنافسة صعبة على الآخرين، ويؤكدها "made it difficult for other businesses to compete".',
-        f: 'domination of the market'
       },
       {
         q: BOXA + '3. Despite facing many difficulties, she showed great ….. and continued working hard.',
@@ -7804,7 +7584,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: resilience.\n"showed great resilience" أي أظهرت قدرة كبيرة على الصمود والتعافي، وهو ما يناسب "Despite facing many difficulties ... continued working hard".',
-        f: 'showed great resilience despite difficulties'
       },
       {
         q: BOXA + '4. The small project ………….. into a successful business after several years.',
@@ -7812,7 +7591,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: turned.\nالفعل "turn into" يعني تحوّل إلى، و"turned into a successful business" أي تحوّل المشروع الصغير إلى عمل ناجح. وهو الفعل الوحيد في الصندوق الذي يأخذ "into".',
-        f: 'turned into a successful business'
       },
       {
         q: BOXA + '5. The final match will be a tough ………….. between two talented teams.',
@@ -7820,7 +7598,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: competition.\n"a tough competition between two talented teams" أي منافسة قوية بين فريقين موهوبين. و"tough" و"between two teams" يحددان المعنى.',
-        f: 'a tough competition between two teams'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -7830,7 +7607,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: demand.\n"a growing demand for skilled workers" أي طلب متزايد على العمال المهرة، والتركيب "demand for" هو الصيغة الصحيحة.',
-        f: 'growing demand for skilled workers'
       },
       {
         q: BOXB + '2. The manager set a clear ……… for the team to achieve by the end of the month.',
@@ -7838,7 +7614,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: target.\n"set a clear target ... to achieve" أي حدد هدفًا واضحًا يسعى الفريق لتحقيقه. و"set" و"achieve" هما الفعلان اللذان يصحبان "target".',
-        f: 'set a clear target to achieve'
       },
       {
         q: BOXB + '3. Ahmed works for an international …………. that helps poor families.',
@@ -7846,7 +7621,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: organization.\n"an international organization that helps poor families" أي منظمة دولية تساعد الأسر الفقيرة، وهي الجهة التي يعمل بها شخص.',
-        f: 'international organization helping poor families'
       },
       {
         q: BOXB + '4. After a long journey, we finally reached our ……………. and checked into the hotel.',
@@ -7854,7 +7628,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: destination.\n"reached our destination" أي وصلنا إلى وجهتنا، ويؤكدها "After a long journey" و"checked into the hotel".',
-        f: 'reached our destination'
       },
       {
         q: BOXB + '5. The shop owner checked the ……. to find out how many products were still available.',
@@ -7862,7 +7635,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: inventory.\n"checked the inventory" أي راجع جرد المخزون ليعرف كم بقي من المنتجات، وهو ما يفسره "how many products were still available".',
-        f: 'checked the inventory of products'
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -7872,7 +7644,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: aviation.\n"working in aviation" أي العمل في مجال الطيران، ويؤكده "becoming pilots".',
-        f: 'aviation → pilots'
       },
       {
         q: BOXC + '2. Some families ………………… to provide their children with a better life.',
@@ -7880,7 +7651,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: struggle.\n"struggle to provide" أي يكافحون أو يواجهون صعوبة في توفير حياة أفضل لأطفالهم. وهو الفعل الوحيد في الصندوق الذي يناسب هذا المعنى.',
-        f: 'families struggle to provide'
       },
       {
         q: BOXC + '3. Reading a- an ………………. story can take you to exciting and unusual places.',
@@ -7888,7 +7658,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: adventure.\n"an adventure story" أي قصة مغامرات، وهي التي تأخذك إلى أماكن مثيرة وغير معتادة. وملاحظة على الورقة: تُطبع "Reading a- an" وفيها تكرار لأداة النكرة، والصواب "Reading an"، ولا يتأثر بها الجواب.',
-        f: 'an adventure story'
       },
       {
         q: BOXC + '4. Successful people can …………… others to work hard and achieve their goals.',
@@ -7896,7 +7665,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: inspire.\n"inspire others to work hard" أي يلهمون الآخرين للعمل الجاد، والتركيب "inspire someone to do" هو الصيغة الصحيحة.',
-        f: 'inspire others to work hard'
       },
       {
         q: BOXC + '5. My friend gave me a useful ……..……….. for a good restaurant in the city.',
@@ -7904,7 +7672,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: recommendation.\n"a useful recommendation for a good restaurant" أي توصية مفيدة بمطعم جيد، وهي الشيء الذي يقدمه صديق.',
-        f: 'a useful recommendation for a restaurant'
       }
     ]
   };
@@ -7943,7 +7710,6 @@
         k: 'app',
         src: CP5,
         w: 'من يواجه "market competition, financial risks, and managing innovation" هم رواد الأعمال "entrepreneurs". و"tour guides" مرشدون سياحيون، و"librarians" أمناء مكتبات، و"gardeners" بستانيون، ولا واحدة من هذه المهن تواجه هذه التحديات.',
-        f: 'entrepreneurs face competition, risk, innovation',
         nx: ['مرشدون سياحيون، ولا يواجهون هذه التحديات', '', 'أمناء مكتبات، ولا يواجهون هذه التحديات', 'بستانيون، ولا يواجهون هذه التحديات']
       },
       {
@@ -7953,7 +7719,6 @@
         k: 'app',
         src: CP5,
         w: 'التعريف المطبوع "to make someone feel that they want to do something and can do it" هو تعريف الفعل "inspire" أي يُلهم الشخص ويمنحه الرغبة والقدرة. و"rent" يستأجر، و"assist" يساعد، و"depend" يعتمد.',
-        f: 'inspire = make someone want to do something',
         nx: ['يستأجر، ولا علاقة له بالتعريف', 'يساعد، وهو أقل من الإلهام', '', 'يعتمد، ولا علاقة له بالتعريف']
       },
       {
@@ -7963,7 +7728,6 @@
         k: 'app',
         src: CP5,
         w: '"do not always guarantee success" أي لا تضمن النجاح دائمًا، ويؤكدها الاستدراك "but they greatly improve your chances". و"ignore" يتجاهل، و"delay" يؤخر، و"prevent" يمنع، وكلها لا تناسب الاستدراك بعدها.',
-        f: 'do not always guarantee success, but improve chances',
         nx: ['يتجاهل، ولا معنى له هنا', '', 'يؤخر، ولا يناسب الاستدراك', 'يمنع، وهو نقيض تحسين الفرص']
       },
       {
@@ -7973,7 +7737,6 @@
         k: 'app',
         src: CP5,
         w: 'مرادف "evolve" هو "develop" أي يتطور، وهو ما يناسب تغيّر طريقة حياتنا وعملنا. و"decline" يتراجع، و"oppose" يعارض، و"encourage" يشجع.',
-        f: 'evolve = develop',
         nx: ['يتراجع، وهو نقيض التطور', 'يعارض، وليس مرادفًا', 'يشجع، وليس مرادفًا', '']
       },
       {
@@ -7983,7 +7746,6 @@
         k: 'app',
         src: CP5,
         w: 'التعريف "giving a persuasive, short talk for investors, partners, or customers" هو "Pitching" أي عرض الفكرة أو المشروع بإيجاز أمام المستثمرين. و"Tutoring" التدريس الخصوصي، و"Inspiring" الإلهام، و"Founding" التأسيس.',
-        f: 'pitching = short persuasive talk to investors',
         nx: ['', 'تدريس خصوصي، وليس عرضًا للمستثمرين', 'إلهام، وليس عرضًا شفهيًا', 'تأسيس، وليس عرضًا شفهيًا']
       },
       {
@@ -7993,7 +7755,6 @@
         k: 'app',
         src: CP5,
         w: 'معرفة ما إذا كانت "all items were in stock" تحتاج مراجعة "inventory" أي جرد المخزون. و"calendar" تقويم، و"schedule" جدول مواعيد، و"receipt" إيصال.',
-        f: 'reviewed the inventory to check stock',
         nx: ['تقويم، ولا يُظهر المخزون', '', 'جدول مواعيد، ولا يُظهر المخزون', 'إيصال، ولا يُظهر المخزون']
       },
       {
@@ -8003,7 +7764,6 @@
         k: 'app',
         src: CP5,
         w: 'الطريقة أو الأسلوب الجديد الذي يساعد الطلاب على الفهم هو "approach". و"mistake" خطأ، و"excuse" عذر، و"delay" تأخير، ولا واحدة منها وسيلة تعليم.',
-        f: 'a new approach to teaching',
         nx: ['', 'خطأ، ولا يساعد على الفهم', 'عذر، ولا يساعد على الفهم', 'تأخير، ولا يساعد على الفهم']
       },
       {
@@ -8013,7 +7773,6 @@
         k: 'app',
         src: CP5,
         w: 'الدعوة سبقت الإدراك ("realised")، فالمطلوب الماضي التام: "After I had invited my friend". و"will invite" مستقبل، و"invite" مضارع، و"have invited" مضارع تام لا يناسب حدثًا أسبق في الماضي.',
-        f: 'after + past perfect (earlier action)',
         nx: ['مستقبل، والجملة في الماضي', 'مضارع، والجملة في الماضي', 'مضارع تام، ولا يناسب الحدث الأسبق', '']
       },
       {
@@ -8023,7 +7782,6 @@
         k: 'app',
         src: CP5,
         w: 'الشرب سبق الرفض، فالمطلوب الماضي التام: "I had had enough" أي كنت قد شربت ما يكفي. و"have" مضارع، و"have had" مضارع تام، و"was having" ماضٍ مستمر يدل على الاستمرار لا على الاكتمال.',
-        f: 'refused because I had had enough',
         nx: ['مضارع، والرفض في الماضي', 'مضارع تام، ولا يناسب حدثًا أسبق', 'ماضٍ مستمر، ولا يعني الاكتمال', '']
       },
       {
@@ -8033,7 +7791,6 @@
         k: 'app',
         src: CP5,
         w: 'القبض سبق الإرسال إلى السجن، والمبني للمجهول في الماضي التام هو "had been arrested". و"arrested" بلا فعل مساعد، و"has been arrested" مضارع تام، و"was being arrested" ماضٍ مستمر لا يدل على الاكتمال.',
-        f: 'as soon as + past perfect passive: had been arrested',
         nx: ['بلا فعل مساعد، ولا يصح مبنيًا للمجهول', 'مضارع تام، والجملة في الماضي', '', 'ماضٍ مستمر، ولا يدل على اكتمال القبض']
       },
 
@@ -8044,7 +7801,6 @@
         k: 'app',
         src: HW5,
         ans: 'نموذج مقال (١٧٧ كلمة، والورقة تطلب نحو ١٨٠):\n\nHow to Attract Tourists\n\nTourism is one of the most important sources of income for any country, and attracting visitors needs planning rather than luck. First, a country should make travelling easy. Good airports, clean trains and clear signs help tourists move without stress, and simple visa rules encourage them to come. Second, safety matters more than anything else. Visitors who feel secure walk in the streets at night and stay longer. Third, advertising should show what is special about the place: its history, its food, its beaches and its people. Short films on social media reach millions of people at a low cost, and happy visitors who share their photos are the best advertisement of all. Prices also count, so hotels and museums should offer fair prices for families. Finally, trained guides who speak foreign languages turn a good trip into an unforgettable one, because they explain what a visitor is looking at. A country that keeps its cities clean, treats tourists kindly and protects its monuments will always find people ready to visit it again.\n\nملاحظة على البناء: مقدمة تحدد الفكرة، ثم أفكار مرتبة (التسهيلات، الأمان، الدعاية، الأسعار، المرشدون)، ثم خاتمة تلخص. والورقة تطلب نحو ١٨٠ كلمة، وهذا النموذج في هذا الحدود.',
-        f: 'essay: introduction + facilities, safety, advertising, prices, guides + conclusion'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -8055,7 +7811,6 @@
         k: 'app',
         src: GA,
         w: 'بعد التخرج وإيجاد عمل يشعر الشخص بـ"independence" أي الاستقلال، وهو ما يناسب "After graduating and finding a job". و"confusion" ارتباك، و"boredom" ملل، و"weakness" ضعف.',
-        f: 'graduating and working → a sense of independence',
         nx: ['', 'ارتباك، ولا يناسب التخرج والعمل', 'ملل، ولا يناسب السياق', 'ضعف، ولا يناسب السياق']
       },
       {
@@ -8065,7 +7820,6 @@
         k: 'app',
         src: GA,
         w: 'المعنى المطلوب هو القائمون على الهلال الأحمر الذين يعملون على تقديم المساعدة الطبية في الكوارث، و"founders" أي المؤسسون هي الخيار المناسب الوحيد من بين المطبوع. و"neighbors" الجيران، و"tourists" السياح، و"entertainers" الفنانون.',
-        f: 'founders of the Red Crescent',
         nx: ['الجيران، ولا علاقة لهم بالهلال الأحمر', 'السياح، ولا يقدمون المساعدة الطبية', '', 'الفنانون، ولا علاقة لهم بالهلال الأحمر']
       },
       {
@@ -8075,7 +7829,6 @@
         k: 'app',
         src: GA,
         w: 'الكتاب لم يُنشر حتى راجعه المؤلف، فالمطلوب المبني للمجهول المنفي في الماضي: "wasn\'t published". و"published" مبني للمعلوم بلا نفي، و"didn\'t publish" مبني للمعلوم (الكتاب لا ينشر غيره)، و"will publish" مستقبل.',
-        f: 'the book wasn\'t published until he had revised it',
         nx: ['مبني للمعلوم وبلا نفي', '', 'مبني للمعلوم، والكتاب لا ينشر', 'مستقبل، والجملة في الماضي']
       },
       {
@@ -8084,7 +7837,6 @@
         k: 'app',
         src: GA,
         ans: 'الترجمة: «لقد حلّت الشاشات الذكية التفاعلية المثبَّتة في معظم المدارس محل الأقلام والدفاتر (الكشاكيل) والكتب الدراسية.»\nملاحظات: "interactive" تفاعلية، و"installed" مثبَّتة، و"have replaced" حلّت محل، و"course books" الكتب الدراسية.',
-        f: 'have replaced = have taken the place of'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -8095,7 +7847,6 @@
         k: 'app',
         src: GB,
         w: 'الحدث الذي يعرض فيه الطلاب مشاريعهم المبتكرة هو "competition" أي مسابقة، ويؤكده "to showcase their innovative projects". و"vacation" إجازة، و"celebration" احتفال، و"assignment" واجب.',
-        f: 'a science competition to showcase projects',
         nx: ['', 'إجازة، ولا يُعرض فيها مشروع', 'احتفال، ولا يعرض المشاريع', 'واجب، ولا يعرض المشاريع']
       },
       {
@@ -8105,7 +7856,6 @@
         k: 'app',
         src: GB,
         w: 'تجميع القوات للدفاع عن البلاد هو "mobilization" أي تعبئة. و"hesitation" تردد، و"decoration" زينة، ولا معنى لها هنا. وملاحظة على الورقة: الخياران a) وb) مطبوعان بالكلمة نفسها "decoration" (تكرار في الطباعة)، ولا يتأثر به الجواب لأن المطلوب "mobilization".',
-        f: 'mobilization of troops',
         nx: ['زينة، ولا معنى لها مع القوات', 'مكررة بالخطأ في الطباعة، ولا معنى لها', 'تردد، وهو نقيض المطلوب', '']
       },
       {
@@ -8115,7 +7865,6 @@
         k: 'app',
         src: GB,
         w: 'الدهان سبق التأثيث، والمبني للمجهول في الماضي التام يحتاج "had been painted". و"had" وحدها لا تكوّن المبني للمجهول، و"has been" مضارع تام، و"was being" ماضٍ مستمر لا يدل على الاكتمال.',
-        f: 'had been painted (past perfect passive)',
         nx: ['ناقصة، ولا تكوّن المبني للمجهول', '', 'مضارع تام، والجملة في الماضي', 'ماضٍ مستمر، ولا يدل على الاكتمال']
       },
       {
@@ -8124,7 +7873,6 @@
         k: 'app',
         src: GB,
         ans: 'الترجمة: «يبدو الانتقال إلى مدرسة جديدة أمرًا صعبًا جدًا لأنك لا تجد فيها أصدقاء يساعدونك. ومن السهل جدًا أن تشعر بالتوتر، لكن الأمور ستصبح أسهل.»\nملاحظات: "Starting at a new school" البدء في مدرسة جديدة، و"feel stressed" تشعر بالتوتر أو الضغط، و"things will get easier" الأمور ستتحسن.',
-        f: 'feel stressed = feel under pressure; get easier = improve'
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -8135,7 +7883,6 @@
         k: 'app',
         src: GC,
         w: 'التركيب الصحيح هو "launch a campaign" أي تطلق حملة. و"prevent" يمنع، و"control" يسيطر، و"destroy" يدمر، ولا واحدة منها تُستخدم مع "campaign" بهذا المعنى.',
-        f: 'launch a campaign against smoking',
         nx: ['يمنع، ولا يُستخدم مع campaign هنا', 'يسيطر، ولا يعني إطلاق حملة', '', 'يدمر، ولا يصح مع campaign']
       },
       {
@@ -8145,7 +7892,6 @@
         k: 'app',
         src: GC,
         w: 'التركيب "take risks" أي يخاطرون، وهو ما يفسره "if they want to discover new opportunities". و"orders" أوامر، و"change" تغيير، و"device" جهاز، ولا واحدة تُستخدم مع "take" بهذا المعنى.',
-        f: 'take risks to find opportunities',
         nx: ['', 'أوامر، ولا تعني المخاطرة', 'تغيير، ولا تُستخدم مع take هنا', 'جهاز، ولا معنى لها هنا']
       },
       {
@@ -8155,7 +7901,6 @@
         k: 'app',
         src: GC,
         w: 'التركيب "Having read the manual" يدل على حدث سبق الحدث الرئيسي (الفهم)، وهو المطلوب هنا. و"To read" تدل على الهدف، و"Had read" لا تبدأ بها الجملة بهذه الصورة، و"After being read" مبني للمجهول ولا يصح لأن الذي قرأ هو المتكلم.',
-        f: 'Having read the manual, I understood ...',
         nx: ['تدل على الهدف لا على السبب', '', 'صيغة غير صحيحة في بداية الجملة', 'مبني للمجهول، والفاعل هو من قرأ']
       },
       {
@@ -8164,7 +7909,6 @@
         k: 'app',
         src: GC,
         ans: 'الترجمة: «تمتلك مصر كل مقومات السياحة البيئية، مثل المحميات الطبيعية والواحات الرائعة والشواطئ البعيدة عن المناطق المأهولة بالسكان.»\nملاحظات: "elements" مقومات أو عناصر، و"eco-tourism" السياحة البيئية، و"nature reserves" المحميات الطبيعية، و"populated areas" المناطق المأهولة بالسكان.',
-        f: 'eco-tourism = السياحة البيئية; nature reserves = المحميات الطبيعية'
       }
     ]
   };
@@ -8206,7 +7950,6 @@
         k: 'app',
         src: CP6,
         ans: 'الإجابتان الصحيحتان: a) obstacles و d) difficulties.\n"Setbacks" تعني العقبات أو النكسات التي تعطّل التقدم، كما في "He faced some setbacks with his project". ومرادفها "obstacles" أي عقبات و"difficulties" أي صعوبات.\nأما b) aims وc) goals فمعناها الأهداف، وe) organizations المنظمات، وكلها ليست مرادفات لـ"setbacks".',
-        f: 'setbacks = obstacles, difficulties'
       },
       {
         q: 'A) Choose the TWO correct answers out of the FIVE options given:\n2) Ali used to assist Mona when she was in need. The antonyms of the verb "assist" are ….\na) obstruct   b) hinder   c) improve   d) pushy   e) emphasize',
@@ -8214,7 +7957,6 @@
         k: 'app',
         src: CP6,
         ans: 'الإجابتان الصحيحتان: a) obstruct و b) hinder.\n"Assist" تعني يساعد، كما في "Ali used to assist Mona when she was in need". ونقيضها ما يعني الإعاقة أو المنع: "obstruct" يعرقل، و"hinder" يعوق.\nأما c) improve فيحسّن وهو قريب من المساعدة لا نقيضها، وd) pushy صفة تعني مُلحًّا، وe) emphasize يؤكد، وليستا أضدادًا للفعل.',
-        f: 'antonyms of assist = obstruct, hinder'
       },
 
       /* ===== الأداء الصفي — صفحة ٢: اختر الإجابة الصحيحة ===== */
@@ -8225,7 +7967,6 @@
         k: 'app',
         src: CP6,
         w: 'من يترك بيته دون مكان محدد يتركه دون "destination" أي وجهة. و"examination" امتحان، و"introduction" مقدمة، و"automation" أتمتة، ولا واحدة تعني المكان المقصود.',
-        f: 'left without a specific destination',
         nx: ['امتحان، ولا معنى له هنا', '', 'مقدمة، ولا تعني الوجهة', 'أتمتة، ولا تعني الوجهة']
       },
       {
@@ -8235,7 +7976,6 @@
         k: 'app',
         src: CP6,
         w: 'التركيب "go against anything new" يعني يقفون ضد كل جديد، وهو ما يفسره "as they don\'t like taking a risk". و"go by" يعني يمر بجانب، و"go for" يختار، و"go with" يرافق أو يناسب.',
-        f: 'go against anything new = oppose it',
         nx: ['يمر بجانب، ولا يعني الرفض', 'يختار، وهو نقيض المعنى', 'يرافق أو يناسب، ولا يعني الرفض', '']
       },
       {
@@ -8245,7 +7985,6 @@
         k: 'app',
         src: CP6,
         w: 'الجملة في الماضي ("When she was a little kid") وتصف حالة لا فعلًا، فالمطلوب "wasn\'t happy". و"didn\'t" و"don\'t" و"doesn\'t" كلها نفي لفعل ولا تصلح قبل الصفة "happy". وملاحظة على الورقة: الجملة تنتقل من الغائبة "she" إلى المتكلم في "my toys" و"I never chose them myself"، وهو اضطراب في الطباعة لا يتأثر به الجواب.',
-        f: 'past state: wasn\'t happy',
         nx: ['نفي فعل، ولا يصلح قبل happy', 'مضارع، والجملة في الماضي', 'مضارع، والجملة في الماضي', '']
       },
       {
@@ -8255,7 +7994,6 @@
         k: 'app',
         src: CP6,
         w: 'حرف الجر "after" يليه مصدر بـ-ing: "after passing her final exam". و"had passed" لا يأتي بعد حرف الجر بلا فاعل، و"was passing" و"is passing" فعلان كاملان لا يصلحان بعد "after" هنا.',
-        f: 'after + -ing: after passing her exam',
         nx: ['', 'فعل كامل بعد حرف جر، ولا يصح', 'فعل كامل بعد حرف جر، ولا يصح', 'فعل كامل بعد حرف جر، ولا يصح']
       },
       {
@@ -8265,7 +8003,6 @@
         k: 'app',
         src: CP6,
         w: 'ما يسعى إليه الشخص ويأمل تحقيقه هو "target" أي هدف. و"tutoring" تدريس خصوصي، و"outfit" طقم ملابس، و"pitch" عرض بيعي، ولا واحدة تعني ما يطمح إليه.',
-        f: 'coming first is my target',
         nx: ['تدريس خصوصي، ولا تعني الهدف', 'طقم ملابس، ولا تعني الهدف', 'عرض بيعي، ولا تعني الهدف', '']
       },
       {
@@ -8275,7 +8012,6 @@
         k: 'app',
         src: CP6,
         w: 'الجهة التي يُعمل فيها هي "foundation" أي مؤسسة، وهو ما يناسب "get a job in this great foundation". و"fame" الشهرة، و"mobilization" التعبئة، و"competition" المنافسة، ولا واحدة جهة عمل.',
-        f: 'get a job in a great foundation',
         nx: ['', 'الشهرة، ولا يعمل فيها أحد', 'التعبئة، وليست جهة عمل', 'المنافسة، وليست جهة عمل']
       },
       {
@@ -8285,7 +8021,6 @@
         k: 'app',
         src: CP6,
         w: 'سيطرة الشركة على السوق في سنتين هي "dominate the Egyptian market". و"evacuate" يُخلي، و"neglect" يُهمل، و"avoid" يتجنب، ولا واحدة تعني السيطرة.',
-        f: 'dominate the market',
         nx: ['يُخلي، ولا يعني السيطرة', 'يُهمل، وهو نقيض السيطرة', '', 'يتجنب، وهو نقيض السيطرة']
       },
       {
@@ -8295,7 +8030,6 @@
         k: 'app',
         src: CP6,
         w: 'التركيب "It was only when ... that ..." يجعل الفعلين في الماضي البسيط في تسلسل واحد: "It was only when Eman talked to her brother that she found out". و"had talked" لا تُستخدم هنا لأن الحدثين يُعرضان متتابعين لا أحدهما مكتمل قبل الآخر، و"was talked" مبني للمجهول، و"was talking" ماضٍ مستمر لا يناسب التركيب.',
-        f: 'It was only when ... talked ... that she found out',
         nx: ['الماضي التام لا يناسب تسلسل الحدثين هنا', '', 'مبني للمجهول، وإيمان هي التي تحدثت', 'ماضٍ مستمر، ولا يناسب التركيب']
       },
 
@@ -8306,7 +8040,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: motivation.\nالتصحيح: The place that someone or something is going to is called a destination.\nالسبب: التعريف المطبوع هو تعريف "destination" أي الوجهة، أما "motivation" فمعناها الدافع، ولا يوصف بها المكان الذي نتجه إليه.',
-        f: 'motivation → destination'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n2- After I have my breakfast, I drank a cup of tea.',
@@ -8314,7 +8047,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: have.\nالتصحيح: After I had had my breakfast, I drank a cup of tea.\nالسبب: الحدثان في الماضي، والإفطار سبق شرب الشاي، فيُصاغ الأسبق بالماضي التام "had had".',
-        f: 'have → had had (past perfect for the earlier action)'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n3- To do their jobs properly, firemen often leave some risks.',
@@ -8322,7 +8054,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: leave.\nالتصحيح: To do their jobs properly, firemen often take some risks.\nالسبب: التركيب الصحيح هو "take risks" أي يخاطرون، ولا يُستخدم "leave" بهذا المعنى.',
-        f: 'leave → take (take risks)'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n4- Hardly had they played football then they drank some juice.',
@@ -8330,7 +8061,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: then.\nالتصحيح: Hardly had they played football when they drank some juice.\nالسبب: "Hardly" في بداية الجملة تُتبع بـ"when" في الجزء الثاني، لا بـ"then".',
-        f: 'Hardly ... then → Hardly ... when'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n5- A member of your family who lived a long time ago is a descendant.',
@@ -8338,7 +8068,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: descendant.\nالتصحيح: A member of your family who lived a long time ago is an ancestor.\nالسبب: "ancestor" هو الجد أو السلف الذي عاش قديمًا، أما "descendant" فهو السليل الذي يأتي بعد غيره.',
-        f: 'descendant → ancestor'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n6- No sooner he had opened the door of the flat than he saw his father.',
@@ -8346,7 +8075,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: ترتيب الكلمات بعد "No sooner".\nالتصحيح: No sooner had he opened the door of the flat than he saw his father.\nالسبب: "No sooner" في بداية الجملة تُقلب الفعل المساعد والفاعل، فيأتي "had" قبل "he".',
-        f: 'No sooner he had → No sooner had he'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n7- The novel didn\'t publish till the author had died.',
@@ -8354,7 +8082,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: didn\'t publish.\nالتصحيح: The novel wasn\'t published till the author had died.\nالسبب: الرواية لا تنشر غيرها، فالمطلوب المبني للمجهول في الماضي: "wasn\'t published".',
-        f: 'didn\'t publish → wasn\'t published'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n8- Having arrested, the thief was taken to hospital.',
@@ -8362,7 +8089,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: Having arrested.\nالتصحيح: Having been arrested, the thief was taken to hospital.\nالسبب: اللص هو من أُلقي القبض عليه لا من قبض على غيره، فالمطلوب المبني للمجهول "having been arrested".',
-        f: 'Having arrested → Having been arrested'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n9- Huda had thought for a long time before accepted the job offer.',
@@ -8370,7 +8096,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: accepted.\nالتصحيح: Huda had thought for a long time before accepting the job offer.\nالسبب: حرف الجر "before" يليه مصدر بـ-ing، لا فعل في الماضي.',
-        f: 'before accepted → before accepting'
       },
       {
         q: 'Find the mistake in the following sentence and correct it:\n10- Our school built in 2002 after we had moved to this neighborhood.',
@@ -8378,7 +8103,6 @@
         k: 'app',
         src: HW6,
         ans: 'الخطأ: built.\nالتصحيح: Our school was built in 2002 after we had moved to this neighborhood.\nالسبب: المدرسة لا تبني غيرها، فالمطلوب المبني للمجهول في الماضي: "was built".',
-        f: 'built → was built (passive)'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -8388,7 +8112,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: struggle.\n"parents usually struggle in their lives" أي يكافحون في حياتهم لتوفير مستوى معيشة جيد لأبنائهم، وهو ما يفسره "To provide their children with a good standard of living".',
-        f: 'parents struggle to provide a good standard of living'
       },
       {
         q: BOXA + '2- Nader likes watching …………movies.',
@@ -8396,7 +8119,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: adventure.\n"adventure movies" أي أفلام المغامرات، وهي النوع الذي يُشاهد ويُحب. والكلمات الباقية في القائمة لا تصف نوعًا من الأفلام.',
-        f: 'adventure movies'
       },
       {
         q: BOXA + '3- Good teachers often …………. their students to do better in exams.',
@@ -8404,7 +8126,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: inspire.\n"inspire their students to do better" أي يلهمون طلابهم لبذل أفضل ما لديهم، والتركيب "inspire someone to do" هو الصيغة الصحيحة.',
-        f: 'inspire students to do better'
       },
       {
         q: BOXA + '4- ……………. building the factory, they had designed it.',
@@ -8412,7 +8133,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Before.\n"Before building the factory, they had designed it" أي صمموه قبل بنائه، وهو الترتيب المنطقي الذي يؤكده الماضي التام "had designed".',
-        f: 'Before building the factory, they had designed it'
       },
       {
         q: BOXA + '5- ……………...been cleaned, the floor looked spotless.',
@@ -8420,7 +8140,6 @@
         k: 'app',
         src: GA,
         ans: 'الإجابة: Having.\n"Having been cleaned, the floor looked spotless" أي بعد أن نُظّف، بدا الأرضية نظيفًا تمامًا، والتركيب "having been + التصريف الثالث" يدل على حدث سبق الحدث الرئيسي.',
-        f: 'Having been cleaned, the floor looked spotless'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -8430,7 +8149,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: recommendation.\n"their uncle\'s valuable recommendation" أي توصية عمهم القيّمة، وهي السبب في تمكنهم من شراء البيت. والتركيب "thanks to" يحتاج اسمًا لا فعلًا.',
-        f: 'thanks to their uncle\'s recommendation'
       },
       {
         q: BOXB + '2- Due to losing the gold medal, they decided to ………. a new team of young players.',
@@ -8438,7 +8156,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: build.\n"build a new team" أي يبنون فريقًا جديدًا من اللاعبين الشباب، وهو ما يفسره "Due to losing the gold medal".',
-        f: 'build a new team'
       },
       {
         q: BOXB + '3- It wasn\'t easy for the convict to …………. his innocence.',
@@ -8446,7 +8163,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: prove.\n"to prove his innocence" أي يثبت براءته، وهو ما يفسره وصفه بالمدان "the convict" وصعوبة المهمة "wasn\'t easy".',
-        f: 'prove his innocence'
       },
       {
         q: BOXB + '4- The technician didn\'t fix the machine until the spare parts he asked for had …...bought.',
@@ -8454,7 +8170,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: been.\n"until the spare parts he asked for had been bought" أي حتى تم شراء قطع الغيار التي طلبها، والتركيب "had been + التصريف الثالث" مبني للمجهول في الماضي التام.',
-        f: 'had been bought (past perfect passive)'
       },
       {
         q: BOXB + '5- After …………… the exam, the students handed it to the teacher.',
@@ -8462,7 +8177,6 @@
         k: 'app',
         src: GB,
         ans: 'الإجابة: doing.\n"After doing the exam, the students handed it to the teacher" أي بعد أداء الامتحان، وحرف الجر "after" يليه مصدر بـ-ing.',
-        f: 'after doing the exam'
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -8472,7 +8186,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: develop.\n"develop some resilience" أي تنمّي قدرًا من الصمود، وهو ما يطلبه الموقف "if you want to find a solution to this problem".',
-        f: 'develop resilience'
       },
       {
         q: BOXC + '2- Something that you are trying to achieve such as a total, an amount or a time is a/an………',
@@ -8480,7 +8193,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: target.\nالتعريف المطبوع "Something that you are trying to achieve such as a total, an amount or a time" هو تعريف "target" أي الهدف المحدد رقمًا أو وقتًا.',
-        f: 'target = something you try to achieve'
       },
       {
         q: BOXC + '3- It\'s celebrities\' duty to contribute …………. the development of their communities.',
@@ -8488,7 +8200,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: to.\nالفعل "contribute" يأخذ حرف الجر "to": "contribute to the development of their communities" أي يساهمون في تنمية مجتمعاتهم.',
-        f: 'contribute to'
       },
       {
         q: BOXC + '4- They had …………. begun the meeting when they discussed some urgent issues.',
@@ -8496,7 +8207,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: hardly.\n"had hardly begun ... when" أي لم يكونوا قد بدأوا إلا قليلًا حتى ناقشوا أمورًا عاجلة، والتركيب "hardly ... when" هو الصيغة الصحيحة.',
-        f: 'had hardly begun ... when'
       },
       {
         q: BOXC + '5- It wasn\'t ……………my mother had cooked lunch that I set the table.',
@@ -8504,7 +8214,6 @@
         k: 'app',
         src: GC,
         ans: 'الإجابة: until.\nالتركيب "It wasn\'t until ... that ..." أي لم أفعل شيئًا حتى حدث كذا: "It wasn\'t until my mother had cooked lunch that I set the table".',
-        f: 'It wasn\'t until ... that ...'
       }
     ]
   };
@@ -8543,7 +8252,6 @@
         k: 'app',
         src: CP7,
         w: '"provide affordable housing for low-income families" أي سكنًا ميسور التكلفة للأسر محدودة الدخل. و"expensive" غالي، و"luxurious" فاخر، و"unaffordable" غير ميسور، وهو نقيض ما يحتاجه مشروع للأسر محدودة الدخل.',
-        f: 'affordable housing for low-income families',
         nx: ['', 'غالي، وهو نقيض المطلوب', 'فاخر، ولا يناسب محدودي الدخل', 'غير ميسور، وهو نقيض المطلوب']
       },
       {
@@ -8553,7 +8261,6 @@
         k: 'app',
         src: CP7,
         w: 'السياسات التي تستقر بها "the country\'s economy" هي "economic policies" أي السياسات الاقتصادية، والكلمتان من جذر واحد. و"social" اجتماعية، و"cultural" ثقافية، و"environmental" بيئية.',
-        f: 'economic policies stabilize the economy',
         nx: ['', 'اجتماعية، ولا تستقر بها الاقتصاد مباشرة', 'ثقافية، ولا تستقر بها الاقتصاد', 'بيئية، ولا تستقر بها الاقتصاد']
       },
       {
@@ -8563,7 +8270,6 @@
         k: 'app',
         src: CP7,
         w: 'الحديقة المصممة "with facilities for people of all ages and abilities" هي "inclusive" أي شاملة تراعي الجميع. و"exclusive" حصرية، و"restrictive" مقيّدة، و"limited" محدودة، وكلها نقيض المراد.',
-        f: 'inclusive park for all ages and abilities',
         nx: ['', 'حصرية، وهي نقيض الشمول', 'مقيّدة، وهي نقيض الشمول', 'محدودة، وهي نقيض الشمول']
       },
       {
@@ -8573,7 +8279,6 @@
         k: 'app',
         src: CP7,
         w: 'ما يُطوَّر لتحسين "transportation and connectivity" هو "infrastructure" أي البنية الأساسية من طرق ومواصلات ومرافق. و"superstructure" البنية العلوية، و"architecture" العمارة، و"landscape" المنظر الطبيعي.',
-        f: 'infrastructure improves transportation and connectivity',
         nx: ['', 'البنية العلوية، ولا تخص المواصلات', 'العمارة، ولا تخص المواصلات', 'المنظر الطبيعي، ولا يخص المواصلات']
       },
       {
@@ -8583,7 +8288,6 @@
         k: 'app',
         src: CP7,
         w: 'الممارسات التي "minimize its environmental impact" هي "sustainable practices" أي ممارسات مستدامة. و"unsustainable" غير مستدامة، و"profitable" مربحة، و"inefficient" غير كفؤة، ولا واحدة تعني الحد من الأثر البيئي.',
-        f: 'sustainable practices minimize environmental impact',
         nx: ['', 'غير مستدامة، وهي نقيض المراد', 'مربحة، ولا تعني الحد من الأثر البيئي', 'غير كفؤة، ولا تعني الاستدامة']
       },
       {
@@ -8593,7 +8297,6 @@
         k: 'app',
         src: CP7,
         w: 'ما يهدف إلى "promote education and awareness about climate change" هو "initiative" أي مبادرة. و"disaster" كارثة، و"stop" توقف، و"restriction" قيد، ولا واحدة تعني عملًا يهدف إلى نشر الوعي.',
-        f: 'a new initiative promotes awareness',
         nx: ['', 'كارثة، ولا تهدف إلى نشر الوعي', 'توقف، ولا يعني مبادرة', 'قيد، وهو نقيض نشر الوعي']
       },
       {
@@ -8603,7 +8306,6 @@
         k: 'app',
         src: CP7,
         w: 'التركيب "The company\'s vision for the future" أي رؤية الشركة للمستقبل، وهي الصيغة الشائعة مع "for the future ... to become a leader". و"emission" انبعاثات، و"plane" طائرة، و"objective" هدف؛ و"objective" يكوّن جملة صحيحة نحويًا لكن "vision for the future" هي التركيب المقصود هنا.',
-        f: 'vision for the future',
         nx: ['', 'انبعاثات، ولا معنى لها هنا', 'طائرة، ولا معنى لها هنا', 'هدف، ويصح نحويًا لكن التركيب المقصود هو vision for the future']
       },
       {
@@ -8613,7 +8315,6 @@
         k: 'app',
         src: CP7,
         w: 'المطلوب ظرف يصف الفعل "spoke"، وهو "slowly" أي ببطء، وهو ما يفسره "to allow the students to understand him". و"slow" صفة، و"badly" بشكل سيئ، و"worse" أسوأ.',
-        f: 'spoke slowly (adverb of manner)',
         nx: ['صفة، ولا تصف الفعل', '', 'بشكل سيئ، وهو نقيض المراد', 'أسوأ، ولا يناسب المعنى']
       },
       {
@@ -8623,7 +8324,6 @@
         k: 'app',
         src: CP7,
         w: 'المقارنة الضمنية بين محل وآخر تحتاج صيغة المقارنة: "I saw this shirt cheaper in another shop". و"cheap" و"cheapest" و"a cheap" لا تصلح في هذا التركيب.',
-        f: 'cheaper in another shop (comparative)',
         nx: ['صفة بلا مقارنة', 'التفضيل، وهو يحتاج أكثر من اثنين', 'صفة بأداة نكرة، ولا تصلح هنا', '']
       },
       {
@@ -8633,7 +8333,6 @@
         k: 'app',
         src: CP7,
         w: 'الصفة القوية "exhausted" تأخذ "completely" أي مُنهك تمامًا، وهو ما يفسره "I didn\'t sleep well for two days". و"quite" تعني إلى حد ما، و"quiet" هادئ وهي كلمة مختلفة، و"very" لا تُستخدم عادة مع الصفات القوية في هذا التركيب.',
-        f: 'completely exhausted (strong adjective)',
         nx: ['لا تُستخدم عادة مع الصفات القوية', 'تعني إلى حد ما، وهي أقل من المراد', '', 'كلمة مختلفة تمامًا تعني هادئ']
       },
 
@@ -8644,7 +8343,6 @@
         k: 'app',
         src: HW7,
         ans: 'الترجمة: People should make good use of their free time and choose positive activities instead of wasting time browsing the internet aimlessly.\nملاحظات: "يجب على الناس" = People should، و"استغلال أوقات فراغهم بشكل مفيد" = make good use of their free time، و"بدلًا من" = instead of، و"إضاعة الوقت" = wasting time، و"بدون هدف" = aimlessly أو without a purpose.',
-        f: 'make good use of free time; instead of wasting time; aimlessly'
       },
       {
         q: 'B) Translate into Arabic:\nWe owe much to our parents. Our parents do many things to provide us with comfortable life in a healthy environment.',
@@ -8652,7 +8350,6 @@
         k: 'app',
         src: HW7,
         ans: 'الترجمة: «نحن مدينون بالكثير لوالدينا. فوالدينا يفعلان أشياء كثيرة ليوفرا لنا حياة مريحة في بيئة صحية.»\nملاحظات: "owe much to" ندين بالكثير لـ، و"provide us with" يوفر لنا، و"comfortable life" حياة مريحة، و"healthy environment" بيئة صحية.',
-        f: 'owe much to = ندين بالكثير لـ; provide us with = يوفر لنا'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n1. Eman behaves politely with her classmates. (polite)',
@@ -8660,7 +8357,6 @@
         k: 'app',
         src: HW7,
         ans: 'الإجابة: Eman is polite with her classmates.\nالسبب: الكلمة المطلوبة "polite" صفة، فتأتي بعد فعل الكينونة "is" لتصف إيمان نفسها، بدلًا من الظرف "politely" الذي يصف سلوكها.',
-        f: 'behaves politely → is polite'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n2. Mohamed Salah is a quick runner on the pitch. (quickly)',
@@ -8668,7 +8364,6 @@
         k: 'app',
         src: HW7,
         ans: 'الإجابة: Mohamed Salah runs quickly on the pitch.\nالسبب: الكلمة المطلوبة "quickly" ظرف، فيُحوَّل التركيب من "is a quick runner" إلى فعل + ظرف: "runs quickly".',
-        f: 'is a quick runner → runs quickly'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n3. How well do you play football? (good)',
@@ -8676,7 +8371,6 @@
         k: 'app',
         src: HW7,
         ans: 'الإجابة: Are you a good football player?\nالسبب: السؤال الأصلي يسأل عن المهارة بالظرف "well"، والمطلوب استخدام الصفة "good" قبل اسم يدل على اللاعب: "a good football player".\nومن الصيغ الصحيحة أيضًا: How good are you at football? (وتحفظ السؤال كما هو).',
-        f: 'How well do you play → Are you a good football player?'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -8687,7 +8381,6 @@
         k: 'app',
         src: GA,
         w: '"universal access to healthcare for all" أي وصول شامل للرعاية الصحية للجميع. و"limited" محدود، و"restricted" مقيّد، و"exclusive" حصري، وكلها نقيض "for all".',
-        f: 'universal access for all',
         nx: ['', 'محدود، وهو نقيض for all', 'مقيّد، وهو نقيض for all', 'حصري، وهو نقيض for all']
       },
       {
@@ -8697,7 +8390,6 @@
         k: 'app',
         src: GA,
         w: 'ما يُعد أساسًا للنجاح هو "pillars" أي ركائز: "The country\'s pillars of strong institutions and good governance". و"presentations" عروض، و"introductions" مقدمات، و"buildings" مبانٍ.',
-        f: 'pillars of strong institutions',
         nx: ['', 'عروض، ولا تعني الركائز', 'مقدمات، ولا تعني الركائز', 'مبانٍ، والمعنى هنا مجازي لا حرفي']
       },
       {
@@ -8707,7 +8399,6 @@
         k: 'app',
         src: GA,
         w: 'المقارنة بين "all the players" أي أكثر من اثنين تحتاج صيغة التفضيل "best": "I like Mohammad Salah best". و"better" للمقارنة بين اثنين، و"worst" تعني الأسوأ، و"good" صفة لا تصلح بعد الفعل هنا.',
-        f: 'of all the players → best',
         nx: ['للمقارنة بين اثنين فقط', 'الأسوأ، وهو نقيض المراد', 'صفة، ولا تصلح هنا', '']
       },
       {
@@ -8717,7 +8408,6 @@
         k: 'app',
         src: GA,
         w: '"had hardly ever done any sport" أي لم تكن قد مارست أي رياضة تقريبًا، وهو ما يناسب "before she started doing powerlifting". و"quick" صفة، و"hard" بجد، و"quietly" بهدوء، ولا واحدة تعطي معنى النفي الجزئي.',
-        f: 'had hardly ever done any sport',
         nx: ['صفة، ولا تصلح هنا', '', 'بجد، ولا يعطي معنى "تقريبًا لم"', 'بهدوء، ولا يصلح هنا']
       },
       {
@@ -8727,7 +8417,6 @@
         k: 'app',
         src: GA,
         w: 'ما يؤدي إليه التعليم في الأمم هو "prosperity" أي الازدهار. و"laziness" الكسل، و"poverty" الفقر، و"silence" الصمت، ولا واحدة نتيجة للتعليم.',
-        f: 'education is key to prosperity',
         nx: ['الكسل، ولا ينتج عن التعليم', 'الفقر، وهو نقيض المراد', '', 'الصمت، ولا معنى له هنا']
       },
 
@@ -8739,7 +8428,6 @@
         k: 'app',
         src: GB,
         w: 'التعريف المطبوع "how good or bad it is" هو تعريف "quality" أي الجودة. و"asthma" الربو، و"insurance" التأمين، و"fairness" العدالة.',
-        f: 'quality = how good or bad something is',
         nx: ['الربو، ولا علاقة له بالتعريف', 'التأمين، ولا علاقة له بالتعريف', 'العدالة، ولا تعني جودة الشيء', '']
       },
       {
@@ -8749,7 +8437,6 @@
         k: 'app',
         src: GB,
         w: 'الاسم المعدود المفرد "boy" يحتاج أداة نكرة قبل الصفة: "a cruel boy". و"cruel" صفة بلا أداة، و"cruelly" ظرف لا يصف الاسم، و"a cruelly" ظرف بأداة نكرة.',
-        f: 'is a cruel boy',
         nx: ['صفة بلا أداة نكرة', '', 'ظرف، ولا يصف الاسم', 'ظرف بأداة نكرة، ولا يصح']
       },
       {
@@ -8759,7 +8446,6 @@
         k: 'app',
         src: GB,
         w: '"work under this continuous pressure" أي تحت هذا الضغط المستمر، والتركيب "work under pressure" هو الصيغة الشائعة. و"recovery" التعافي، و"prosperity" الازدهار، و"diabetes" السكري.',
-        f: 'work under continuous pressure',
         nx: ['التعافي، ولا يعني الضغط', 'الازدهار، ولا يعني الضغط', 'السكري، ولا معنى له هنا', '']
       },
       {
@@ -8769,7 +8455,6 @@
         k: 'app',
         src: GB,
         w: '"try hard to make up for the last time" أي يجتهدون بجدية، و"hard" هنا ظرف يصف الاجتهاد. و"hardly" تعني بالكاد وهي نقيض المراد، و"harden" فعل، و"hardness" اسم.',
-        f: 'try hard = make a great effort',
         nx: ['تعني بالكاد، وهي نقيض المراد', 'فعل، ولا يصلح بعد try هنا', 'اسم، ولا يصلح بعد try', '']
       },
       {
@@ -8779,7 +8464,6 @@
         k: 'app',
         src: GB,
         w: 'الناس يتلقون اللقاح: "people ... receive vaccines". و"give" و"provide" و"produce" تصف من يقدّم اللقاح أو ينتجه، لا من يأخذه.',
-        f: 'people receive vaccines',
         nx: ['', 'يعطي، وهو دور الطبيب لا الناس', 'يوفر، وهو دور الجهة المانحة', 'ينتج، وهو دور الشركة']
       },
 
@@ -8791,7 +8475,6 @@
         k: 'app',
         src: GC,
         w: '"enhance learning with activities" أي يعززون التعلم بالأنشطة. و"enter" يدخل، و"erase" يمحو، و"empty" يفرغ، ولا واحدة تعني التعزيز.',
-        f: 'enhance learning with activities',
         nx: ['يدخل، ولا يعني التعزيز', 'يمحو، وهو نقيض التعزيز', 'يفرغ، ولا معنى له هنا', '']
       },
       {
@@ -8801,7 +8484,6 @@
         k: 'app',
         src: GC,
         w: 'من "understands many subjects" هو "knowledgeable" أي واسع المعرفة. و"lazy" كسول، و"noisy" صاخب، و"weak" ضعيف.',
-        f: 'knowledgeable person understands many subjects',
         nx: ['', 'كسول، ولا يفهم موضوعات كثيرة', 'صاخب، ولا علاقة له بالفهم', 'ضعيف، ولا علاقة له بالفهم']
       },
       {
@@ -8811,7 +8493,6 @@
         k: 'app',
         src: GC,
         w: '"become capable of solving problems" أي قادرين على حل المشكلات، والتركيب "capable of + -ing" هو الصيغة الصحيحة. و"tired of" ملّ من، و"afraid of" خائف من، و"away from" بعيدًا عن.',
-        f: 'capable of solving problems',
         nx: ['', 'ملّ من، وهو نقيض المراد', 'خائف من، وهو نقيض المراد', 'بعيدًا عن، ولا معنى له هنا']
       },
       {
@@ -8821,7 +8502,6 @@
         k: 'app',
         src: GC,
         w: 'المطلوب ظرف يصف هيئة النظر، وهو "angrily" أي بغضب. و"angry" صفة تحتاج فعل كينونة، و"anger" اسم، و"the angriest" تفضيل. وملاحظة على الورقة: تُطبع "with me" والصواب "at me" في هذا التركيب، ولا يتأثر به الجواب.',
-        f: 'looked angrily at me',
         nx: ['صفة، وتحتاج فعل كينونة', 'اسم، ولا يصف الفعل', '', 'تفضيل، ولا يصلح هنا']
       },
       {
@@ -8831,7 +8511,6 @@
         k: 'app',
         src: GC,
         w: '"a comprehensive picture of the problem" أي صورة شاملة للمشكلة، وهي الصيغة الشائعة مع "picture of the problem". و"short" قصير، و"tiny" ضئيل، و"broken" مكسور.',
-        f: 'a comprehensive picture of the problem',
         nx: ['قصير، ولا يعني الشمول', 'ضئيل، ولا يعني الشمول', 'مكسور، ولا معنى له هنا', '']
       }
     ]
@@ -8872,7 +8551,6 @@
         k: 'app',
         src: CP9,
         w: 'الحكومة تقدّم الرعاية الصحية للمواطنين: "provide quality healthcare for all the citizens". و"close" يغلق، و"receive" يتلقى (وهو دور المواطن لا الحكومة)، و"build" يبني.',
-        f: 'provide healthcare for citizens',
         nx: ['يغلق، وهو نقيض المراد', '', 'يتلقى، وهو دور المواطن', 'يبني، ولا يصف تقديم الرعاية']
       },
       {
@@ -8882,7 +8560,6 @@
         k: 'app',
         src: CP9,
         w: 'التعريف المطبوع "scientists who study and predict the weather" هو تعريف "Meteorologists" أي علماء الأرصاد الجوية. و"Nutritionists" أخصائيو تغذية، و"Environmentalists" مهتمون بالبيئة، و"Anthropologist" عالم أنثروبولوجيا.',
-        f: 'meteorologists study and predict the weather',
         nx: ['أخصائيو تغذية، ولا يدرسون الطقس', 'مهتمون بالبيئة، ولا يتنبؤون بالطقس', 'عالم أنثروبولوجيا، ولا يدرس الطقس', '']
       },
       {
@@ -8892,7 +8569,6 @@
         k: 'app',
         src: CP9,
         w: 'التركيب "one of the + تفضيل + جمع" يحتاج صيغة التفضيل: "one of the most popular places to visit in Egypt". و"least popular" تعني الأقل شعبية، و"less popular" و"more popular" للمقارنة بين اثنين لا داخل مجموعة.',
-        f: 'one of the most popular places',
         nx: ['', 'الأقل شعبية، وهو نقيض المراد', 'مقارنة بين اثنين، ولا تصلح بعد one of the', 'مقارنة بين اثنين، ولا تصلح بعد one of the']
       },
       {
@@ -8902,7 +8578,6 @@
         k: 'app',
         src: CP9,
         w: 'لتقوية صيغة المقارنة نستخدم "a lot" قبلها: "a lot more expensive than". و"a lot of" و"lots of" و"many" تُستخدم قبل الأسماء لا قبل المقارنة.',
-        f: 'a lot more expensive than',
         nx: ['', 'تُستخدم قبل الأسماء لا قبل المقارنة', 'تُستخدم قبل الأسماء لا قبل المقارنة', 'تُستخدم قبل الأسماء لا قبل المقارنة']
       },
       {
@@ -8912,7 +8587,6 @@
         k: 'app',
         src: CP9,
         w: 'المقارنة بين شخصين ("I" و"Ali") تحتاج صيغة المقارنة: "Ali looked worse". و"the worst" و"worst" تفضيل، و"badly" ظرف لا يصلح بعد "looked" بمعنى الظهور.',
-        f: 'Ali looked worse (comparing two people)',
         nx: ['', 'تفضيل، والمقارنة بين اثنين فقط', 'تفضيل، والمقارنة بين اثنين فقط', 'ظرف، ولا يصلح بعد looked هنا']
       },
       {
@@ -8922,7 +8596,6 @@
         k: 'app',
         src: CP9,
         w: 'معرفة ما سيحدث في الغد مسبقًا هي "foretell" أي يتنبأ. و"prevent" يمنع، و"carry" يحمل، و"copy" ينسخ، ولا واحدة تعني التنبؤ.',
-        f: 'foretell what will happen',
         nx: ['يمنع، ولا يعني التنبؤ', '', 'يحمل، ولا معنى له هنا', 'ينسخ، ولا معنى له هنا']
       },
       {
@@ -8932,7 +8605,6 @@
         k: 'app',
         src: CP9,
         w: '"monitor students\' progress" أي يتابعون تقدم الطلاب، وهو ما يفسره "to help them improve their learning". و"ignore" يتجاهل، و"disturb" يزعج، و"repeat" يكرر.',
-        f: 'monitor students\' progress',
         nx: ['يتجاهل، وهو نقيض المراد', '', 'يزعج، ولا يحسّن التعلم', 'يكرر، ولا يعني المتابعة']
       },
       {
@@ -8942,7 +8614,6 @@
         k: 'app',
         src: CP9,
         w: '"provide affordable housing for low-income families" أي سكنًا ميسور التكلفة للأسر محدودة الدخل. و"expensive" غالي، و"luxurious" فاخر، و"unaffordable" غير ميسور، وهو نقيض المطلوب.',
-        f: 'affordable housing for low-income families',
         nx: ['', 'غالي، وهو نقيض المطلوب', 'فاخر، ولا يناسب محدودي الدخل', 'غير ميسور، وهو نقيض المطلوب']
       },
       {
@@ -8952,7 +8623,6 @@
         k: 'app',
         src: CP9,
         w: '"Technology has become very advanced" أي أصبحت التكنولوجيا متقدمة جدًا، وهي الصفة المناسبة للتكنولوجيا. و"document" مستند، و"perishable" سريع التلف، و"seismic" زلزالي.',
-        f: 'technology has become advanced',
         nx: ['مستند، ولا يصف التكنولوجيا', 'سريع التلف، ولا يصف التكنولوجيا', 'زلزالي، ولا يصف التكنولوجيا', '']
       },
       {
@@ -8962,7 +8632,6 @@
         k: 'app',
         src: CP9,
         w: 'وجود "than" يفرض صيغة المقارنة: "Cairo is busier than many other African cities". و"busy" صفة بلا مقارنة، و"busiest" تفضيل، و"the busier" لا تصلح هنا.',
-        f: 'busier than (comparative)',
         nx: ['صفة بلا مقارنة، ولا تصلح مع than', '', 'تفضيل، ولا يصلح مع than', 'تفضيل بأداة تعريف، ولا يصلح هنا']
       },
 
@@ -8973,7 +8642,6 @@
         k: 'app',
         src: HW9,
         ans: 'الإجابة: Watching television is less important than homework.\nالسبب: الكلمة المطلوبة "less" تقلب طرفي المقارنة، فيصبح التلفاز أقل أهمية من الواجب، وهو المعنى نفسه.',
-        f: 'more important → less important (swap the two sides)'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n2 Ghada is the most beautiful girl in the class. (No girl)',
@@ -8981,7 +8649,6 @@
         k: 'app',
         src: HW9,
         ans: 'الإجابة: No girl in the class is as beautiful as Ghada.\nالسبب: التفضيل "the most beautiful" يُعاد صياغته بنفي التساوي: "No girl ... is as beautiful as Ghada". ويصح أيضًا: No girl in the class is more beautiful than Ghada.',
-        f: 'superlative → No girl is as beautiful as'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n3 My car is less expensive than your car. (as……..as)',
@@ -8989,7 +8656,6 @@
         k: 'app',
         src: HW9,
         ans: 'الإجابة: My car is not as expensive as your car.\nالسبب: "less expensive than" تعني أن سيارتي أرخص، أي أنها ليست بغلو سيارة الطرف الآخر: "not as expensive as".',
-        f: 'less expensive than → not as expensive as'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n4 Nobody in our village is wealthier than my uncle. (My uncle)',
@@ -8997,7 +8663,6 @@
         k: 'app',
         src: HW9,
         ans: 'الإجابة: My uncle is the wealthiest man in our village.\nالسبب: نفي وجود من هو أغنى منه في القرية يعني أنه الأغنى فيها، فيُصاغ بالتفضيل "the wealthiest". ويصح أيضًا: My uncle is wealthier than anybody else in our village.',
-        f: 'Nobody is wealthier than → My uncle is the wealthiest'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n5 Watching television makes me happier than doing homework. (Doing homework)',
@@ -9005,7 +8670,6 @@
         k: 'app',
         src: HW9,
         ans: 'الإجابة: Doing homework makes me less happy than watching television.\nالسبب: البدء بـ"Doing homework" يقلب المقارنة، فيصبح الواجب أقل إسعادًا من التلفاز: "less happy than".',
-        f: 'happier than → less happy than (reversed)'
       },
 
       /* ===== الواجب المنزلي — صفحة ٣: الترجمة ===== */
@@ -9015,7 +8679,6 @@
         k: 'app',
         src: HW9,
         ans: 'الترجمة: «يعاني كثير من الناس من نقص الغذاء. لذلك يجب أن تكون لدينا مشروعات زراعية مستدامة لإطعام الجميع.»\nملاحظات: "suffer from" يعانون من، و"shortage of food" نقص الغذاء، و"sustainable agricultural projects" مشروعات زراعية مستدامة، و"feed everyone" إطعام الجميع.',
-        f: 'shortage of food = نقص الغذاء; sustainable agricultural projects = مشروعات زراعية مستدامة'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -9025,7 +8688,6 @@
         k: 'app',
         src: GA,
         ans: 'نموذج مقال (١٧١ كلمة، والورقة تطلب نحو ١٨٠):\n\nThe Importance of Eating Healthy Food\n\nFood is the fuel that keeps the body working, so what we eat decides how we feel and how well we think. A balanced diet gives the body what it cannot make itself: proteins to build muscle, vitamins and minerals to protect it from illness, and fibre to keep digestion healthy. People who eat well sleep better, concentrate longer and miss fewer days of school or work. Healthy food also protects against serious diseases such as diabetes and heart problems, which are expensive to treat and hard to live with. Eating well does not mean giving up taste. Fresh vegetables, fruit, fish, bread and water can make a satisfying meal, while sugary drinks and fried snacks should stay occasional. Good habits start early, so families and schools should teach children to cook simple meals and to read what is written on a packet. In short, healthy eating is cheaper than medicine, and it is the easiest way to look after the only body we have.\n\nملاحظة على البناء: مقدمة تحدد الفكرة، ثم فوائد الغذاء الصحي (الجسم والصحة والوقاية)، ثم كيف نأكل جيدًا دون حرمان، ثم الخاتمة.',
-        f: 'essay: balanced diet, health benefits, habits, conclusion'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -9035,7 +8697,6 @@
         k: 'app',
         src: GB,
         ans: 'نموذج مقال (١٦٠ كلمة، والورقة تطلب نحو ١٨٠):\n\nWorking Hard Leads to Success\n\nSuccess rarely arrives by luck. Behind almost every achievement there is a long period of work that nobody sees. Hard work builds skill, and skill builds confidence, because a person who practises every day learns faster than one who waits for a good idea. Effort also teaches patience, since progress is slow and full of setbacks. When a student revises regularly, or an athlete trains in the rain, the result is not only a better mark or a faster time: it is the habit of finishing what was started. Hard work attracts help as well. Teachers and employers notice the person who tries, and they open doors that stay closed to the lazy. Of course, work must have a direction, because effort spent on the wrong plan is wasted; that is why planning and asking for advice matter. But between two people with the same ability, the one who works harder will almost always succeed.\n\nملاحظة على البناء: فكرة واضحة في المقدمة، ثم مبررات (المهارة، الثقة، الصبر، الفرص)، ثم استدراك عن أهمية التخطيط، ثم خاتمة.',
-        f: 'essay: effort builds skill and habit, attracts help, needs a plan'
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -9045,7 +8706,6 @@
         k: 'app',
         src: GC,
         ans: 'ملاحظة على الورقة: عنوان الموضوع مطبوع ناقصًا، فيظهر "Ways to protect Natural " ثم تُغلق علامة التنصيص دون كلمة تُتم المعنى (الأرجح "البيئة الطبيعية" أو "الموارد الطبيعية"). نُقل العنوان كما هو، وكُتب المقال على حماية البيئة الطبيعية، وهو ما تدل عليه الكلمات المطبوعة ووحدة Natural Disasters.\n\nنموذج مقال (١٨٢ كلمة، والورقة تطلب نحو ١٨٠):\n\nWays to Protect the Natural Environment\n\nNature gives us the air we breathe, the water we drink and the food we eat, yet we often treat it as if it were endless. Protecting it begins with small daily habits. We can use less water, switch off lights we do not need and carry a cloth bag instead of taking plastic ones that end up in rivers and in the sea. Trees should be planted and protected, because they clean the air and hold the soil in place when rain falls heavily. Waste must be sorted so that paper, glass and metal can be used again instead of being buried in the ground. Governments have a duty too: they should protect nature reserves, control the factories that pour smoke into the sky and punish those who cut forests illegally. Schools can teach children why the environment matters. None of this is difficult, but it needs everyone. If each of us does a little, the country keeps its beaches, its air and its farmland for the next generation.\n\nملاحظة على البناء: مقدمة عن فضل الطبيعة، ثم وسائل الحماية الفردية، ثم دور الحكومات والمدارس، ثم خاتمة.',
-        f: 'essay: daily habits, planting trees, sorting waste, government role'
       }
     ]
   };
@@ -9063,152 +8723,117 @@
   var qs = [
 { q:'أ ب جـ مثلث فيه: ق (∠ أ) = ٤٤° ، ق (∠ ب) = ٥٦° ، جـ = ٦٫٥ سم. أوجد أ لأقرب رقمين عشريين.',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٢',
-    f:'sine rule: two angles and a side',
     ans:'ق (∠ جـ) = ١٨٠° − ٤٤° − ٥٦° = ٨٠°.\nبقاعدة الجيب: أ ÷ جا ٤٤° = جـ ÷ جا ٨٠°\nأ = ٦٫٥ × جا ٤٤° ÷ جا ٨٠° = ٦٫٥ × ٠٫٦٩٤٦٦ ÷ ٠٫٩٨٤٨١ ≈ ٤٫٥٨ سم.\nتحقق مستقل بقاعدة جيب التمام: ب = ٦٫٥ × جا ٥٦° ÷ جا ٨٠° ≈ ٥٫٤٧٢ ، أ² = ٥٫٤٧٢² + ٦٫٥² − ٢ × ٥٫٤٧٢ × ٦٫٥ × جتا ٤٤° ≈ ٢١٫٠٢ ⇒ أ ≈ ٤٫٥٨ سم.' },
   { q:'أ ب جـ مثلث فيه: ق (∠ أ) = ٤٧° ، ق (∠ جـ) = ٦٦° ، إذا كان محيط المثلث = ٧٥ سم. أوجد ب لأقرب رقم عشري.',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٢',
-    f:'sine rule with a given perimeter',
     ans:'ق (∠ ب) = ١٨٠° − ٤٧° − ٦٦° = ٦٧°.\nالأضلاع تتناسب مع جيوب الزوايا المقابلة: أ : ب : جـ = جا ٤٧° : جا ٦٧° : جا ٦٦°\n= ٠٫٧٣١٣٥ : ٠٫٩٢٠٥٠ : ٠٫٩١٣٥٥ ، ومجموع النسب ≈ ٢٫٥٦٥٤٠\nقيمة الوحدة = ٧٥ ÷ ٢٫٥٦٥٤٠ ≈ ٢٩٫٢٣٥\nب = ٢٩٫٢٣٥ × ٠٫٩٢٠٥٠ ≈ ٢٦٫٩ سم.\nتحقق: أ ≈ ٢١٫٣٨٢ ، جـ ≈ ٢٦٫٧٠٣ ، والمجموع ٢١٫٣٨٢ + ٢٦٫٩١٥ + ٢٦٫٧٠٣ ≈ ٧٥.' },
   { q:'في المثلث أ ب جـ إذا كان ٢ جا أ = ٣ جا ب = ٤ جا جـ فأوجد أ : ب : جـ.',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٢',
-    f:'side ratio from equal sine multiples',
     ans:'نجعل القيمة المشتركة ١٢ ك:\n٢ جا أ = ١٢ ك ⇒ جا أ = ٦ ك ، ٣ جا ب = ١٢ ك ⇒ جا ب = ٤ ك ، ٤ جا جـ = ١٢ ك ⇒ جا جـ = ٣ ك.\nوبما أن كل ضلع يتناسب مع جيب الزاوية المقابلة له:\nأ : ب : جـ = ٦ : ٤ : ٣.' },
   { q:'الشكل المقابل يمثل العلاقة البيانية بين س ، ص. فهل ص دالة في س ، وإذا كانت هذه العلاقة دالة فعين المجال والمدى.',
     img:'minlib/q/mathp-hw1-q4-graph.png',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٢',
-    f:'function test and domain/range from a graph',
     ans:'من الشكل: قطعة مستقيمة من النقطة (−٢، ٥) إلى الدائرة المفتوحة (٢، ١) ، ثم قطعة من النقطة المغلقة (٢، ٢) إلى النقطة (٥، ٥).\nكل خط رأسي يقطع العلاقة في نقطة واحدة فقط (وعند س = ٢ القيمة ٢ لأن النقطة (٢، ١) مفتوحة) ⇒ ص دالة في س.\nالمجال = [−٢، ٥].\nالمدى: القطعة الهابطة تعطي ]١، ٥] والقطعة الصاعدة تعطي [٢، ٥] ⇒ المدى = ]١، ٥].' },
   { q:'إذا كان د(س) = س² + ٣ عندما −٣ ≤ س < ٢ ، و د(س) = س − ٤ عندما س ≥ ٢. فأوجد د(٣) ، د(−١).',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٢',
-    f:'piecewise function evaluation',
     ans:'د(٣): لأن ٣ ≥ ٢ نأخذ الفرع س − ٤ ⇒ د(٣) = ٣ − ٤ = −١.\nد(−١): لأن −٣ ≤ −١ < ٢ نأخذ الفرع س² + ٣ ⇒ د(−١) = (−١)² + ٣ = ١ + ٣ = ٤.' },
   { q:'أوجد مجال الدالة د : د(س) = (س + ٤) ÷ √(٤س + ٨).',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٢',
-    f:'domain: root in the denominator',
     ans:'٤س + ٨ > ٠ (أكبر تمامًا من صفر لأن الجذر في المقام لا يساوي صفرًا)\n⇒ ٤س > −٨ ⇒ س > −٢.\nالمجال = ]−٢، ∞[.' },
   { q:'إذا كان د(س) = س² − س ، ر(س) = √(س − ١) فعين مجال الدالة ر × د.',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٢',
-    f:'domain of a product of two functions',
     ans:'مجال د = ح.\nمجال ر: س − ١ ≥ ٠ ⇒ س ≥ ١ ⇒ [١، ∞[.\nمجال (ر × د)(س) = ح ∩ [١، ∞[ = [١، ∞[.' },
   { q:'إذا كان د(س) = س² − ١ ، ر(س) = √(س + ١) فعين مجال الدالة د ÷ ر.',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٣',
-    f:'domain of a quotient of two functions',
     ans:'مجال د = ح.\nمجال ر: س + ١ ≥ ٠ ⇒ س ≥ −١.\nولأن ر في المقام يجب ر(س) ≠ ٠ ⇒ س + ١ ≠ ٠ ⇒ س ≠ −١.\nالمجال = ]−١، ∞[.' },
   { q:'عين مجال الدالة د(س) = √س − ١ ÷ (س − ١).',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٣',
-    f:'domain: root plus an excluded value',
     ans:'شرطان: س ≥ ٠ (تحت الجذر) ، و س − ١ ≠ ٠ ⇒ س ≠ ١ (المقام).\nالمجال = [٠، ∞[ − {١} ، أي [٠، ١[ ∪ ]١، ∞[.' },
   { q:'إذا كان مجال الدالة د : د(س) = (س + ١) ÷ (س² + ٦س + ك) هو ح. فعين مجموعة قيم ك الممكنة.',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ١ · PDF صفحة ٣',
-    f:'domain all reals implies negative discriminant',
     ans:'المجال = ح يعني أن المقام لا يساوي صفرًا لأي قيمة حقيقية لـ س ، أي أن المعادلة س² + ٦س + ك = ٠ ليس لها حلول حقيقية.\n⇒ المميز < ٠: ٣٦ − ٤ك < ٠ ⇒ ٣٦ < ٤ك ⇒ ك > ٩.\nمجموعة القيم الممكنة: ك > ٩ ، أي ]٩، ∞[.' },
 { q:'أ ب جـ مثلث فيه: ق (∠ أ) = ٨٧° ، ق (∠ ب) = ٤٣° ، جـ = ٩ سم. أوجد أ لأقرب رقمين عشريين.',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٣',
-    f:'sine rule: two angles + one side',
     ans:'ق (∠ جـ) = ١٨٠° − (٨٧° + ٤٣°) = ٥٠°.\nبقاعدة الجيب: أ / جا ٨٧° = جـ / جا ٥٠° = ٩ / جا ٥٠°.\nجا ٥٠° ≈ ٠٫٧٦٦٠٤٤ ، ٩ ÷ ٠٫٧٦٦٠٤٤ ≈ ١١٫٧٤٨٦.\nأ = ١١٫٧٤٨٦ × جا ٨٧° = ١١٫٧٤٨٦ × ٠٫٩٩٨٦٣٠ ≈ ١١٫٧٣٢٥.\nإذن أ ≈ ١١٫٧٣ سم.\nتحقق مستقل: ١١٫٧٣٢٥ ÷ جا ٨٧° ≈ ١١٫٧٤٨٦ و ٩ ÷ جا ٥٠° ≈ ١١٫٧٤٨٦، والنسبتان متساويتان فالحل متسق.' },
   { q:'أ ب جـ مثلث فيه: ق (∠ أ) = ٥٤° ، ق (∠ جـ) = ٧٣° ، إذا كان محيط المثلث = ٤٤ سم. أوجد ب لأقرب رقم عشرى.',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٣',
-    f:'sine rule with perimeter',
     ans:'ق (∠ ب) = ١٨٠° − (٥٤° + ٧٣°) = ٥٣°.\nالأضلاع تتناسب مع جيوب الزوايا المقابلة: أ : ب : جـ = جا ٥٤° : جا ٥٣° : جا ٧٣°.\nمجموع الجيوب = ٠٫٨٠٩٠١٧ + ٠٫٧٩٨٦٣٦ + ٠٫٩٥٦٣٠٥ = ٢٫٥٦٣٩٥٨.\nب = ٤٤ × ٠٫٧٩٨٦٣٦ ÷ ٢٫٥٦٣٩٥٨ ≈ ٤٤ × ٠٫٣١١٤٨٥ ≈ ١٣٫٧٠٥.\nإذن ب ≈ ١٣٫٧ سم.\nتحقق مستقل: أ ≈ ١٣٫٨٨٣ و جـ ≈ ١٦٫٤١٢، ومجموعها مع ب ≈ ٤٤٫٠٠ سم = المحيط المعطى.' },
   { q:'فى المثلث أ ب جـ إذا كان ٣ جا أ = ٤ جا ب = ٢ جا جـ فأوجد أ : ب : جـ',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٣',
-    f:'sines proportional to opposite sides',
     ans:'ليكن ٣ جا أ = ٤ جا ب = ٢ جا جـ = ك (ك ≠ ٠).\nإذن جا أ = ك/٣ ، جا ب = ك/٤ ، جا جـ = ك/٢.\nبقاعدة الجيب: أ : ب : جـ = جا أ : جا ب : جا جـ = ١/٣ : ١/٤ : ١/٢.\nنضرب النسب في ١٢ (مضاعف مشترك للعددين ٣ و٤): أ : ب : جـ = ٤ : ٣ : ٦.' },
   { q:'الشكل المقابل يمثل العلاقة البيانية بين س ، ص فهل ص دالة في س ، وإذا كانت هذه العلاقة دالة فعين المجال والمدي',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٣',
     img:'minlib/q/mathp-hw1-q14-graph.png',
-    f:'vertical line test on a graph',
     ans:'الشكل يتكون من شعاعين: شعاع سفلي يمر بنقطة الأصل وهى مرسومة بدائرة مفتوحة (غير محسوبة)، وشعاع علوى يبدأ من النقطة (٠، ٢) المرسومة بنقطة مملوءة.\nعند س = ٠ لا يوجد إلا قيمة واحدة هى ص = ٢ (النقطة المملوءة)، لأن نقطة الأصل مفتوحة وغير محسوبة.\nوكل خط رأسى آخر يقطع الشكل فى نقطة واحدة فقط.\nإذن ص دالة فى س.\nالمجال = ح (كل الأعداد الحقيقية).\nالمدى: الشعاع السفلى يعطى قيم ص السالبة، والشعاع العلوى يعطى ص ≥ ٢، إذن المدى = ]−∞، ٠[ ∪ [٢، ∞[.\nملاحظة: الشكل لا يحدد معادلة الشعاع السفلى بدقة، لكن ذلك لا يغير الحكم؛ الحكم مبنى على أن كل خط رأسى يقطع الشكل مرة واحدة.' }
   ,
   { q:'إذا كان د(س) = { س² + ٣ عندما −٧ ≤ س < ٠ ، ٥س − ٤ عندما س ≥ ٠ } فأوجد د(−٣) ، د(٤)',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٤',
-    f:'piecewise function evaluation',
     ans:'د(−٣): العدد −٣ يحقق −٧ ≤ −٣ < ٠ فيؤخذ الفرع الأول: د(−٣) = (−٣)² + ٣ = ٩ + ٣ = ١٢.\nد(٤): العدد ٤ يحقق ٤ ≥ ٠ فيؤخذ الفرع الثانى: د(٤) = ٥ × ٤ − ٤ = ٢٠ − ٤ = ١٦.\nإذن د(−٣) = ١٢ و د(٤) = ١٦.' },
   { q:'أوجد مجال الدالة د : د(س) = (س − ٥) / √(س − ٣)',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٤',
-    f:'domain: root in denominator',
     ans:'المقدار تحت الجذر فى المقام يجب أن يكون موجبًا تمامًا (لا يساوى صفرًا):\nس − ٣ > ٠ ⇒ س > ٣.\nالبسط (س − ٥) لا يقيد المجال.\nإذن المجال = ]٣، ∞[.' },
   { q:'إذا كان د(س) = س² + ٣ ، ر(س) = √(س − ٣) فعين مجال الدالة ر + د',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٤',
-    f:'domain of sum of two functions = intersection',
     ans:'مجال د = ح (كثيرة حدود).\nمجال ر: س − ٣ ≥ ٠ ⇒ س ≥ ٣، أى [٣، ∞[.\nمجال (ر + د)(س) = مجال ر ∩ مجال د = [٣، ∞[ ∩ ح = [٣، ∞[.' },
   { q:'إذا كان د(س) = س² − ٤ ، ر(س) = √(س + ٢) فعين مجال الدالة ر / د',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٤',
-    f:'domain of quotient: intersection minus zeros of denominator',
     ans:'مجال ر: س + ٢ ≥ ٠ ⇒ س ≥ −٢.\nمجال د = ح، لكن د(س) = ٠ عندما س² − ٤ = ٠ ⇒ س = ٢ أو س = −٢، وهاتان القيمتان تستبعدان لأن د فى المقام.\nإذن المجال = [−٢، ∞[ − {−٢، ٢} = ]−٢، ٢[ ∪ ]٢، ∞[.' },
   { q:'عين مجال الدالة د(س) = √(س − ٥) − ١ / (٥ − س)',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٤',
-    f:'domain: root plus fraction denominator',
     ans:'شرطان معًا:\n١) س − ٥ ≥ ٠ ⇒ س ≥ ٥.\n٢) ٥ − س ≠ ٠ ⇒ س ≠ ٥.\nبالجمع: س > ٥.\nإذن المجال = ]٥، ∞[.' },
   { q:'إذا كان مجال الدالة د : د(س) = (س − ٣) / (س² + ١٠س + ك) هو ح فعين مجموعة قيم ك الممكنة.',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ١ · PDF صفحة ٤',
-    f:'domain all reals ⇒ denominator has no real roots (Δ<0)',
     ans:'لكى يكون المجال = ح يجب ألا يساوى المقام صفرًا لأى قيمة حقيقية لـ س، أى أن المعادلة س² + ١٠س + ك = ٠ ليس لها حلول حقيقية.\nالمميز Δ = ب² − ٤أجـ = ١٠٠ − ٤ × ١ × ك = ١٠٠ − ٤ك.\nΔ < ٠ ⇒ ١٠٠ − ٤ك < ٠ ⇒ ١٠٠ < ٤ك ⇒ ك > ٢٥.\nإذن مجموعة قيم ك = ]٢٥، ∞[.' }
   ,
   { q:'حل المثلث س ص ع الذي فيه: ق (∠ س) = ٤٦° ، ق (∠ ص) = ٨٥° ، ع = ٨٫٤ سم.',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الأولى) — الأسبوع ١ · PDF صفحة ٥',
-    f:'sine rule: solve whole triangle',
     ans:'ق (∠ ع) = ١٨٠° − (٤٦° + ٨٥°) = ٤٩°.\nبقاعدة الجيب: س / جا ٤٦° = ص / جا ٨٥° = ع / جا ٤٩° = ٨٫٤ / جا ٤٩°.\nجا ٤٩° ≈ ٠٫٧٥٤٧١٠ ، ٨٫٤ ÷ ٠٫٧٥٤٧١٠ ≈ ١١٫١٣٠.\nس = ١١٫١٣٠ × جا ٤٦° = ١١٫١٣٠ × ٠٫٧١٩٣٤٠ ≈ ٨٫٠١ سم.\nص = ١١٫١٣٠ × جا ٨٥° = ١١٫١٣٠ × ٠٫٩٩٦١٩٥ ≈ ١١٫٠٩ سم.\nإذن: ق (∠ ع) = ٤٩° ، س ≈ ٨٫٠١ سم ، ص ≈ ١١٫٠٩ سم.\nتحقق مستقل: ٨٫٠١ ÷ جا ٤٦° ≈ ١١٫١٣ و ١١٫٠٩ ÷ جا ٨٥° ≈ ١١٫١٣ و ٨٫٤ ÷ جا ٤٩° ≈ ١١٫١٣، والنسب الثلاث متساوية.' },
   { q:'فى المثلث س ص ع إذا كان ق (∠ س) : ق (∠ ص) : ق (∠ ع) = ٢ : ٣ : ٤ ، س = ١٠ سم فأوجد مساحة سطح المثلث لأقرب سم²',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الأولى) — الأسبوع ١ · PDF صفحة ٥',
-    f:'angles ratio → area from one side (sine rule)',
     ans:'مجموع النسب = ٢ + ٣ + ٤ = ٩ أجزاء = ١٨٠° ⇒ الجزء = ٢٠°.\nق (∠ س) = ٤٠° ، ق (∠ ص) = ٦٠° ، ق (∠ ع) = ٨٠°.\nالضلع س = ١٠ سم يقابل ∠ س = ٤٠°.\nبقاعدة الجيب: ص = ١٠ × جا ٦٠° ÷ جا ٤٠° ≈ ١٠ × ١٫٣٤٧٢٩٦ ≈ ١٣٫٤٧٣ ، ع = ١٠ × جا ٨٠° ÷ جا ٤٠° ≈ ١٠ × ١٫٥٣٢٠٨٩ ≈ ١٥٫٣٢١.\nالمساحة = ½ × ص × ع × جا (∠ س) = ½ × ١٣٫٤٧٣ × ١٥٫٣٢١ × جا ٤٠° ≈ ½ × ٢٠٦٫٤٢٨ × ٠٫٦٤٢٧٨٨ ≈ ٦٦٫٣٤.\nإذن المساحة ≈ ٦٦ سم².\nتحقق مستقل بصيغة أخرى: المساحة = س² × جا ص × جا ع ÷ (٢ جا س) = ١٠٠ × ٠٫٨٦٦٠٢٥ × ٠٫٩٨٤٨٠٨ ÷ (٢ × ٠٫٦٤٢٧٨٨) ≈ ٨٥٫٢٨٧ ÷ ١٫٢٨٥٥٧٦ ≈ ٦٦٫٣٤ ✓' },
   { q:'في الاشكال التالية: بين ما إذا كانت ص تمثل دالة في س أم لا؟',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الأولى) — الأسبوع ١ · PDF صفحة ٥',
     img:'minlib/q/mathp-hw1-q23-graphs.png',
-    f:'vertical line test on two graphs',
     ans:'الشكل الأيمن: قطع مكافئ مفتوح لأسفل رأسه (٠، ٣) ويمر بـ (٢، ٠) و (−٢، ٠). كل خط رأسى يقطعه فى نقطة واحدة ⇒ ص دالة فى س. والمجال (بحسب ما هو مرسوم) = [−٢، ٢] والمدى = [٠، ٣].\nالشكل الأيسر: قطع مكافئ مفتوح ناحية اليمين رأسه عند س = ٢ على محور السينات. الخط الرأسى س = ٠ يقطعه فى نقطتين (ص = ٢ وص = −٢) ⇒ ص ليست دالة فى س.' },
   { q:'إذا كان د(س) = س² − ١ ، ر(س) = √(س + ١) فعين مجال الدالة د . ر(س).',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الأولى) — الأسبوع ١ · PDF صفحة ٥',
-    f:'domain of product of two functions',
     ans:'مجال د = ح (كثيرة حدود).\nمجال ر: س + ١ ≥ ٠ ⇒ س ≥ −١ ، أى [−١، ∞[.\nمجال (د . ر)(س) = مجال د ∩ مجال ر = ح ∩ [−١، ∞[ = [−١، ∞[.' },
   { q:'عين مجال الدالة د(س) = √(س² − ٤) ثم أوجد إن أمكن د(٢) ، د(٣).',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الأولى) — الأسبوع ١ · PDF صفحة ٥',
-    f:'domain of root of quadratic; evaluate',
     ans:'يجب أن يكون س² − ٤ ≥ ٠ ⇒ س² ≥ ٤ ⇒ س ≥ ٢ أو س ≤ −٢.\nالمجال = ]−∞، −٢] ∪ [٢، ∞[.\nد(٢) = √(٤ − ٤) = √٠ = ٠ (وهى معرفة لأن ٢ فى المجال).\nد(٣) = √(٩ − ٤) = √٥.' }
   ,
   { q:'حل المثلث س ص ع الذي فيه: ق (∠ س) = ٧٠° ، ق (∠ ص) = ٦٥° ، ع = ٩ سم.',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثانية) — الأسبوع ١ · PDF صفحة ٦',
-    f:'sine rule: solve whole triangle',
     ans:'ق (∠ ع) = ١٨٠° − (٧٠° + ٦٥°) = ٤٥°.\nبقاعدة الجيب: س / جا ٧٠° = ص / جا ٦٥° = ٩ / جا ٤٥°.\n٩ ÷ جا ٤٥° = ٩ ÷ ٠٫٧٠٧١٠٧ ≈ ١٢٫٧٢٧٩.\nس = ١٢٫٧٢٧٩ × جا ٧٠° = ١٢٫٧٢٧٩ × ٠٫٩٣٩٦٩٣ ≈ ١١٫٩٦ سم.\nص = ١٢٫٧٢٧٩ × جا ٦٥° = ١٢٫٧٢٧٩ × ٠٫٩٠٦٣٠٨ ≈ ١١٫٥٤ سم.\nإذن: ق (∠ ع) = ٤٥° ، س ≈ ١١٫٩٦ سم ، ص ≈ ١١٫٥٤ سم.\nتحقق مستقل: ١١٫٩٦ ÷ جا ٧٠° ≈ ١٢٫٧٣ و ١١٫٥٤ ÷ جا ٦٥° ≈ ١٢٫٧٣ و ٩ ÷ جا ٤٥° ≈ ١٢٫٧٣ ✓' },
   { q:'فى المثلث س ص ع إذا كان ق (∠ س) : ق (∠ ص) : ق (∠ ع) = ١ : ٢ : ٣ ، س = ١٠ سم فأوجد مساحة سطح المثلث لأقرب سم²',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثانية) — الأسبوع ١ · PDF صفحة ٦',
-    f:'angles ratio → area; right triangle case',
     ans:'مجموع النسب = ١ + ٢ + ٣ = ٦ أجزاء = ١٨٠° ⇒ الجزء = ٣٠°.\nق (∠ س) = ٣٠° ، ق (∠ ص) = ٦٠° ، ق (∠ ع) = ٩٠°.\nالمثلث قائم الزاوية فى ع، والضلع س = ١٠ سم يقابل ∠ س = ٣٠°.\nص = ١٠ × جا ٦٠° ÷ جا ٣٠° = ١٠ × ١٫٧٣٢٠٥١ ≈ ١٧٫٣٢٠ ، ع = ١٠ × جا ٩٠° ÷ جا ٣٠° = ١٠ × ٢ = ٢٠.\nالمساحة = ½ × ص × ع × جا (∠ س) = ½ × ١٧٫٣٢٠ × ٢٠ × ٠٫٥ ≈ ٨٦٫٦٠٢.\nإذن المساحة ≈ ٨٧ سم².\nتحقق مستقل: المثلث قائم فى ع، فس = ١٠ وص = ١٧٫٣٢٠ هما الضلعان القائمان والوتر ع = ٢٠. وفيثاغورث: ١٠٠ + ٣٠٠ = ٤٠٠ = ٢٠² ✓ ، والمساحة = ½ × ١٠ × ١٧٫٣٢٠ ≈ ٨٦٫٦٠ ≈ ٨٧ سم².' },
   { q:'في الاشكال التالية: بين ما إذا كانت ص تمثل دالة في س أم لا؟',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثانية) — الأسبوع ١ · PDF صفحة ٦',
     img:'minlib/q/mathp-hw1-q28-graphs.png',
-    f:'vertical line test on two graphs',
     ans:'الشكل الأيسر: شعاعان، أحدهما يبدأ من (٠، ١) ويتجه أعلى اليمين، والآخر يبدأ من (٠، −١) ويتجه أسفل اليسار. الخط الرأسى س = ٠ يقطعهما فى نقطتين (ص = ١ وص = −١) ⇒ ص ليست دالة فى س.\nالشكل الأيمن: شكل على هيئة حرف V رأسه (٢، ٠)؛ فرعه الأيسر يبدأ من (٠، ٢) وفرعه الأيمن يمتد إلى ما لا نهاية. كل خط رأسى يقطعه فى نقطة واحدة ⇒ ص دالة فى س، ومجالها [٠، ∞[ ومداها [٠، ∞[ بحسب ما هو مرسوم.' },
   { q:'إذا كان د(س) = س² − ٤ ، ر(س) = √(س + ٢) فعين مجال الدالة د − ر(س).',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثانية) — الأسبوع ١ · PDF صفحة ٦',
-    f:'domain of difference of two functions',
     ans:'مجال د = ح.\nمجال ر: س + ٢ ≥ ٠ ⇒ س ≥ −٢ ، أى [−٢، ∞[.\nمجال (د − ر)(س) = ح ∩ [−٢، ∞[ = [−٢، ∞[.' },
   { q:'عين مجال الدالة د(س) = √(س² − ٤٩) ثم أوجد إن أمكن د(٠) ، د(٧).',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثانية) — الأسبوع ١ · PDF صفحة ٦',
-    f:'domain of root of quadratic; evaluate',
     ans:'س² − ٤٩ ≥ ٠ ⇒ س² ≥ ٤٩ ⇒ س ≥ ٧ أو س ≤ −٧.\nالمجال = ]−∞، −٧] ∪ [٧، ∞[.\nد(٠): العدد ٠ ليس فى المجال (لأن ٠² − ٤٩ = −٤٩ < ٠) ⇒ د(٠) غير معرفة.\nد(٧) = √(٤٩ − ٤٩) = √٠ = ٠.' }
   ,
   { q:'حل المثلث س ص ع الذي فيه: ق (∠ س) = ٥٠° ، ق (∠ ص) = ٧٥° ، ع = ٨ سم.',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثالثة) — الأسبوع ١ · PDF صفحة ٧',
-    f:'sine rule: solve whole triangle',
     ans:'ق (∠ ع) = ١٨٠° − (٥٠° + ٧٥°) = ٥٥°.\nبقاعدة الجيب: س / جا ٥٠° = ص / جا ٧٥° = ٨ / جا ٥٥°.\n٨ ÷ جا ٥٥° = ٨ ÷ ٠٫٨١٩١٥٢ ≈ ٩٫٧٦٦٢.\nس = ٩٫٧٦٦٢ × جا ٥٠° = ٩٫٧٦٦٢ × ٠٫٧٦٦٠٤٤ ≈ ٧٫٤٨ سم.\nص = ٩٫٧٦٦٢ × جا ٧٥° = ٩٫٧٦٦٢ × ٠٫٩٦٥٩٢٦ ≈ ٩٫٤٣ سم.\nإذن: ق (∠ ع) = ٥٥° ، س ≈ ٧٫٤٨ سم ، ص ≈ ٩٫٤٣ سم.\nتحقق مستقل: ٧٫٤٨ ÷ جا ٥٠° ≈ ٩٫٧٦ و ٩٫٤٣ ÷ جا ٧٥° ≈ ٩٫٧٦ و ٨ ÷ جا ٥٥° ≈ ٩٫٧٧ ✓' },
   { q:'فى المثلث س ص ع إذا كان ق (∠ س) : ق (∠ ص) : ق (∠ ع) = ٥ : ٣ : ٤ ، س = ٨ سم فأوجد مساحة سطح المثلث لأقرب سم²',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثالثة) — الأسبوع ١ · PDF صفحة ٧',
-    f:'angles ratio → area from one side',
     ans:'مجموع النسب = ٥ + ٣ + ٤ = ١٢ جزءًا = ١٨٠° ⇒ الجزء = ١٥°.\nق (∠ س) = ٧٥° ، ق (∠ ص) = ٤٥° ، ق (∠ ع) = ٦٠°.\nالضلع س = ٨ سم يقابل ∠ س = ٧٥°.\nالمساحة = س² × جا ص × جا ع ÷ (٢ جا س) = ٦٤ × جا ٤٥° × جا ٦٠° ÷ (٢ × جا ٧٥°)\n= ٦٤ × ٠٫٧٠٧١٠٧ × ٠٫٨٦٦٠٢٥ ÷ (٢ × ٠٫٩٦٥٩٢٦)\n= ٣٩٫١٩١٨ ÷ ١٫٩٣١٨٥٢ ≈ ٢٠٫٢٨٧.\nإذن المساحة ≈ ٢٠ سم².\nتحقق مستقل: ص = ٨ × جا ٤٥° ÷ جا ٧٥° ≈ ٨ × ٠٫٧٣٢٠٥١ ≈ ٥٫٨٥٦ ، ع = ٨ × جا ٦٠° ÷ جا ٧٥° ≈ ٨ × ٠٫٨٩٦٥٧٦ ≈ ٧٫١٧٣ ، والمساحة = ½ × ٥٫٨٥٦ × ٧٫١٧٣ × جا ٧٥° ≈ ½ × ٤١٫٩٩٥ × ٠٫٩٦٥٩٢٦ ≈ ٢٠٫٢٨ ✓' },
   { q:'في الاشكال التالية: بين ما إذا كانت ص تمثل دالة في س أم لا؟',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثالثة) — الأسبوع ١ · PDF صفحة ٧',
     img:'minlib/q/mathp-hw1-q33-graphs.png',
-    f:'vertical line test on two graphs',
     ans:'الشكل الأيمن: قطع مكافئ مفتوح لأسفل رأسه (٠، ٣) ويمر بـ (٢، ٠) و (−٢، ٠). كل خط رأسى يقطعه فى نقطة واحدة ⇒ ص دالة فى س، والمجال [−٢، ٢] والمدى [٠، ٣] بحسب الرسم.\nالشكل الأيسر: قطع مكافئ مفتوح ناحية اليمين رأسه عند س = ٢ على محور السينات، فالخط الرأسى س = ٠ يقطعه فى نقطتين (ص = ٢ وص = −٢) ⇒ ص ليست دالة فى س.' },
   { q:'إذا كان د(س) = س² − ٩ ، ر(س) = √(س + ٤) فعين مجال الدالة د + ر(س).',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثالثة) — الأسبوع ١ · PDF صفحة ٧',
-    f:'domain of sum of two functions',
     ans:'مجال د = ح.\nمجال ر: س + ٤ ≥ ٠ ⇒ س ≥ −٤ ، أى [−٤، ∞[.\nمجال (د + ر)(س) = ح ∩ [−٤، ∞[ = [−٤، ∞[.' },
   { q:'عين مجال الدالة د(س) = √(س² − ١) ثم أوجد إن أمكن د(١) ، د(٥).',
     kind:'written', k:'app', src:'التقييم الأسبوعي (المجموعة الثالثة) — الأسبوع ١ · PDF صفحة ٧',
-    f:'domain of root of quadratic; evaluate',
     ans:'س² − ١ ≥ ٠ ⇒ س² ≥ ١ ⇒ س ≥ ١ أو س ≤ −١.\nالمجال = ]−∞، −١] ∪ [١، ∞[.\nد(١) = √(١ − ١) = √٠ = ٠.\nد(٥) = √(٢٥ − ١) = √٢٤ = ٢√٦.' }
   ];
   MZK.register({
@@ -9236,156 +8861,121 @@
   var qs = [
 { q:'عين مجال الدالة د : د(س) = (س − ١) ÷ (س² + ٣س).',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٢',
-    f:'rational function: the denominator must not vanish',
     ans:'المقام لا يساوي صفرًا: س² + ٣س = س (س + ٣) ≠ ٠ ⇒ س ≠ ٠ ، س ≠ −٣.\nالمجال = ح − {−٣ ، ٠} = ]−∞ ، −٣[ ∪ ]−٣ ، ٠[ ∪ ]٠ ، ∞[.\nتحقق: عند س = ٠ يكون المقام ٠ + ٠ = ٠ فيُستبعد، وعند س = −٣ يكون ٩ − ٩ = ٠ فيُستبعد، وأي قيمة أخرى للمقام لا تكون صفرًا.' },
 { q:'عين مجال الدالة د : د(س) = √(س + ٥) − ١ ÷ س.',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٢',
-    f:'square root condition plus the excluded zero of the fraction',
     ans:'شرط الجذر: س + ٥ ≥ ٠ ⇒ س ≥ −٥.\nوشرط الكسر: س ≠ ٠.\nالمجال = [−٥ ، ∞[ − {٠} = [−٥ ، ٠[ ∪ ]٠ ، ∞[.\nتحقق: عند س = −٥ يكون √٠ − ١÷(−٥) = ٠٫٢ وهي قيمة حقيقية، وعند س = ٠ الحد الثاني غير معرّف فتُستبعد ٠ فقط.' },
 { q:'عين مجال الدالة د : د(س) = س² + ١ عندما −٣ < س < ١ ، د(س) = ٧س − ١ عندما س > ١. ثم أوجد إن أمكن د(٠) ، د(١) ، د(٢) ، د(−٤).',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٢',
-    f:'piecewise domain with strict inequalities, then evaluation',
     ans:'المجال = ]−٣ ، ١[ ∪ ]١ ، ∞[.\nد(٠): لأن −٣ < ٠ < ١ نأخذ س² + ١ ⇒ د(٠) = ٠ + ١ = ١.\nد(١): المتراجحتان مفتوحتان عند س = ١ (س < ١ و س > ١) فالقيمة ١ لا تنتمي إلى أي فرع ⇒ د(١) غير معرّفة.\nد(٢): لأن ٢ > ١ ⇒ د(٢) = ٧(٢) − ١ = ١٣.\nد(−٤): −٤ لا تحقق −٣ < س < ١ ولا س > ١ ⇒ د(−٤) غير معرّفة.\nتحقق: كل قيمة عدا ١ وكل ما هو ≤ −٣ لها فرع واحد فقط، وهو ما يوافق التعويض أعلاه.' },
 { q:'إذا كانت د(س) = س + ٣ ، ر(س) = √(س² + ١) فأوجد: (د ∘ ر)(√٣) ، (ر ∘ د)(−١) ، (د ∘ د)(٤) ، (ر ∘ ر)(٠).',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٢',
-    f:'composition of functions, evaluated in order',
     ans:'(د ∘ ر)(س) = √(س² + ١) + ٣ ⇒ (د ∘ ر)(√٣) = √(٣ + ١) + ٣ = ٢ + ٣ = ٥.\n(ر ∘ د)(س) = √((س + ٣)² + ١) ⇒ (ر ∘ د)(−١) = √(٢² + ١) = √٥.\n(د ∘ د)(س) = (س + ٣) + ٣ = س + ٦ ⇒ (د ∘ د)(٤) = ١٠.\n(ر ∘ ر)(س) = √((√(س² + ١))² + ١) = √(س² + ٢) ⇒ (ر ∘ ر)(٠) = √٢.\nتحقق: (√٣)² = ٣ فالجذر √٤ = ٢ ؛ و(−١ + ٣)² = ٤ فالجذر √٥ ≈ ٢٫٢٣٦ ؛ و(٠)² + ٢ = ٢ فالجذر √٢ ≈ ١٫٤١٤.' },
 { q:'إذا كانت د(س) = س + ٣ ، ر(س) = (س − ٣) ÷ ٥ فأوجد (د ∘ ر)(س) ثم أوجد (د ∘ ر)(١) ، (ر ∘ د)(١).',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٢',
-    f:'composition giving the identity here',
     ans:'(د ∘ ر)(س) = (س − ٣) ÷ ٥ + ٣ = (س − ٣ + ١٥) ÷ ٥ = (س + ١٢) ÷ ٥.\n(د ∘ ر)(١) = (١ + ١٢) ÷ ٥ = ١٣ ÷ ٥ = ٢٫٦.\n(ر ∘ د)(س) = ((س + ٣) − ٣) ÷ ٥ = س ÷ ٥ ⇒ (ر ∘ د)(١) = ١ ÷ ٥ = ٠٫٢.\nتحقق: (د ∘ ر)(١) = د(ر(١)) = د(−٢ ÷ ٥) = −٢ ÷ ٥ + ٣ = ٢٫٦ ✓ ، و(ر ∘ د)(١) = ر(٤) = ١ ÷ ٥ ✓.' },
 { q:'أوجد ناتج العمليات في مجموعة الأعداد الحقيقية الممتدة: −٣ + ∞ ، −٣ × ∞ ، صفر × ∞ ، صفر ÷ ٥.',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٢',
-    f:'operations in the extended real number system',
     ans:'−٣ + ∞ = ∞ (جمع عدد حقيقي مع ∞ يعطي ∞).\n−٣ × ∞ = −∞ (عدد سالب في ∞ يعطي −∞).\nصفر × ∞ غير معرّفة (صورة غير معينة في مجموعة الأعداد الممتدة).\nصفر ÷ ٥ = ٠ (قسمة الصفر على عدد حقيقي غير صفري تساوي صفرًا).' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(١) ، د(−٢) ، نها د(س) عندما س ← ١.',
     img:'minlib/q/mathp-hw2-q7-graph.png',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٣',
-    f:'value and limit read from a printed graph with a hole and a separate dot',
     ans:'من الشكل: الفرع الأيسر قطعة مستقيمة تمر بـ (٠ ، ١) وتنتهي بالدائرة المفتوحة (١ ، ٢) ، والفرع الأيمن يبدأ من الدائرة المفتوحة (١ ، ٣) ويصعد إلى أعلى ، والنقطة المغلقة عند (١ ، ٥).\nد(١) = ٥ (النقطة السوداء المغلقة على الاستقامة س = ١).\nد(−٢): الفرع الأيسر مستقيم ميله ١ ومعادلته ص = س + ١ ⇒ د(−٢) = −٢ + ١ = −١ ، وهو ما يوافق الشكل عند س = −٢.\nنها د(س) عندما س ← ١: من اليسار ٢ (الدائرة المفتوحة (١ ، ٢)) ومن اليمين ٣ (الدائرة المفتوحة (١ ، ٣)) ⇒ النهاية غير موجودة.\nملاحظة: قيم المحاور مقروءة من الأرقام المطبوعة على المحورين، والرسم مطبوع بخط اليد فقد يبتعد قليلًا عن نقط الشبكة.' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(٣) ، د(٠) ، نها د(س) عندما س ← ٣.',
     img:'minlib/q/mathp-hw2-q8-graph.png',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٣',
-    f:'value and limit from a step-like graph',
     ans:'من الشكل: خط أفقي عند ص = −١ يمتد إلى الدائرة المفتوحة (٣ ، −١) ، ونقطة مغلقة عند (٣ ، ١) ، وشعاع أفقي عند ص = ٣ يبدأ بالدائرة المفتوحة (٣ ، ٣).\nد(٣) = ١ (النقطة المغلقة).\nد(٠) = −١ لأن س = ٠ يقع على الخط الأفقي ص = −١.\nنها د(س) عندما س ← ٣: من اليسار −١ ومن اليمين ٣ ⇒ النهاية غير موجودة.' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(−٢) ، د(٠) ، نها د(س) عندما س ← −٢.',
     img:'minlib/q/mathp-hw2-q9-graph.png',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٣',
-    f:'value and limit at the vertex of a V-shaped graph',
     ans:'من الشكل: شعاعان يلتقيان عند الدائرة المفتوحة (−٢ ، ٠) ، ونقطة مغلقة عند (−٢ ، ٣).\nد(−٢) = ٣ (النقطة المغلقة).\nد(٠): الفرع الأيمن مستقيم يمر بـ (−١ ، ١) و (٠ ، ٢) ⇒ د(٠) = ٢.\nنها د(س) عندما س ← −٢ = ٠ ، لأن الفرعين يقتربان من النقطة (−٢ ، ٠) من الجهتين.\nتحقق: ميل الفرع الأيمن ١ ومعادلته ص = س + ٢ ⇒ عند س = −١ نحصل على ١ وعند س = ٠ على ٢ ، وهو ما يوافق الشكل.' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(−١) ، د(−٢) ، نها د(س) عندما س ← −١.',
     img:'minlib/q/mathp-hw2-q10-graph.png',
     kind:'written', k:'app', src:'الأداء الصفي — الأسبوع ٢ · PDF صفحة ٣',
-    f:'hole on a curve joined to a horizontal ray',
     ans:'من الشكل: منحنى ينزل من أعلى اليسار وينتهي عند الدائرة المفتوحة (−١ ، −٢) ، وشعاع أفقي عند ص = −٢ يبدأ من الدائرة نفسها ويتجه إلى اليمين.\nد(−١) غير معرّفة ، لأن الدائرة مفتوحة ولا توجد نقطة مغلقة أخرى عند س = −١.\nد(−٢): المنحنى يمر عند س = −٢ بمستوى ص = −١ ⇒ د(−٢) = −١.\nنها د(س) عندما س ← −١ = −٢ ، لأن المنحنى من اليسار والشعاع من اليمين كلاهما يقترب من −٢.\nملاحظة: المنحنى مرسوم بخط اليد ويبتعد قليلًا عن نقط الشبكة في الجزء الأعلى ، والقيمة المطلوبة عند س = −٢ واضحة عليه.' },
 { q:'عين مجال الدالة د : د(س) = ٧س ÷ (٥س² − ٣س).',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٤',
-    f:'rational function: factor the denominator',
     ans:'المقام لا يساوي صفرًا: ٥س² − ٣س = س (٥س − ٣) ≠ ٠ ⇒ س ≠ ٠ ، س ≠ ٣ ÷ ٥.\nالمجال = ح − {٠ ، ٣ ÷ ٥} = ]−∞ ، ٠[ ∪ ]٠ ، ٣ ÷ ٥[ ∪ ]٣ ÷ ٥ ، ∞[.\nتحقق: عند س = ٣ ÷ ٥ يكون ٥(٩ ÷ ٢٥) − ٣(٣ ÷ ٥) = ٩ ÷ ٥ − ٩ ÷ ٥ = ٠ فيُستبعد.' },
 { q:'عين مجال الدالة د : د(س) = √(س − ١) ×',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٤',
-    f:'the printed expression is incomplete: it ends with a multiplication sign',
     ans:'العبارة كما هي مطبوعة في الورقة تنتهي بعلامة ضرب بلا عامل ثانٍ بعدها ، فلا تعطي الورقة دالة كاملة.\nبالنسبة للجزء المطبوع وحده: √(س − ١) يحتاج س − ١ ≥ ٠ ⇒ س ≥ ١ ، أي [١ ، ∞[.\nولا يمكن تحديد المجال الكامل قبل معرفة العامل الناقص ، لأن العامل الثاني قد يكون كسرًا أو جذرًا يستبعد قيمًا أخرى. هذه علة طباعة في الورقة وليست مسألة قابلة للحل كما هي.' }
 ,
 { q:'عين مجال الدالة د : د(س) = س + ٢ عندما س < ٢ ، د(س) = س² عندما س > ٢. ثم أوجد إن أمكن د(٠) ، د(٢) ، د(٣) ، د(−١).',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٤',
-    f:'piecewise domain; the break value is printed with strict inequalities',
     ans:'المجال = ]−∞ ، ٢[ ∪ ]٢ ، ∞[ = ح − {٢}.\nد(٠) = ٠ + ٢ = ٢ (لأن ٠ < ٢).\nد(٢): المتراجحتان مطبوعتان بعلامتي < و > فقط ، فالقيمة ٢ لا تنتمي إلى أي فرع ⇒ د(٢) غير معرّفة. هذه هي نقطة السؤال ، والورقة لا تعطي ٢ لأي فرع.\nد(٣) = ٣² = ٩ (لأن ٣ > ٢).\nد(−١) = −١ + ٢ = ١.\nتحقق: كل عدد عدا ٢ له فرع واحد فقط ، ونتائج التعويض متفقة مع الترتيب.' },
 { q:'إذا كانت د(س) = س + ٣ ، ر(س) = √(٢٥ − س²) فأوجد (د ∘ ر)(٣) ، (ر ∘ د)(٠).',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٤',
-    f:'composition with a square root',
     ans:'(د ∘ ر)(س) = √(٢٥ − س²) + ٣ ⇒ (د ∘ ر)(٣) = √(٢٥ − ٩) + ٣ = ٤ + ٣ = ٧.\n(ر ∘ د)(س) = √(٢٥ − (س + ٣)²) ⇒ (ر ∘ د)(٠) = √(٢٥ − ٩) = ٤.\nتحقق: ر(٣) = √١٦ = ٤ ثم د(٤) = ٧ ✓ ، ود(٠) = ٣ ثم ر(٣) = √١٦ = ٤ ✓.' },
 { q:'إذا كانت د(س) = ٢س + ٧ ، ر(س) = (س − ٧) ÷ ٢ فأوجد (د ∘ ر)(س) ثم (د ∘ ر)(٣) ، (ر ∘ د)(٣).',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٤',
-    f:'each function undoes the other',
     ans:'(د ∘ ر)(س) = ٢ × (س − ٧) ÷ ٢ + ٧ = (س − ٧) + ٧ = س.\n(د ∘ ر)(٣) = ٣.\n(ر ∘ د)(س) = ((٢س + ٧) − ٧) ÷ ٢ = ٢س ÷ ٢ = س ⇒ (ر ∘ د)(٣) = ٣.\nتحقق: ر(٣) = (٣ − ٧) ÷ ٢ = −٢ ثم د(−٢) = −٤ + ٧ = ٣ ✓ ، ود(٣) = ١٣ ثم ر(١٣) = ٦ ÷ ٢ = ٣ ✓.' },
 { q:'أوجد ناتج العمليات في مجموعة الأعداد الحقيقية الممتدة إذا كان ذلك ممكنًا: −٧ + ∞ ، −٧ × ∞ ، صفر × (−∞) ، ٦ ÷ صفر.',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٥',
-    f:'extended real operations, including the two undefined forms printed here',
     ans:'−٧ + ∞ = ∞.\n−٧ × ∞ = −∞ (سالب في ∞).\nصفر × (−∞) غير معرّفة (صورة غير معينة).\n٦ ÷ صفر غير معرّفة (القسمة على الصفر ليس لها معنى في مجموعة الأعداد الممتدة).' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(٢) ، د(٠) ، نها د(س) عندما س ← ٢.',
     img:'minlib/q/mathp-hw2-q17-graph.png',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٥',
-    f:'a peak that is a hole with a separate value below it',
     ans:'من الشكل: الفرع الأيسر مستقيم ميله ١ يمر بـ (٠ ، ٢) و (١ ، ٣) وينتهي عند الدائرة المفتوحة (٢ ، ٤) ، والفرع الأيمن ينزل من الدائرة نفسها إلى أسفل اليمين ، والنقطة المغلقة عند (٢ ، ٢).\nد(٢) = ٢ (النقطة المغلقة).\nد(٠) = ٢ (الفرع الأيسر: ص = س + ٢).\nنها د(س) عندما س ← ٢ = ٤ ، لأن الفرعين يقتربان من القمة (٢ ، ٤) ⇒ النهاية موجودة وتساوي ٤ وهي لا تساوي د(٢).' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(١) ، د(٠) ، نها د(س) عندما س ← ١.',
     img:'minlib/q/mathp-hw2-q18-graph.png',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٥',
-    f:'two curved pieces meeting at a hole and a dot',
     ans:'من الشكل: منحنى يصعد من أسفل اليسار ويمر بـ (٠ ، ١) وينتهي عند الدائرة المفتوحة (١ ، ٢) ، ثم نقطة مغلقة عند (١ ، ١) يبدأ منها فرع صاعد إلى أعلى اليمين.\nد(١) = ١ (النقطة المغلقة).\nد(٠) = ١ (المنحنى يمر بـ (٠ ، ١)).\nنها د(س) عندما س ← ١: من اليسار ٢ (الدائرة المفتوحة) ومن اليمين ١ (بداية الفرع الثاني) ⇒ النهاية غير موجودة.' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(−١) ، د(٠) ، د(٢) ، نها د(س) عندما س ← ٢.',
     img:'minlib/q/mathp-hw2-q19-graph.png',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٥',
-    f:'parabola with a hole at one point',
     ans:'من الشكل: قطع مكافئ رأسه (٠ ، −١) ويمر بـ (−١ ، ٠) و (١ ، ٠) و (−٢ ، ٣) و (٢ ، ٣) ، وعند النقطة (٢ ، ٣) دائرة مفتوحة.\nد(−١) = ٠ ، د(٠) = −١.\nد(٢) غير معرّفة ، لأن النقطة (٢ ، ٣) دائرة مفتوحة ولا توجد نقطة مغلقة عند س = ٢.\nنها د(س) عندما س ← ٢ = ٣ ، لأن القطع يمر بهذا المستوى من الجهتين.\nتحقق: القطع ص = س² − ١ يعطي عند س = −١ الصفر وعند س = ٠ الواحد السالب وعند س = ±٢ القيمة ٣ ، وهو ما يوافق الشكل.' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(−١) ، د(٠) ، د(٢) ، نها د(س) عندما س ← ٢.',
     img:'minlib/q/mathp-hw2-q20-graph.png',
     kind:'written', k:'app', src:'الأداء المنزلي — الأسبوع ٢ · PDF صفحة ٦',
-    f:'parabolic piece with an open end plus a line with a hole',
     ans:'من الشكل: فرع منحنٍ يمر بـ (−٢ ، ٠) و (−١ ، ٣) وينتهي بالدائرة المفتوحة (٠ ، ٤) ، وفرع مستقيم يبدأ من النقطة المغلقة (٠ ، ١) ويمر بالدائرة المفتوحة (٢ ، ٣) ثم يستمر إلى أعلى.\nد(−١) = ٣ (قراءة المنحنى عند س = −١).\nد(٠) = ١ (النقطة المغلقة) ، والدائرة المفتوحة (٠ ، ٤) لا تعطي قيمة.\nد(٢) غير معرّفة ، لأن النقطة (٢ ، ٣) دائرة مفتوحة على المستقيم.\nنها د(س) عندما س ← ٢ = ٣.\nتحقق: الفرع المنحني يوافق ص = ٤ − س² (عند س = −١ نحصل على ٣ وعند س = −٢ على ٠) ، والفرع المستقيم يوافق ص = س + ١ (عند س = ٠ نحصل على ١ وعند س = ٢ على ٣).' },
 { q:'عين مجال الدالة د : د(س) = ١ ÷ √(٤ − س).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الأولى · PDF صفحة ٦',
-    f:'the root is in the denominator, so it must be strictly positive',
     ans:'شرط الجذر في المقام: ٤ − س > ٠ ⇒ س < ٤ (الطرف لا يساوي صفرًا لأن الكسر لا يكون مقامه صفرًا).\nالمجال = ]−∞ ، ٤[.\nتحقق: عند س = ٤ يكون المقام √٠ = ٠ فيُستبعد ، وعند س = ٣ يكون المقام ١ والكسر ١ وهي قيمة حقيقية.' },
 { q:'عين مجال الدالة د : د(س) = ٤س + ١ عندما س < ١ ، د(س) = س² − ٣ عندما س > ١. ثم أوجد إن أمكن د(٢) ، د(−١) ، د(١).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الأولى · PDF صفحة ٦',
-    f:'piecewise domain with strict inequalities',
     ans:'المجال = ح − {١} = ]−∞ ، ١[ ∪ ]١ ، ∞[.\nد(٢) = ٢² − ٣ = ١ (لأن ٢ > ١).\nد(−١) = ٤(−١) + ١ = −٣ (لأن −١ < ١).\nد(١) غير معرّفة ، لأن المتراجحتين مفتوحتان عند س = ١.' },
 { q:'إذا كانت د(س) = س + ٤ ، ر(س) = √(٢٥ − س²) فأوجد (د ∘ ر)(٤) ، (ر ∘ د)(٠).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الأولى · PDF صفحة ٦',
-    f:'composition with a square root',
     ans:'(د ∘ ر)(س) = √(٢٥ − س²) + ٤ ⇒ (د ∘ ر)(٤) = √(٢٥ − ١٦) + ٤ = ٣ + ٤ = ٧.\n(ر ∘ د)(س) = √(٢٥ − (س + ٤)²) ⇒ (ر ∘ د)(٠) = √(٢٥ − ١٦) = ٣.\nتحقق: ر(٤) = ٣ ثم د(٣) = ٧ ✓ ، ود(٠) = ٤ ثم ر(٤) = ٣ ✓.' },
 { q:'أوجد ناتج العمليات في مجموعة الأعداد الحقيقية الممتدة: −٧ + ∞ ، −٧ × ∞ ، صفر × (−∞) ، ٦ ÷ صفر. (ملاحظة: هذا البند مكرر حرفيًا من السؤال ١٦ في الأداء المنزلي داخل الورقة نفسها.)',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الأولى · PDF صفحة ٦–٧',
-    f:'extended real operations; the printed items repeat the home booklet',
     ans:'−٧ + ∞ = ∞.\n−٧ × ∞ = −∞.\nصفر × (−∞) غير معرّفة.\n٦ ÷ صفر غير معرّفة.' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(١) ، د(٠) ، نها د(س) عندما س ← ١.',
     img:'minlib/q/mathp-hw2-q25-graph.png',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الأولى · PDF صفحة ٧',
-    f:'two separate pieces with holes at the same vertical line',
     ans:'من الشكل: قطعة تنزل من اليسار وتمر بـ (٠ ، ٢) وتنتهي بالدائرة المفتوحة (١ ، ١) ، ونقطة مغلقة عند (١ ، ٣) ، وقطعة تصعد من الدائرة المفتوحة (١ ، −٢) إلى أعلى اليمين.\nد(١) = ٣ (النقطة المغلقة).\nد(٠) = ٢ (القطعة الهابطة: ص = −س + ٢).\nنها د(س) عندما س ← ١: من اليسار ١ ومن اليمين −٢ ⇒ النهاية غير موجودة.' }
 ,
 { q:'عين مجال الدالة د : د(س) = ١ ÷ √(٢ + س).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثانية · PDF صفحة ٧',
-    f:'root in the denominator, strictly positive',
     ans:'شرط الجذر في المقام: ٢ + س > ٠ ⇒ س > −٢.\nالمجال = ]−٢ ، ∞[.\nتحقق: عند س = −٢ يكون المقام صفرًا فيُستبعد ، وعند س = ٠ يكون المقام √٢ والكسر ١ ÷ √٢ وهي قيمة حقيقية.' },
 { q:'عين مجال الدالة د : د(س) = ٣س + ١ عندما س > ٠ ، د(س) = ٣ − س عندما س < ٠. ثم أوجد إن أمكن د(٠) ، د(١) ، د(−١).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثانية · PDF صفحة ٧',
-    f:'piecewise domain split at zero with strict inequalities',
     ans:'المجال = ح − {٠} = ]−∞ ، ٠[ ∪ ]٠ ، ∞[.\nد(٠) غير معرّفة ، لأن المتراجحتين مفتوحتان عند س = ٠ (س > ٠ و س < ٠).\nد(١) = ٣(١) + ١ = ٤.\nد(−١) = ٣ − (−١) = ٤.' },
 { q:'إذا كانت د(س) = ٣س + ٦ ، ر(س) = √(١٠٠ − س²) فأوجد (د ∘ ر)(٨) ، (ر ∘ د)(٠).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثانية · PDF صفحة ٧',
-    f:'composition with a square root; the inner value is found first',
     ans:'(د ∘ ر)(س) = ٣√(١٠٠ − س²) + ٦.\nر(٨) = √(١٠٠ − ٦٤) = √٣٦ = ٦ ⇒ (د ∘ ر)(٨) = د(٦) = ٣(٦) + ٦ = ٢٤.\n(ر ∘ د)(س) = √(١٠٠ − (٣س + ٦)²) ⇒ (ر ∘ د)(٠) = √(١٠٠ − ٣٦) = ٨.\nتحقق: د(٠) = ٦ ثم ر(٦) = √٦٤ = ٨ ✓.' },
 { q:'أوجد ناتج العمليات في مجموعة الأعداد الحقيقية الممتدة: ٣ + ∞ ، ٠ × ∞ ، −٦ × (−∞) ، صفر ÷ ١.',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثانية · PDF صفحة ٧–٨',
-    f:'extended real operations with a negative times negative infinity',
     ans:'٣ + ∞ = ∞.\n٠ × ∞ غير معرّفة.\n−٦ × (−∞) = ∞ ، لأن سالبًا في سالب اللانهاية يعطي موجب اللانهاية.\nصفر ÷ ١ = ٠.' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(١) ، د(٠) ، نها د(س) عندما س ← ١.',
     img:'minlib/q/mathp-hw2-q30-graph.png',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثانية · PDF صفحة ٨',
-    f:'both pieces open at the same value, so the function is undefined there',
     ans:'من الشكل: مستقيم يصعد من أسفل اليسار ويمر بـ (٠ ، ١) وينتهي بالدائرة المفتوحة (١ ، ٢) ، وشعاع أفقي عند ص = ١ يبدأ بالدائرة المفتوحة (١ ، ١).\nد(١) غير معرّفة ، لأن النقطتين عند س = ١ دائرتان مفتوحتان ولا توجد نقطة مغلقة.\nد(٠) = ١ (المستقيم يمر بـ (٠ ، ١)).\nنها د(س) عندما س ← ١: من اليسار ٢ ومن اليمين ١ ⇒ النهاية غير موجودة.' },
 { q:'عين مجال الدالة د : د(س) = ١ ÷ √(٢س − ١٤).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثالثة · PDF صفحة ٨',
-    f:'root in the denominator, strictly positive',
     ans:'شرط الجذر في المقام: ٢س − ١٤ > ٠ ⇒ ٢س > ١٤ ⇒ س > ٧.\nالمجال = ]٧ ، ∞[.\nتحقق: عند س = ٧ يكون المقام صفرًا فيُستبعد ، وعند س = ٨ يكون المقام √٢ والكسر ١ ÷ √٢.' },
 { q:'عين مجال الدالة د : د(س) = ٤س − ٨ عندما س > ٠ ، د(س) = ٧ − ٣س عندما س < ٠. ثم أوجد إن أمكن د(٠) ، د(١) ، د(−١).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثالثة · PDF صفحة ٨',
-    f:'piecewise domain split at zero with strict inequalities',
     ans:'المجال = ح − {٠}.\nد(٠) غير معرّفة ، لأن المتراجحتين مفتوحتان عند س = ٠.\nد(١) = ٤(١) − ٨ = −٤.\nد(−١) = ٧ − ٣(−١) = ٧ + ٣ = ١٠.' },
 { q:'إذا كانت د(س) = ٤س + ٨ ، ر(س) = √(١٠٠ − س²) فأوجد (د ∘ ر)(٦) ، (ر ∘ د)(٠).',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثالثة · PDF صفحة ٨',
-    f:'composition with a square root; the inner value is found first',
     ans:'(د ∘ ر)(س) = ٤√(١٠٠ − س²) + ٨.\nر(٦) = √(١٠٠ − ٣٦) = ٨ ⇒ (د ∘ ر)(٦) = د(٨) = ٤(٨) + ٨ = ٤٠.\n(ر ∘ د)(س) = √(١٠٠ − (٤س + ٨)²) ⇒ (ر ∘ د)(٠) = √(١٠٠ − ٦٤) = ٦.\nتحقق: د(٠) = ٨ ثم ر(٨) = √٣٦ = ٦ ✓.' },
 { q:'أوجد ناتج العمليات في مجموعة الأعداد الحقيقية الممتدة: ٣ − ∞ ، ٢ × ∞ ، ١٠٠٠ + (−∞) ، صفر ÷ صفر.',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثالثة · PDF صفحة ٨',
-    f:'extended real operations including the undefined quotient 0/0',
     ans:'٣ − ∞ = −∞ ، لأن طرح موجب اللانهاية يعطي سالب اللانهاية.\n٢ × ∞ = ∞.\n١٠٠٠ + (−∞) = −∞.\nصفر ÷ صفر غير معرّفة (صورة غير معينة).' },
 { q:'إذا كان الشكل المقابل يمثل الشكل البياني للدالة د فأوجد: د(٢) ، د(٠) ، نها د(س) عندما س ← ٢.',
     img:'minlib/q/mathp-hw2-q35-graph.png',
     kind:'written', k:'app', src:'التقييمات الأسبوعية — المجموعة الثالثة · PDF صفحة ٩',
-    f:'parabola with a hole above a separate value',
     ans:'من الشكل: قطع مكافئ رأسه (٠ ، −١) ويمر بـ (−١ ، ٠) و (١ ، ٠) ، وعند س = ٢ دائرة مفتوحة على القطع عند المستوى ٣ ، ونقطة مغلقة عند (٢ ، ١).\nد(٢) = ١ (النقطة المغلقة).\nد(٠) = −١ (الرأس).\nنها د(س) عندما س ← ٢ = ٣ ، لأن القطع يمر بالمستوى ٣ من الجهتين.\nتحقق: القطع ص = س² − ١ يعطي ٣ عند س = ±٢ و −١ عند س = ٠ ، وهو ما يوافق الشكل.' }
   ];
   MZK.register({
@@ -9430,7 +9020,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
             w: 'الكميات الأساسية هي التي لا تُعرَّف بدلالة غيرها: الطول، الكتلة، الزمن، شدة التيار الكهربي، درجة الحرارة، شدة الإضاءة، كمية المادة. فالكتلة كمية أساسية، والزمن كمية أساسية، والمسافة طول والطول كمية أساسية. أما الوزن فهو قوة، والقوة كمية مشتقة لأنها تُعرَّف بدلالة الكتلة والعجلة: الوزن = الكتلة × عجلة الجذب، والعجلة نفسها مشتقة (المسافة ÷ مربع الزمن). إذن وزن فيل صغير كمية مشتقة.',
-            f: 'Weight is a force -> derived; mass, time, length are fundamental',
             nx: ['غلط: الكتلة كمية أساسية، وكون الإناء مملوءاً بالزيت لا يغيّر ذلك.', 'غلط: الزمن كمية أساسية.', 'غلط: المسافة طول، والطول كمية أساسية.', '']
           },
           {
@@ -9440,7 +9029,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
             w: 'نظام جاوس هو النظام الذي وحداته الأساسية السنتيمتر والجرام والثانية (CGS)، فوحدة الطول فيه هي السنتيمتر (السم). والمتر وحدة الطول في النظام الدولي (المتري)، والقدم وحدة الطول في النظام البريطاني، والكيلومتر مضاعف للمتر وليس الوحدة الأساسية للطول في أي من الأنظمة الثلاثة.',
-            f: 'Gaussian (CGS) length unit = centimetre',
             nx: ['غلط: القدم وحدة الطول في النظام البريطاني.', 'غلط: الكيلومتر مضاعف للمتر، ووحدة الطول في النظام الدولي هي المتر.', 'غلط: المتر وحدة الطول في النظام الدولي/المتري لا في نظام جاوس.', '']
           },
           {
@@ -9450,7 +9038,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
             w: 'القدمة ذات الورنية أداة لقياس الأطوال الصغيرة بدقة تصل إلى 0.1 مم، وتقيس الطول الخارجي للأجسام والطول الداخلي والعمق. وهي لا تقيس الكتلة ولا السرعة ولا الزمن.',
-            f: 'Vernier calliper = length to 0.1 mm',
             nx: ['', 'غلط: الكتلة تُقاس بالميزان.', 'غلط: السرعة تُحسب من المسافة والزمن، وليست مما تقيسه القدمة.', 'غلط: الزمن يُقاس بالساعة.']
           },
           {
@@ -9460,7 +9047,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
             w: 'النظام البريطاني وحداته الأساسية القدم والباوند والثانية، فوحدة السرعة فيه = المسافة بالقدم ÷ الزمن بالثانية = قدم/ث. أما متر/ث فهي وحدة السرعة في النظام الدولي، وسم/ث في نظام جاوس، ومتر/ساعة ليست وحدة أساسية في أي من الأنظمة الثلاثة لأنها تجمع وحدة الطول المتري مع الساعة.',
-            f: 'British system: foot, pound, second -> speed in ft/s',
             nx: ['غلط: متر/ث وحدة السرعة في النظام الدولي.', 'غلط: سم/ث وحدة السرعة في نظام جاوس.', 'غلط: متر/ساعة تجمع المتر (وحدة متري) مع الساعة، وليست وحدة السرعة في النظام البريطاني.', '']
           },
           {
@@ -9470,7 +9056,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢',
             w: 'وحدة الزاوية المجسمة في النظام الدولي هي الاسترديان، وهي الزاوية المجسمة التي رأسها مركز كرة وتقطع من سطحها مساحة تساوي مربع نصف قطرها. والراديان وحدة الزاوية المستوية لا المجسمة، والكلفن وحدة درجة الحرارة، والأمبير وحدة شدة التيار الكهربي.',
-            f: 'Solid angle SI unit = steradian; radian is for plane angle',
             nx: ['غلط: الراديان وحدة الزاوية المستوية.', '', 'غلط: الكلفن وحدة درجة الحرارة الديناميكية.', 'غلط: الأمبير وحدة شدة التيار الكهربي.']
           },
           {
@@ -9480,7 +9065,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٢ (الشكل في صفحة ٣)',
             w: 'قراءة القدمة = قراءة التدريج الرئيسي + (رقم قسمة الورنية المنطبقة × دقة الجهاز). التدريج الرئيسي مدرج بالسنتيمتر من 0 إلى 6 بتقسيمات مليمترية، وصفر الورنية في الرسم يقع بين 2 سم و3 سم عند نحو 2.7 سم، فقراءة التدريج الرئيسي 27 مم. وتدريج الورنية من 0 إلى 10، والقسمة المنطبقة على إحدى علامات التدريج الرئيسي هي الرابعة، فيكون الجزء العشري 0.4 مم والقراءة 27.4 مم، أي 2.74 سم. أما 24.7 مم فتتطلب أن يقع صفر الورنية بين 2.4 و2.5 سم وهو ليس كذلك، و27.4 سم و24.7 سم أكبر من مدى التدريج الرئيسي كله (6 سم). ملاحظة على الشكل: الصورة المكبرة المرسومة بجانب القدمة غير متوافقة تماماً مع الرسم الكبير (صفر الورنية فيها يقع بعد 2.5 سم بقليل)، وتدريج الورنية مرسوم بعشر أقسام على 8 مم بدلاً من 9 مم المعتادة، فخانة العشر لا تُقرأ من الشكل بدقة تامة؛ ومع ذلك لا يوجد بين الاختيارات إلا 27.4 مم متوافق مع موضع صفر الورنية في الرسم الكبير ومع قطر القرص المرسوم (نحو 2.8 سم).',
-            f: 'Reading = main scale 27 mm + 4th vernier division 0.4 mm = 27.4 mm',
             nx: ['غلط: 27.4 سم = 274 مم، وهذا أكبر من مدى التدريج الرئيسي كله (6 سم).', 'غلط: 24.7 مم تتطلب أن يقع صفر الورنية بين 2.4 و2.5 سم، وهو في الرسم عند نحو 2.7 سم.', '', 'غلط: 24.7 سم = 247 مم، وهذا أكبر من مدى التدريج الرئيسي.'],
             img: 'minlib/q/phys-hw1-q6-vernier.png'
           },
@@ -9491,7 +9075,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الأول · PDF صفحة ٣',
             w: 'كتلة الخاتم الذهبي صغيرة وتحتاج قياساً دقيقاً، والميزان الرقمي هو الأنسب لأنه يعطي القراءة رقماً مباشراً بدقة عالية دون تقدير يدوي. أما الميزان الروماني (ذو الكفتين) فأقل دقة ويحتاج أوزاناً معيارية للمقارنة، والساعة الرملية تقيس الزمن، والمتر الشريطي يقيس الطول.',
-            f: 'Digital balance for a small precise mass',
             nx: ['غلط: الميزان الروماني أقل دقة ويحتاج أوزاناً معيارية.', '', 'غلط: الساعة الرملية تقيس الزمن لا الكتلة.', 'غلط: المتر الشريطي يقيس الطول لا الكتلة.']
           },
           {
@@ -9500,7 +9083,6 @@
             k: 'app',
             src: 'الأداء المنزلي (الأسئلة المقالية) — الأسبوع الأول · PDF صفحة ٤',
             ans: 'إكمال الجدول كما هو مطبوع في الورقة (الأعمدة من اليمين إلى اليسار): الصف الأول: الكمية الفيزيائية = الزمن، نظام جاوس = الثانية، النظام المتري = الثانية، النظام البريطاني = الثانية. الصف الثاني: الكمية الفيزيائية = الكتلة، نظام جاوس = الجرام، النظام المتري = الكيلوجرام، النظام البريطاني = الباوند. الصف الثالث: الكمية الفيزيائية = الطول، نظام جاوس = السنتيمتر، النظام المتري = المتر، النظام البريطاني = القدم. والتعليل: الثانية هي وحدة الزمن في الأنظمة الثلاثة جميعاً، لذلك الصف الأول كله الثانية. والباوند في الصف الثاني هو وحدة الكتلة في النظام البريطاني، فيكون الباقي وحدات الكتلة في النظامين الآخرين: الجرام في نظام جاوس (سم-جم-ث) والكيلوجرام في النظام المتري. والمتر في الصف الثالث وحدة الطول في النظام المتري، فيكون السنتيمتر وحدة الطول في نظام جاوس والقدم في النظام البريطاني.',
-            f: 'Fill: time = second everywhere; mass = gram/kilogram/pound; length = cm/metre/foot',
             img: 'minlib/q/phys-hw1-q8-table-fill.png'
           },
           {
@@ -9509,7 +9091,6 @@
             k: 'app',
             src: 'الأداء المنزلي (الأسئلة المقالية) — الأسبوع الأول · PDF صفحة ٤',
             ans: 'المتر العياري: قضيب من سبيكة البلاتين والإيريديوم محفوظ في المكتب الدولي للموازين والمقاييس في سيفر بفرنسا، والمسافة بين علامتين محفورتين عليه هي المتر العياري، والكمية الفيزيائية التي يقيسها هي الطول. الكيلوجرام العياري: أسطوانة من سبيكة البلاتين والإيريديوم محفوظة في المكتب الدولي نفسه، وكتلتها هي الكيلوجرام العياري، والكمية الفيزيائية هي الكتلة. الثانية: زمن عدد محدد من الذبذبات الصادرة من ذرة السيزيوم 133 (العدد في التعريف الدولي 9192631770 ذبذبة)، والكمية الفيزيائية هي الزمن. ملاحظة: الورقة تطبع الجدول فارغاً ولا تطبع نصوص التعريفات ولا عدد الذبذبات؛ هذه إجابة التطبيق من تعريفات الوحدات الأساسية.',
-            f: 'Metre = Pt-Ir bar distance; kilogram = Pt-Ir cylinder mass; second = Cs-133 vibrations',
             img: 'minlib/q/phys-hw1-q9-table-compare.png'
           },
           {
@@ -9519,7 +9100,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
             w: 'الميزان الرقمي يعطي كتلة الخاتم قراءة رقمية مباشرة بدقة عالية تناسب كتلة صغيرة، ولا يحتاج إلى أوزان معيارية ولا إلى تقدير يدوي كما في الميزان الروماني. والساعة الرملية تقيس الزمن، والمتر الشريطي يقيس الطول.',
-            f: 'Digital balance for a small precise mass',
             nx: ['غلط: الميزان الروماني أقل دقة ويحتاج أوزاناً معيارية.', '', 'غلط: الساعة الرملية تقيس الزمن لا الكتلة.', 'غلط: المتر الشريطي يقيس الطول لا الكتلة.']
           },
           {
@@ -9529,7 +9109,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
             w: 'زمن السباق فترة زمنية قصيرة تحتاج دقة عالية وبداية ونهاية محددتين، وساعة الإيقاف هي الأداة المعدة لذلك: تُشغَّل عند بداية السباق وتُوقف عند نهايته وتقرأ الزمن بدقة أجزاء من الثانية. والمتر الشريطي يقيس الطول، والساعة الرملية تقيس فترات تقريبية لا تصلح لمنافسة، والميزان الرقمي يقيس الكتلة.',
-            f: 'Stopwatch for race timing',
             nx: ['غلط: المتر الشريطي يقيس الطول.', '', 'غلط: الساعة الرملية تقيس فترات زمنية تقريبية ولا تعطي زمن السباق بدقة.', 'غلط: الميزان الرقمي يقيس الكتلة.']
           },
           {
@@ -9539,7 +9118,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
             w: 'النظام الفرنسي (وهو نظام جاوس) وحداته الأساسية السنتيمتر والجرام والثانية، فوحدة الكتلة فيه هي الجرام. أما النظام الدولي فوحدته الكيلوجرام، والنظام البريطاني وحدته الباوند، والنظام المتري في جدول السؤال 8 من هذه الورقة وحدته الكيلوجرام (متر-كيلوجرام-ثانية). ملاحظة: الورقة تستخدم الأسماء الثلاثة (الفرنسي، جاوس، المتري) وتفصل بين جاوس والمتري في جدولها، وعلى هذا الفصل يكون الجرام للفرنسي والكيلوجرام للمتري.',
-            f: 'French/Gaussian system uses the gram',
             nx: ['', 'غلط: وحدة الكتلة في النظام الدولي هي الكيلوجرام.', 'غلط: وحدة الكتلة في النظام البريطاني هي الباوند.', 'غلط: النظام المتري في جدول هذه الورقة وحدته الكيلوجرام لا الجرام.']
           },
           {
@@ -9548,7 +9126,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
             ans: 'لأن الكميات الأساسية هي التي لا تُعرَّف بدلالة غيرها، وسرعة دوران الأرض حول نفسها كمية مشتقة لأنها تُعرَّف بدلالة كميتين أساسيتين: المسافة التي تقطعها نقطة على سطح الأرض في دورة كاملة، والزمن الدوري للدورة، أي السرعة = المسافة ÷ الزمن. فكل كمية تُعرَّف بدلالة كميات أخرى (حاصل ضربها أو قسمة بعضها على بعض) تكون كمية مشتقة لا أساسية.',
-            f: 'Speed = distance/time, so it is derived, not fundamental'
           },
           {
             q: 'أذكر بعض أدوات القياس المستخدمة في قياس كل من: الطول - الكتلة - الزمن.',
@@ -9556,7 +9133,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [أ] · PDF صفحة ٥',
             ans: 'الطول: المتر الشريطي (الشريط المتري)، القدمة ذات الورنية، القدمة الميكرومترية (الميكرومتر). الكتلة: الميزان الروماني (ذو الكفتين)، الميزان الرقمي، الميزان الحساس. الزمن: الساعة العادية، ساعة الإيقاف، ساعة البندول، الساعة الذرية.',
-            f: 'Length: tape, vernier calliper, micrometer; mass: balances; time: clocks, stopwatch, atomic clock'
           },
           {
             q: 'الثانية هي وحدة قياس الزمن في النظام ..............',
@@ -9565,7 +9141,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
             w: 'الثانية هي وحدة الزمن في الأنظمة الثلاثة جميعاً: النظام الفرنسي (جاوس: سم-جم-ث)، والنظام المتري أو الدولي (م-كجم-ث)، والنظام البريطاني (قدم-باوند-ث). فكل واحد من الاختيارات الثلاثة الأولى صحيح، والإجابة الكاملة هي كل ما سبق.',
-            f: 'The second is the time unit in all three systems',
             nx: ['غلط: الثانية ليست خاصة بالنظام الفرنسي وحده.', 'غلط: الثانية وحدة المتري أيضاً، لكن الإجابة ليست المتري وحده.', 'غلط: الثانية وحدة البريطاني أيضاً، لكن الإجابة ليست البريطاني وحده.', '']
           },
           {
@@ -9575,7 +9150,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
             w: 'النظام البريطاني وحداته الأساسية القدم والباوند والثانية، فوحدة الكتلة فيه هي الباوند. والجرام وحدة الكتلة في النظام الفرنسي (جاوس)، والكيلوجرام وحدة الكتلة في النظام الدولي والمتري.',
-            f: 'British mass unit = pound',
             nx: ['غلط: وحدة الكتلة في النظام الفرنسي هي الجرام.', 'غلط: وحدة الكتلة في النظام الدولي هي الكيلوجرام.', '', 'غلط: وحدة الكتلة في النظام المتري هي الكيلوجرام.']
           },
           {
@@ -9585,7 +9159,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
             w: 'الساعة الذرية تعتمد على تردد ثابت لذبذبات ذرات السيزيوم لا يتأثر بالحرارة ولا بالضغط ولا بالرطوبة ولا بالجاذبية ولا بالبلى الميكانيكي، فتصل دقتها إلى جزء صغير جداً من الثانية، ولذلك اتُّخذت ذبذبات السيزيوم أساساً لتعريف الثانية. والساعة الرملية وساعة البندول وساعة الإيقاف كلها أقل دقة وتتأثر بالعوامل الخارجية.',
-            f: 'Atomic clock is the most accurate',
             nx: ['غلط: الساعة الرملية تقيس فترات تقريبية وتعتمد على سقوط الرمل.', '', 'غلط: ساعة البندول تتأثر بالحرارة وطول البندول.', 'غلط: ساعة الإيقاف دقيقة في القياسات العادية لكنها أقل دقة من الذرية.']
           },
           {
@@ -9594,7 +9167,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
             ans: 'وحدة قياس شدة التيار الكهربي في النظام الدولي هي الأمبير (A)، ووحدة قياس شدة الإضاءة هي الكانديلا (cd)، وكلتاهما من الكميات الفيزيائية الأساسية في النظام الدولي للوحدات.',
-            f: 'Current: ampere (A); luminous intensity: candela (cd)'
           },
           {
             q: 'إذا كانت الكمية الفيزيائية (X) = الكتلة (m) ÷ الزمن (t) ، استنتج وحدة قياس الكمية (X) في النظام الفرنسي.',
@@ -9602,7 +9174,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ب] · PDF صفحة ٦',
             ans: 'وحدة الكمية X تُستنتج بقسمة وحدة الكتلة على وحدة الزمن. وفي النظام الفرنسي (جاوس) وحدة الكتلة هي الجرام ووحدة الزمن هي الثانية، فتكون وحدة X = جرام/ثانية، وهي وحدة معدل تغير الكتلة مع الزمن.',
-            f: 'French system: gram/second'
           },
           {
             q: '.............. من الكميات الفيزيائية المشتقة',
@@ -9611,7 +9182,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
             w: 'الوزن قوة، والقوة كمية مشتقة لأنها تُعرَّف بدلالة الكتلة والعجلة: الوزن = الكتلة × عجلة الجذب، فوزن فيل صغير كمية مشتقة. أما الكتلة والزمن والمسافة فكميات أساسية (الكتلة، الزمن، الطول) ولا تُعرَّف بدلالة غيرها.',
-            f: 'Weight is a force -> derived',
             nx: ['غلط: الكتلة كمية أساسية.', 'غلط: الزمن كمية أساسية.', 'غلط: المسافة طول، والطول كمية أساسية.', '']
           },
           {
@@ -9621,7 +9191,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
             w: 'نظام جاوس هو النظام الذي وحداته السنتيمتر والجرام والثانية (CGS)، فوحدة الطول فيه السنتيمتر (السم). والقدم وحدة الطول في النظام البريطاني، والمتر وحدة الطول في النظام الدولي، والكيلومتر مضاعف للمتر.',
-            f: 'Gaussian (CGS) length unit = centimetre',
             nx: ['غلط: القدم وحدة الطول في النظام البريطاني.', 'غلط: الكيلومتر مضاعف للمتر وليس وحدة نظام جاوس.', 'غلط: المتر وحدة الطول في النظام الدولي.', '']
           },
           {
@@ -9631,7 +9200,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
             w: 'القدمة ذات الورنية تقيس الأطوال الصغيرة بدقة تصل إلى 0.1 مم، وتقيس الطول الخارجي والطول الداخلي والعمق. وهي لا تقيس الكتلة ولا السرعة ولا الزمن.',
-            f: 'Vernier calliper = length',
             nx: ['', 'غلط: الكتلة تُقاس بالميزان.', 'غلط: السرعة تُحسب من المسافة والزمن ولا تُقاس بالقدمة.', 'غلط: الزمن يُقاس بالساعة.']
           },
           {
@@ -9640,7 +9208,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
             ans: 'لأن الساعة الذرية تعتمد على تردد ثابت لذبذبات ذرات السيزيوم 133، وهذا التردد لا يتغير بتغير درجة الحرارة ولا الضغط ولا الرطوبة ولا الجاذبية ولا بالتآكل الميكانيكي، فتكون دقتها أعلى بكثير من الساعات الميكانيكية والرملية وساعة البندول التي تتأثر بهذه العوامل. ولهذه الدقة اتُّخذ عدد محدد من ذبذبات ذرة السيزيوم أساساً لتعريف الثانية في النظام الدولي.',
-            f: 'Cs-133 vibration frequency is invariant -> highest accuracy'
           },
           {
             q: 'فسر عدم استخدام الزجاج بدلاً من سبيكة البلاتين والا يريديوم كوحدة عيارية لقياس الطول.',
@@ -9648,7 +9215,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (١) — مجموعة [ج] · PDF صفحة ٧',
             ans: 'لأن معامل التمدد الطولي للزجاج أكبر من معامل التمدد الطولي لسبيكة البلاتين والإيريديوم، فطول قضيب الزجاج يتغير تغيراً ملحوظاً بتغير درجة الحرارة، والوحدة العيارية يجب أن يكون طولها ثابتاً لا يتأثر بعوامل البيئة. أما سبيكة البلاتين والإيريديوم فمعامل تمددها صغير جداً، وهي صلبة لا تتآكل ولا تصدأ ولا تتأثر بالرطوبة، فتحفظ طولها ثابتاً لسنوات طويلة، ولهذا اختيرت وحدة عيارية للطول. (ملاحظة: الورقة تطبع الكلمة موصولة هكذا: الا يريديوم، والمقصود الإيريديوم.)',
-            f: 'Glass expands too much with temperature; Pt-Ir is stable'
           }
         ]
     }
@@ -9682,7 +9248,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢',
             w: 'صيغة الأبعاد هي التعبير عن الكمية الفيزيائية بدلالة الكميات الأساسية (الكتلة M والطول L والزمن T) برموز مرفوعة لأسس، مثل صيغة أبعاد السرعة L.T⁻¹. وهي ليست علاقة بين القيم العددية، ولا تتقيد بوحدات النظام الدولي، ولا تعني العلاقة الرياضية بين كميات مشتقة.',
-            f: 'Dimensional formula = quantity expressed in terms of the base quantities',
             nx: ['غلط: العلاقة بين القيم العددية للكميات ليست صيغة أبعاد.', '', 'غلط: صيغة الأبعاد واحدة في كل الأنظمة ولا تتقيد بوحدات النظام الدولي.', 'غلط: العلاقة الرياضية بين كميات مشتقة تعبير عن قانون فيزيائي لا عن صيغة أبعاد.']
           },
           {
@@ -9692,7 +9257,7 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢',
             w: 'الصيغة M⁰.L.T⁻² تعني أن الكمية لا تعتمد على الكتلة (أس صفر) وتعتمد على الطول بالأس واحد وعلى الزمن بالأس سالب اثنين، وهي أبعاد العجلة: العجلة = تغير السرعة ÷ الزمن = (L.T⁻¹) ÷ T = L.T⁻². ووحدة العجلة في النظام الدولي m/s². أما m/s فوحدة سرعة أبعادها L.T⁻¹، وkg.m/s² وحدة قوة أبعادها M.L.T⁻²، وm.s² ليست وحدة عجلة.',
-            f: 'M⁰LT⁻² = acceleration → m/s²',
+            f: 'M⁰LT⁻² = m/s²',
             nx: ['غلط: m/s وحدة سرعة أبعادها L.T⁻¹.', 'غلط: kg.m/s² وحدة قوة (نيوتن) أبعادها M.L.T⁻².', '', 'غلط: m.s² ليست وحدة عجلة ولا تعطي أبعاد L.T⁻².']
           },
           {
@@ -9702,7 +9267,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٢',
             w: 'الطرح A - B لا يصح إلا بين كميتين لهما صيغة الأبعاد نفسها، والناتج يبقى بالصيغة نفسها: M.L.T⁻²، لأن الطرح يغير القيمة العددية لا نوع الكمية. ملاحظة على الورقة: العلامة المطبوعة بين A و B هي علامة طرح (A - B) وليست علامة قسمة؛ ولو كانت قسمة لكانت صيغة الأبعاد M⁰.L⁰.T⁰ لأن الكميتين لهما الصيغة نفسها. وعلى ما هو مطبوع تكون الإجابة M.L.T⁻².',
-            f: 'A - B keeps the dimensions of A and B: M.L.T⁻²',
             nx: ['غلط: M⁰.L⁰.T⁰ هي صيغة أبعاد النسبة A ÷ B لا الطرح.', '', 'غلط: M.L.T ينقصها أس الزمن الصحيح (-2).', 'غلط: M.L.T⁴ لا تنتج عن طرح كميتين لهما الصيغة نفسها.']
           },
           {
@@ -9753,7 +9317,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣',
             w: 'الهيدرومتر أداة تُغمر في السائل فتقرأ كثافته مباشرة من تدريجها، فهو قياس مباشر للكثافة. أما المخبار المدرج فيقيس الحجم، وقياس الكثافة به يحتاج قياس الكتلة والحجم ثم حساب الكثافة، أي قياس غير مباشر. والمسطرة تقيس الطول، والميكرومتر يقيس أطوالاً صغيرة بدقة.',
-            f: 'Hydrometer reads liquid density directly',
             nx: ['غلط: المسطرة تقيس الطول.', 'غلط: الميكرومتر يقيس أطوالاً صغيرة.', '', 'غلط: المخبار المدرج يقيس الحجم، وكثافة السائل به تُحسب حساباً غير مباشر.']
           },
           {
@@ -9763,7 +9326,6 @@
             k: 'app',
             src: 'الأداء المنزلي — الأسبوع الثاني · PDF صفحة ٣',
             w: 'يجب أن يكون خط الرؤية عموديًا على تدريج الأداة، أي أن ينظر القارئ إلى المؤشر نظرة عمودية على السلم المدرج. فإذا كان خط الرؤية مائلًا أو جاء من أعلى أو من أسفل، وقعت العين على تدريج غير التدريج الذي يقابل المؤشر، فتقرأ قراءة غير حقيقية، وهذا ما يسمى خطأ التزيح. لذلك تشترط القياسات الدقيقة أن يكون خط الرؤية عموديًا على الأداة.',
-            f: 'line of sight ⟂ the scale (avoids parallax)',
             nx: ['غلط: الموازاة للتدريج تجعل العين تقرأ تدريجًا غير الذي يقابل المؤشر، فينتج خطأ تزيح.', '', 'غلط: النظر من أعلى يجعل التدريج الظاهر أمام العين غير الذي يقابل المؤشر.', 'غلط: النظر من أسفل كذلك يزيح القراءة عن التدريج المقابل للمؤشر.']
           },
           {
@@ -9772,7 +9334,6 @@
             k: 'app',
             src: 'الأداء المنزلي (الأسئلة المقالية) — الأسبوع الثاني · PDF صفحة ٤',
             ans: 'احتمالات الخطأ في قياس كتلة خاتم ذهبي: (١) صغر كتلة الخاتم بالنسبة لأقل كتلة يمكن للميزان قراءتها، فيكون الخطأ النسبي كبيراً. (٢) خطأ الصفر: الميزان غير مضبوط على الصفر قبل القياس. (٣) عدم وضع الخاتم في مركز الكفة، فيتأثر القياس بموضعه. (٤) استخدام ميزان غير مناسب للدقة المطلوبة (ميزان روماني بدلاً من ميزان حساس أو رقمي). (٥) تأثير تيارات الهواء والاهتزازات على الكفة. (٦) الاكتفاء بقياس واحد دون تكرار وأخذ المتوسط. ملاحظة: الورقة تطبع السؤال بفراغات للإجابة ولا تطبع الإجابة؛ هذه إجابة التطبيق من أسباب خطأ القياس في المنهج.',
-            f: 'Small mass, zero error, off-centre load, unsuitable balance, air draughts, single reading'
           },
           {
             q: 'عبّر عن المقادير التالية حسب الوحدة الموضحة أمام كل منها مستخدمًا الصيغة المعيارية في كتابة الأعداد: (أ) 88 Kg بالملليجرام (ب) 1.8 ميجاوات بالكيلووات (ج) 50 mg بالكيلوجرام (د) 0.4 µg بالملليجرام.',
@@ -9789,7 +9350,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥',
             w: 'π عدد ثابت بلا وحدة: هو نسبة محيط الدائرة إلى قطرها، أي طول ÷ طول، فتكون صيغة أبعاده M⁰.L⁰.T⁰، أي كمية بلا أبعاد. ولا يصح أن يحتوي على كتلة أو زمن لأن الثابت عددي.',
-            f: 'π is dimensionless: M⁰L⁰T⁰',
             nx: ['غلط: M⁰.L.T⁰ فيها أس للطول يساوي 1، والثابت لا يعتمد على الطول.', '', 'غلط: M⁰.L.T فيها الطول بالأس 1.', 'غلط: M.L.T تعني وجود كتلة وطول وزمن، وهذا لا ينطبق على عدد ثابت.']
           },
           {
@@ -9799,7 +9359,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥',
             w: 'صيغة الأبعاد L.T⁻¹ هي أبعاد السرعة (طول ÷ زمن). ونظام جاوس (النظام الفرنسي) وحداته الأساسية السنتيمتر والجرام والثانية، فتكون وحدة السرعة فيه cm.s⁻¹. أما m.s⁻¹ فوحدة السرعة في النظام الدولي/المتري لا في جاوس، وg.cm⁻¹ وحدة كتلة على طول، وm.s ليست وحدة سرعة.',
-            f: 'Gaussian (CGS) velocity unit = cm.s⁻¹',
             nx: ['غلط: g.cm⁻¹ ليست وحدة سرعة.', '', 'غلط: m.s⁻¹ وحدة السرعة في النظام الدولي لا في نظام جاوس.', 'غلط: m.s ليست وحدة سرعة صحيحة، وفيها المتر لا السنتيمتر.']
           },
           {
@@ -9809,7 +9368,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٢) — مجموعة [أ] · PDF صفحة ٥',
             w: 'الكثافة = الكتلة ÷ الحجم = M ÷ L³ = M.L⁻³، وهذه الصيغة نفسها في كل الأنظمة. ووحدة الكتلة في النظام البريطاني الباوند ووحدة الطول القدم، فتكون وحدة الكثافة باوند/قدم³. ملاحظة على الورقة: الاختيار (ج) مطبوع M.L³ بلا إشارة سالبة على الأس (M.L³ ، باوند/قدم³)، وهو خطأ مطبعي في الورقة لم أصححه ولم أختر قراءة بديلة عنه. والاختياران (ب) و(د) يطبعان الوحدة نفسها في نظام جاوس (جم/سم³) والنظام المتري (كجم/م³)، وليست أي من الاختيارات تكرارًا حرفيًا لاختيار آخر. والإجابة (أ) لأنها الصيغة الصحيحة كما طبعت في الورقة.',
-            f: 'Density = M L⁻³; British unit pound/foot³',
             nx: ['', 'غلط: جم/سم³ وحدة الكثافة في نظام جاوس لا في النظام البريطاني.', 'غلط: الورقة تطبع هذا الاختيار بالصيغة M.L³ بأس موجب، وأبعاد الكثافة M.L⁻³ بأس سالب، فهو خطأ في الأبعاد. (الورقة تطبعه هكذا ولا يصحح.)', 'غلط: كجم/م³ وحدة الكثافة في النظام المتري/الدولي.']
           },
           {
@@ -9827,7 +9385,7 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦',
             w: 'الجمع لا يصح إلا بين كميتين لهما صيغة الأبعاد نفسها، فصيغة أبعاد Y تساوي صيغة أبعاد Z = M.L.T⁻²، وهي أبعاد القوة، ووحدة القوة في النظام الدولي هي النيوتن (كجم.م/ث²)، وهي الوحدة المطبوعة أعلى الاختيارات في الورقة. أما الجول فوحدة طاقة أبعادها M.L².T⁻²، والباسكال وحدة ضغط أبعادها M.L⁻¹.T⁻²، وكجم.م/ث ليست وحدة قوة.',
-            f: '[Y] = [Z] = MLT⁻² → newton',
+            f: '[Y] = [Z] = MLT⁻²',
             nx: ['', 'غلط: الجول وحدة طاقة أبعادها M.L².T⁻².', 'غلط: الباسكال وحدة ضغط أبعادها M.L⁻¹.T⁻².', 'غلط: كجم.م/ث أبعادها M.L.T⁻¹ وليست M.L.T⁻².']
           },
           {
@@ -9848,7 +9406,7 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦',
             w: 'بقسمة الأبعاد: (M.L².T⁻²) ÷ (L.T⁻²) = M.L، أي أن الكمية X ÷ Y لها أبعاد كتلة × طول. وفي النظام البريطاني وحدة الكتلة الباوند ووحدة الطول القدم، فتكون الوحدة باوند.قدم. والاختياران كيلوجرام.متر وجرام.سم يعطيان البعد نفسه لكن في النظام المتري ونظام جاوس، وباوند.ث يعطي كتلة × زمن لا كتلة × طول.',
-            f: 'X/Y = ML²T⁻² ÷ LT⁻² = M L → pound·foot',
+            f: 'X/Y = ML²T⁻² ÷ LT⁻² = M L',
             nx: ['غلط: باوند.ث تعني كتلة × زمن.', '', 'غلط: جرام.سم في نظام جاوس لا البريطاني.', 'غلط: كيلوجرام.متر في النظام المتري لا البريطاني.']
           },
           {
@@ -9857,7 +9415,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٢) — مجموعة [ب] · PDF صفحة ٦',
             ans: 'لأن الأميتر جهاز يعتمد على ملف ومغناطيس دائم وأجزاء ميكانيكية تتأثر بالاستخدام الطويل: يضعف المغناطيس الدائم تدريجياً فيقل عزم الانحراف مقابل التيار نفسه، ويحدث تآكل أو ارتخاء في محور الدوران والزنبرك فيتغير انحراف المؤشر، ويظهر خطأ صفر وعدم خطية في التدريج، وقد تتغير مقاومة الملف بالحرارة والتلف. فكل ذلك يجعل القراءة تنحرف عن القيمة الحقيقية بعد سنوات من التشغيل. ملاحظة: الورقة لا تطبع إجابة.',
-            f: 'Magnet weakening + mechanical wear → calibration drift'
           },
           {
             q: 'كثافة الذهب 19300 Kg/m³. أكتب الكثافة بالوحدة g/cm³.',
@@ -9894,7 +9451,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧',
             w: 'القياس المباشر هو مقارنة الكمية المراد قياسها بأداة معدة لذلك وقراءة القيمة منها مباشرة، وقياس كتلة جسم بميزان حساس مثال عليه. أما مساحة غرفة فتُحسب من طول وعرض، وكثافة السائل تُحسب من الكتلة والحجم، وحجم متوازي المستطيلات يُحسب من ثلاثة أطوال، وكلها قياسات غير مباشرة.',
-            f: 'Direct = read the value from a suitable instrument (mass by a balance)',
             nx: ['', 'غلط: مساحة الغرفة تُحسب من طول وعرض، فهي قياس غير مباشر.', 'غلط: الحجم يُحسب من ثلاثة أبعاد.', 'غلط: الكثافة تُحسب من كتلة وحجم.']
           },
           {
@@ -9903,7 +9459,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٢) — مجموعة [ج] · PDF صفحة ٧',
             ans: 'لحماية الميزان من تيارات الهواء والغبار والرطوبة والاهتزازات التي تؤثر على الكفة والمؤشر فتسبب خطأً في القراءة، وللحفاظ على ثبات درجة الحرارة حول الميزان حتى لا تتغير أبعاد أجزائه، ولحمايته من الأتربة والمواد الكيميائية التي قد تتفاعل مع أجزائه. فالصندوق الزجاجي يجعل القراءة أدق وأقرب إلى القيمة الحقيقية.',
-            f: 'Shield from air currents, dust, moisture and vibration'
           },
           {
             q: 'كثافة الألومنيوم 2.7 g/cm³. أكتب الكثافة بالوحدة Kg/m³.',
@@ -9956,7 +9511,7 @@
             img: 'minlib/q/phys-hw5-q2-table.png',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٢',
             w: 'كمية التحرك = الكتلة × السرعة. من الجدول: A = 2 × 6 = 12 Kg.m/s، وB = 3 × 4 = 12 Kg.m/s، وC = 4 × 4 = 16 Kg.m/s، وD = 4 × 2 = 8 Kg.m/s. فالجسمان A وB فقط لهما كمية الحركة نفسها (12 Kg.m/s) مع اختلاف الكتلة والسرعة، وهذا هو معنى أن كمية التحرك تعتمد على حاصل ضرب الكتلة في السرعة لا على إحداهما وحدها.',
-            f: 'A: 2×6=12, B: 3×4=12, C: 4×4=16, D: 4×2=8 kg·m/s → A and B tie',
+            f: 'A: 2×6=12, B: 3×4=12, C: 4×4=16, D: 4×2=8 kg·m/s',
             nx: ['', 'غلط: C وB كمية تحركهما 16 و12 Kg.m/s.', 'غلط: D وC كمية تحركهما 8 و16 Kg.m/s وهما مختلفتان.', 'غلط: A وD كمية تحركهما 12 و8 Kg.m/s.']
           },
           {
@@ -9966,7 +9521,7 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٢',
             w: 'كمية التحرك = الكتلة × السرعة، فكتلة 60 Kg وسرعة 1 m/s تعطيان 60 Kg.m/s، وهذا هو الاختيار الأول. وملاحظتان على الورقة كما هي مطبوعة: الأولى أنها تطبع وحدة السرعة في الاختيار الأول m/s²، وهي وحدة عجلة لا سرعة، والسرعة وحدتها m/s. والثانية أن الاختيار الثالث (6 Kg بسرعة 10 m/s) يعطي أيضًا 60 Kg.m/s، فالورقة تطبع اختيارين يحققان الرقم نفسه، والتطبيق يأخذ الأول لأنه يكتب الكتلة 60 Kg كما وردت في رأس السؤال، ويذكر الرقم الآخر هنا بلا تصحيح للورقة. أما "معدل المسافة" و"معدل الإزاحة" بقيمة 10 m/s مع كتلة 60 Kg فيعطيان 600 Kg.m/s لا 60.',
-            f: 'p = 60 kg·m/s = 60 kg × 1 m/s; the sheet also prints 6 kg × 10 m/s = 60',
+            f: 'p = 60 kg·m/s = 60 kg × 1 m/s',
             nx: ['', 'غلط: 60 × 10 = 600 Kg.m/s لا 60.', 'غلط: 60 × 10 = 600 Kg.m/s لا 60، ومعدل المسافة ليس السرعة.', 'غلط: 6 × 10 = 60 Kg.m/s وهي القيمة نفسها التي يعطيها الاختيار الأول، والورقة تطبع الرقم مرتين، والمأخوذ هو الأول لمطابقته كتلة السؤال.']
           },
           {
@@ -9976,7 +9531,7 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٢',
             w: 'كمية تحرك الأب = 90 × 1 = 90 Kg.m/s، وكمية تحرك الابن = 40 × 2.25 = 90 Kg.m/s، فكميتا التحرك متساويتان رغم اختلاف الكتلة والسرعة: كتلة الأب أكبر لكن سرعته أصغر، وحاصل الضرب واحد.',
-            f: '90×1 = 40×2.25 = 90 kg·m/s → equal',
+            f: '90×1 = 40×2.25 = 90 kg·m/s',
             nx: ['غلط: الضعف يعني 180 Kg.m/s للأب، وكميته 90.', 'غلط: النصف يعني 45 Kg.m/s للأب، وكميته 90.', '', 'غلط: الربع يعني 22.5 Kg.m/s للأب، وكميته 90.']
           },
           {
@@ -9986,7 +9541,7 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٣',
             w: 'كمية التحرك = الكتلة × السرعة. فإذا صارت الكتلة (m/2) وصارت كمية التحرك (2P) فإن 2P = (m/2) × v′، وبالقسمة على العلاقة الأصلية P = m v نحصل على v′ = 4 v، أي أن السرعة تزداد إلى أربعة أمثالها. والسبب أن نقص الكتلة إلى النصف كان سيضاعف السرعة لو بقيت كمية التحرك كما هي، ومضاعفة كمية التحرك تضاعفها مرة أخرى، فيكون الأثر الكلي أربعة أمثال.',
-            f: 'p = mv; m→m/2 and p→2p gives v→4v',
+            f: 'p = mv',
             nx: ['غلط: لو لم تتغير السرعة لبقي حاصل الضرب نصف القيمة الأصلية.', 'غلط: النصف عكس الاتجاه المطلوب تمامًا.', 'غلط: الضعف ينتج لو زادت كمية التحرك وحدها دون نقص الكتلة.', '']
           },
           {
@@ -9997,7 +9552,7 @@
             img: 'minlib/q/phys-hw5-q6-pm-graph.png',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٣',
             w: 'في العلاقة بين كمية التحرك P والكتلة m يكون الميل هو السرعة، لأن P = m v. والخط X يصنع زاوية 45° مع محور الكتلة فيكون ميله tan 45° = 1، أي vX = 1 m/s. والخط Y يصنع زاوية 30° فيكون ميله tan 30° = 1/√3، أي vY = 1/√3 m/s. إذن vX/vY = 1 ÷ (1/√3) = √3، وهي مكتوبة في الورقة على الصورة √3/1 في الاختيار الثالث. والنسبة مطلوبة في هذا الاتجاه (سرعة X إلى سرعة Y) كما يطبعها رأس السؤال، والاختيارات الأربعة كلها مختلفة.',
-            f: 'slope = v; vX = tan45 = 1, vY = tan30 = 1/√3 → vX/vY = √3 = √3/1',
+            f: 'vX = tan45 = 1, vY = tan30 = 1/√3 → vX/vY = √3',
             nx: ['غلط: 1/√2 لا تنتج عن نسبة ظل 45° إلى ظل 30°.', 'غلط: √2/1 لا تنتج عن نسبة ظل 45° إلى ظل 30°.', 'غلط: 1/√3 هي سرعة الجسم Y نفسها لا النسبة بين السرعتين.', '']
           },
           {
@@ -10007,7 +9562,7 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٣',
             w: 'من قانون نيوتن الثاني: القوة = المعدل الزمني للتغير في كمية التحرك، أي F = ΔP/Δt، ومنها F × Δt = ΔP. فحاصل ضرب القوة المتوسطة في زمن تأثيرها يساوي التغير في كمية التحرك، لا كمية التحرك نفسها، لأن التغير يعتمد على القوة وعلى زمن تأثيرها معًا.',
-            f: 'F·Δt = Δp (impulse–momentum)',
+            f: 'F·Δt = Δp',
             nx: ['غلط: السرعة لا تساوي قوة × زمن، ووحدتها m/s.', 'غلط: العجلة = القوة ÷ الكتلة، ولا تدخل فيها مدة التأثير.', 'غلط: كمية التحرك نفسها لا تساوي قوة × زمن إلا في حالة خاصة تبدأ من السكون.', '']
           },
           {
@@ -10017,7 +9572,6 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٣',
             w: 'قانون نيوتن الثاني: القوة المحصلة = الكتلة × العجلة. فإذا كانت القوة المحصلة ثابتة وغير صفرية والكتلة ثابتة كانت العجلة ثابتة المقدار والاتجاه، فيتحرك الجسم بعجلة ثابتة. ولا يكون ساكنًا ولا متحركًا بسرعة ثابتة لأن كليهما يحتاج قوة محصلة تساوي صفرًا، ولا تكون عجلته متغيرة لأن تغير العجلة يحتاج تغيرًا في القوة المحصلة.',
-            f: 'constant non-zero net force → constant acceleration (F = ma)',
             nx: ['غلط: السكون يحتاج قوة محصلة تساوي صفرًا.', 'غلط: السرعة الثابتة تعني عجلة صفرية وقوة محصلة صفرية.', '', 'غلط: العجلة المتغيرة تحتاج قوة محصلة متغيرة لا ثابتة.']
           },
           {
@@ -10027,7 +9581,7 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٣',
             w: 'المعدل الزمني للتغير في كمية التحرك = ΔP/Δt، وهو نفسه القوة المحصلة حسب قانون نيوتن الثاني، ووحدة القوة هي النيوتن. أما النيوتن.ث فهو وحدة التغير في كمية التحرك نفسه (القوة × الزمن) لا معدله الزمني، وكجم.م/ث وحدة كمية التحرك، وجول.م.ث ليست وحدة صحيحة لهذا المعدل.',
-            f: 'Δp/Δt = F → newton',
+            f: 'Δp/Δt = F',
             nx: ['غلط: جول.م.ث ليست وحدة معدل تغير كمية التحرك.', 'غلط: كجم.م/ث وحدة كمية التحرك لا معدلها الزمني.', '', 'غلط: النيوتن.ث وحدة التغير في كمية التحرك لا معدله الزمني.']
           },
           {
@@ -10037,7 +9591,6 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٤',
             w: 'قانون نيوتن الثاني: إذا أثرت قوى غير متزنة على جسم أكسبته عجلة، فإن محصلة هذه القوى تساوي المعدل الزمني للتغير في كمية تحركه، أي F = ΔP/Δt = m.a، وهذه هي العبارة الثالثة. والعبارة الأولى تصف حالة قانون نيوتن الأول، والثانية تخلط بين التغير في السرعة وبين القوة × الزمن، والرابعة تناقض نفسها لأن القوى المتزنة لا تكسب الجسم عجلة أصلًا.',
-            f: 'F = Δp/Δt = ma for a body acted on by unbalanced forces',
             nx: ['غلط: هذه حالة قانون نيوتن الأول، والقوة المحصلة التي لا تساوي صفرًا تنفي الحركة المنتظمة والسكون.', 'غلط: القوى المتزنة لا تكسب الجسم عجلة أصلًا، فالعبارة تناقض نفسها، والصياغة مقلوبة: المحصلة = الكتلة × العجلة.', 'غلط: القوة × زمن تأثيرها تساوي التغير في كمية التحرك لا التغير في السرعة.', '']
           },
           {
@@ -10048,7 +9601,6 @@
             img: 'minlib/q/phys-hw5-q11-fa-graph.png',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٤',
             w: 'في العلاقة بين القوة F والعجلة a يكون الميل هو الكتلة لأن F = m a، فالخط الأكثر ميلًا هو صاحب الكتلة الأكبر، وهو خط الجسم A. والورقة تكتب الاختيارات بحروف الأجسام لا بأسمائها، وترتيبها كما هو مطبوع: أ = C، ب = D، ج = A، د = B، فالجسم A هو الاختيار الثالث.',
-            f: 'slope of F–a is mass; steepest ray = A',
             nx: ['غلط: C هو أقل الخطوط ميلًا، أي أصغر كتلة.', 'غلط: B ميله أقل من ميل A.', 'غلط: D ميله أكبر من C لكنه أقل من ميل A.', '']
           },
           {
@@ -10058,7 +9610,6 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٤',
             w: 'الكتلة خاصية للجسم لا تتوقف على القوة المؤثرة عليه؛ فزيادة القوة إلى الضعف تضاعف العجلة لأن a = F/m، ولا تغير الكتلة. والذي يتغير هو العجلة، أما الكتلة فتظل ثابتة.',
-            f: 'mass is invariant; doubling F doubles a, not m',
             nx: ['غلط: الكتلة لا تقل بزيادة القوة.', 'غلط: الكتلة لا تزداد بزيادة القوة.', '', 'غلط: الكتلة لا تزداد بزيادة القوة.']
           },
           {
@@ -10078,7 +9629,7 @@
             k: 'app',
             src: 'الواجب المنزلي — الأسبوع الخامس · PDF صفحة ٤',
             w: 'القوة = الكتلة × العجلة. وبما أن العجلة واحدة فإن القوة تتناسب طرديًا مع الكتلة: 1500 ÷ 500 = 3، فالقوة على العربة الأكبر ثلاثة أمثال القوة على الأصغر.',
-            f: 'F = ma with same a → ratio of forces = 1500/500 = 3',
+            f: 'F = ma',
             nx: ['غلط: الثلث هو نسبة قوة العربة الأصغر إلى الأكبر، لا العكس.', 'غلط: التساوي يحتاج تساوي الكتلتين مع تساوي العجلة.', 'غلط: الضعف يعني 1000 Kg مقابل 500، والكتلة هنا 1500.', '']
           },
           {
@@ -10108,7 +9659,6 @@
             k: 'app',
             src: 'الواجب المنزلي (الأسئلة المقالية) — الأسبوع الخامس · PDF صفحة ٥',
             ans: 'القصور الذاتي للسيارة الكاملة الحمولة (2) أكبر من القصور الذاتي للسيارة الفارغة (1). والتفسير: القصور الذاتي مقياس لممانعة الجسم لتغير حالته الحركية، وهو يتناسب طرديًا مع الكتلة وحدها. والسيارة المحملة كتلتها أكبر، فتكون مقاومتها لتغير حالتها الحركية أكبر، أما تساوي السرعة فلا أثر له في القصور الذاتي لأنه يعتمد على الكتلة لا على السرعة. (الورقة لا تطبع إجابة؛ هذه إجابة التطبيق.)',
-            f: 'loaded car (2) has greater inertia because inertia depends on mass only'
           },
           {
             q: 'قوة مقدارها 10 N تؤثر على مكعب خشبي فتكسـبه عجلة (a)، وعندما تؤثر القوة نفسها على مكعب آخر تكسـبه عجلة (3 a)، احسب النسبة بين كتلة المكعب الأول إلى كتلة المكعب الثاني.',
@@ -10125,7 +9675,6 @@
             img: 'minlib/q/phys-hw5-q19-vt-graph.png',
             src: 'الواجب المنزلي (الأسئلة المقالية) — الأسبوع الخامس · PDF صفحة ٦',
             ans: 'في المرحلة BC. والتفسير: في المرحلة AB السرعة ثابتة (الخط أفقي) فالعجلة صفر، ومن قانون نيوتن الثاني تكون القوة المحصلة على السيارة صفرًا. أما في المرحلة BC فالسرعة تتناقص حتى تصل إلى الصفر، أي أن هناك عجلة (تباطؤ) في اتجاه مضاد لاتجاه الحركة، ووجود عجلة لا بد أن يقابله قوة محصلة لا تساوي الصفر تعمل في اتجاه التباطؤ. (الورقة لا تطبع إجابة؛ هذه إجابة التطبيق.)',
-            f: 'BC: velocity falls so acceleration and net force are not zero; AB: constant v, net force zero'
           },
           {
             q: 'الشكل البياني المقابل: يوضح العلاقة بين القوة المؤثرة على كتل مختلفة. من الرسم، اكتب ما يساويه ميل الخط المستقيم.',
@@ -10133,7 +9682,6 @@
             k: 'app',
             src: 'الواجب المنزلي (الأسئلة المقالية) — الأسبوع الخامس · PDF صفحة ٦',
             ans: 'ميل الخط المستقيم في العلاقة بين القوة F والكتلة m يساوي العجلة a. والسبب أن F = m a، فإذا رُسمت القوة على المحور الرأسي والكتلة على المحور الأفقي كان الميل = F ÷ m = a، ووحدته m/s². والخط مستقيم مار بنقطة الأصل لأن القوة تتناسب طرديًا مع الكتلة عند ثبات العجلة، وكلما زادت العجلة زاد ميل الخط.',
-            f: 'slope of F against m = F/m = acceleration'
           },
           {
             q: 'يسمى قانون نيوتن الأول بقانون ....................',
@@ -10142,7 +9690,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٧',
             w: 'يسمى قانون نيوتن الأول قانون القصور الذاتي، لأنه يقرر أن الجسم يبقى على حالته من السكون أو الحركة المنتظمة في خط مستقيم ما لم تؤثر عليه قوة محصلة. أما بقاء الطاقة فمبدأ مستقل، والفعل ورد الفعل قانون نيوتن الثالث، وبقاء الكتلة ليس من قوانين نيوتن.',
-            f: 'Newtons first law is the law of inertia',
             nx: ['غلط: بقاء الطاقة مبدأ مستقل عن قوانين الحركة.', '', 'غلط: الفعل ورد الفعل هو قانون نيوتن الثالث.', 'غلط: بقاء الكتلة ليس اسم قانون نيوتن الأول.']
           },
           {
@@ -10152,7 +9699,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٧',
             w: 'قانون نيوتن الأول يعني أن الجسم يبقى ساكنًا أو متحركًا بسرعة ثابتة ما دامت محصلة القوى المؤثرة عليه صفرًا، فصيغته الرياضية ΣF = 0. أما F₁ = - F₂ فهي قانون نيوتن الثالث، وF = m.a قانون نيوتن الثاني، وΣF ≠ 0 تعني وجود عجلة، أي الخروج عن حالة القانون الأول.',
-            f: 'ΣF = 0 is the mathematical form of the first law',
             nx: ['غلط: F₁ = - F₂ هي صيغة قانون نيوتن الثالث.', 'غلط: F = m.a هي صيغة قانون نيوتن الثاني.', '', 'غلط: ΣF ≠ 0 تعني حركة بعجلة، أي نفي القانون الأول لا صياغته.']
           },
           {
@@ -10162,7 +9708,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٧',
             w: 'انعدام القوة المحصلة يعني ΣF = 0، ومن قانون نيوتن الثاني a = ΣF/m تكون العجلة صفرًا، فيبقى الجسم ساكنًا أو متحركًا بسرعة ثابتة. والعجلة المنتظمة أو الموجبة أو السالبة كلها تحتاج قوة محصلة لا تساوي صفرًا.',
-            f: 'ΣF = 0 gives a = 0',
             nx: ['غلط: العجلة المنتظمة غير الصفرية تحتاج قوة محصلة ثابتة لا تساوي صفرًا.', 'غلط: العجلة السالبة تحتاج قوة محصلة في اتجاه مضاد للحركة.', '', 'غلط: العجلة الموجبة تحتاج قوة محصلة في اتجاه الحركة.']
           },
           {
@@ -10172,7 +9717,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٧',
             w: 'اندفاع الركاب للأمام عند التوقف المفاجئ سببه القصور الذاتي: الراكب كان يتحرك بسرعة السيارة، وعندما تتوقف السيارة بفعل قوة الفرملة يحاول جسم الراكب الاحتفاظ بحالته الحركية فيستمر في التحرك للأمام بالنسبة للسيارة. ولا علاقة للجاذبية الأرضية بهذا الاندفاع، وحالة الراكب لم تكن السكون بل الحركة، والعجلة هنا تباطؤ السيارة لا سبب اندفاع الراكب.',
-            f: 'inertia keeps the passenger moving when the car stops',
             nx: ['غلط: الجاذبية تؤثر رأسيًا لأسفل ولا تدفع الراكب للأمام.', 'غلط: الراكب كان متحركًا مع السيارة لا ساكنًا.', '', 'غلط: عجلة الحركة (التباطؤ) تخص السيارة، والاندفاع سببه احتفاظ الراكب بحركته.']
           },
           {
@@ -10182,7 +9726,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٧',
             w: 'القصور الذاتي يتناسب طرديًا مع الكتلة. فإذا كانت كتلة الأول ثلاثة أمثال كتلة الثاني كانت كتلة الثاني ثلث كتلة الأول، وبالتالي قصوره الذاتي ثلث قصور الأول. وتساوي السرعة لا أثر له في المقارنة، لأن القصور الذاتي يعتمد على الكتلة وحدها.',
-            f: 'inertia follows mass: m2 = m1/3 so inertia2 is one third of inertia1',
             nx: ['غلط: ثلاثة أمثال هي نسبة كتلة الأول إلى الثاني، لا نسبة قصور الثاني.', 'غلط: التساوي يحتاج تساوي الكتلتين.', 'غلط: 9 أمثال لا تنتج عن نسبة 3 بين الكتلتين.', '']
           },
           {
@@ -10193,7 +9736,6 @@
             img: 'minlib/q/phys-hw5-q26-four-graphs.png',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٨',
             w: 'قانون نيوتن الأول يصف جسمًا ساكنًا أو متحركًا بسرعة ثابتة، أي أن العجلة صفر. والشكل (A) يمثل ثبات الإزاحة مع الزمن (جسم ساكن)، والشكل (B) ثبات السرعة مع الزمن (حركة منتظمة)، والشكل (C) ثبات العجلة عند الصفر، وكلها حالات فيها القوة المحصلة صفرًا. أما الشكل (D) فخط صاعد في علاقة السرعة بالزمن أي حركة بعجلة، فلا يمثل القانون الأول. لذلك الصحيح العلاقات A وB وC فقط.',
-            f: 'A (d constant), B (v constant), C (a = 0) all satisfy net force = 0; D is accelerated',
             nx: ['غلط: C وحدها لا تكفي، فـ A وB أيضًا حالتان لقانون نيوتن الأول.', 'غلط: A وB فقط تستبعد C وهي حالة صحيحة أيضًا.', '', 'غلط: الشكل D يمثل حركة بعجلة، أي قوة محصلة لا تساوي صفرًا.']
           },
           {
@@ -10204,7 +9746,7 @@
             img: 'minlib/q/phys-hw5-q27-m-1v.png',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٨',
             w: 'كمية التحرك = الكتلة × السرعة، ومنها m = P × (1/v)، فميل العلاقة بين m و1/v يساوي كمية التحرك P. والخط يصنع زاوية 45° مع محور 1/v فيكون ميله tan 45° = 1، إذن P = 1 Kg.m/s. وهذه القيمة مكتوبة في الاختيار الرابع على الصورة 10³ g.m/s، لأن 1 Kg = 10³ g. أما 1 Kg.cm/s فتساوي 0.01 Kg.m/s، و0.1 Kg.m/s أقل من الميل بعشر مرات، و10⁻³ g.m/s تساوي 10⁻⁶ Kg.m/s.',
-            f: 'slope = p = 1 kg.m/s = 10³ g.m/s',
+            f: 'p = 1 kg.m/s = 10³ g.m/s',
             nx: ['غلط: 0.1 Kg.m/s أقل من الميل بعشر مرات.', '', 'غلط: 1 Kg.cm/s = 0.01 Kg.m/s لأن السنتيمتر 10⁻² m.', 'غلط: 10⁻³ g.m/s تساوي 10⁻⁶ Kg.m/s.']
           },
           {
@@ -10215,7 +9757,6 @@
             img: 'minlib/q/phys-hw5-q28-two-graphs.png',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٨',
             w: 'من الشكل (1): ميل العلاقة بين الإزاحة والزمن هو السرعة، والخط يصنع 60° مع محور الزمن فيكون الميل tan 60° = √3، إذن السرعة = √3 m/s. وكمية التحرك = 5 × √3 = 5√3 Kg.m/s، وهي ثابتة لأن السرعة منتظمة، فتمثيلها مع الزمن خط أفقي عند 5√3. وفي الشكل (2) الخط الأفقي عند 5√3 هو C، والخط الأفقي الآخر A يقع عند ضعف القيمة. ودوائر الحروف في الورقة تقابل: أ = A، ب = C، ج = D، د = B، فالاختيار الثاني هو الشكل C.',
-            f: 'v = tan60 = √3 so p = 5√3 constant, which is line C',
             nx: ['غلط: A خط أفقي عند ضعف القيمة الصحيحة، والكمية 5√3 لا 10√3.', 'غلط: B خط صاعد يعني كمية تحرك متغيرة، والسرعة منتظمة.', '', 'غلط: D خط صاعد من نقطة الأصل، وكمية التحرك ثابتة.']
           },
           {
@@ -10226,7 +9767,6 @@
             img: 'minlib/q/phys-hw5-q29-pm-two-bodies.png',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٩',
             w: 'من P = m v يكون ميل العلاقة بين كمية التحرك والكتلة هو السرعة، والخط A أكثر ميلًا من الخط B، إذن سرعة الجسم A أكبر من سرعة الجسم B. وملاحظة على الورقة كما هي مطبوعة: الاختيار (ب) يطبع سرعة الجسم (B) أكبر من سرعة الجسم (B)، أي أنه يقارن الجسم B بنفسه، فالورقة تطبعه هكذا ولا يصحح، وهو على أي حال ليس وصفًا للعلاقة بين الجسمين. والاختيار (ج) خطأ لأن الخط A أعلى من الخط B عند الكتلة نفسها، أي أن كمية تحرك A أكبر لا B.',
-            f: 'slope of P against m is v; line A is steeper so vA is larger',
             nx: ['', 'غلط: الورقة تطبع هذا الاختيار بمقارنة الجسم (B) بنفسه، فهو لا يعبر عن الفرق بين الجسمين.', 'غلط: تساوي السرعة يعني تساوي الميلين، والخطان مختلفا الميل.', 'غلط: عند الكتلة نفسها الخط A أعلى، فكمية تحرك A أكبر لا B.']
           },
           {
@@ -10247,7 +9787,6 @@
             img: 'minlib/q/phys-hw5-q31-fa-two-bodies.png',
             src: 'التقييم الأسبوعي (٥) · PDF صفحة ٩',
             w: 'ميل العلاقة بين العجلة a والقوة F يساوي 1/m، لأن a = F/m. والخط A أكثر ميلًا من الخط B، أي أن 1/m للجسم A أكبر، ومنها كتلة A أصغر من كتلة B. وعندما يتأثر الجسمان بنفس القوة تكون العجلة أكبر للكتلة الأصغر، إذن عجلة A أكبر من عجلة B. وهذا يجعل الاختيار الثالث (كتلة A أكبر) خطأً أيضًا، لأن ميل A الأكبر يعني كتلة أصغر لا أكبر.',
-            f: 'slope of a against F is 1/m; A steeper means smaller mass and larger acceleration',
             nx: ['', 'غلط: عجلة A أكبر لأن كتلته أصغر.', 'غلط: تساوي العجلة يحتاج تساوي الكتلتين، والميلان مختلفان.', 'غلط: ميل A الأكبر يعني أن 1/m أكبر، أي أن كتلة A أصغر لا أكبر.']
           },
           {
@@ -10256,7 +9795,6 @@
             k: 'app',
             src: 'التقييم الأسبوعي (الأسئلة المقالية) · PDF صفحة ١٠',
             ans: 'بعد خروج الصاروخ من مجال الجاذبية الأرضية وفي الفضاء الخارجي لا توجد قوى محصلة تؤثر عليه (لا احتكاك ولا مقاومة هواء)، فحسب قانون نيوتن الأول يستمر في حركته بسرعته الثابتة في خط مستقيم دون حاجة إلى قوة، ومن ثم لا يحتاج إلى حرق وقود ليبقى متحركًا. الوقود يُستهلك فقط عندما يُراد تغيير حالة الحركة، أي إحداث عجلة (زيادة السرعة أو إبطائها أو تغيير اتجاهها)، لأن التغير يحتاج قوة محصلة. (الورقة لا تطبع إجابة؛ هذه إجابة التطبيق.)',
-            f: 'no net force outside gravity, so by the first law the rocket keeps moving without fuel; fuel is only needed to accelerate'
           },
           {
             q: 'أثرت قوة محصلة 10 N على جسم كتلته 4 Kg، احسب عجلة حركة الجسم.',

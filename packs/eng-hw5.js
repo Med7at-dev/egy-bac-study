@@ -28,7 +28,6 @@
         k: 'app',
         src: CP5,
         w: 'من يواجه "market competition, financial risks, and managing innovation" هم رواد الأعمال "entrepreneurs". و"tour guides" مرشدون سياحيون، و"librarians" أمناء مكتبات، و"gardeners" بستانيون، ولا واحدة من هذه المهن تواجه هذه التحديات.',
-        f: 'entrepreneurs face competition, risk, innovation',
         nx: ['مرشدون سياحيون، ولا يواجهون هذه التحديات', '', 'أمناء مكتبات، ولا يواجهون هذه التحديات', 'بستانيون، ولا يواجهون هذه التحديات']
       },
       {
@@ -38,7 +37,6 @@
         k: 'app',
         src: CP5,
         w: 'التعريف المطبوع "to make someone feel that they want to do something and can do it" هو تعريف الفعل "inspire" أي يُلهم الشخص ويمنحه الرغبة والقدرة. و"rent" يستأجر، و"assist" يساعد، و"depend" يعتمد.',
-        f: 'inspire = make someone want to do something',
         nx: ['يستأجر، ولا علاقة له بالتعريف', 'يساعد، وهو أقل من الإلهام', '', 'يعتمد، ولا علاقة له بالتعريف']
       },
       {
@@ -48,7 +46,6 @@
         k: 'app',
         src: CP5,
         w: '"do not always guarantee success" أي لا تضمن النجاح دائمًا، ويؤكدها الاستدراك "but they greatly improve your chances". و"ignore" يتجاهل، و"delay" يؤخر، و"prevent" يمنع، وكلها لا تناسب الاستدراك بعدها.',
-        f: 'do not always guarantee success, but improve chances',
         nx: ['يتجاهل، ولا معنى له هنا', '', 'يؤخر، ولا يناسب الاستدراك', 'يمنع، وهو نقيض تحسين الفرص']
       },
       {
@@ -58,7 +55,6 @@
         k: 'app',
         src: CP5,
         w: 'مرادف "evolve" هو "develop" أي يتطور، وهو ما يناسب تغيّر طريقة حياتنا وعملنا. و"decline" يتراجع، و"oppose" يعارض، و"encourage" يشجع.',
-        f: 'evolve = develop',
         nx: ['يتراجع، وهو نقيض التطور', 'يعارض، وليس مرادفًا', 'يشجع، وليس مرادفًا', '']
       },
       {
@@ -68,7 +64,6 @@
         k: 'app',
         src: CP5,
         w: 'التعريف "giving a persuasive, short talk for investors, partners, or customers" هو "Pitching" أي عرض الفكرة أو المشروع بإيجاز أمام المستثمرين. و"Tutoring" التدريس الخصوصي، و"Inspiring" الإلهام، و"Founding" التأسيس.',
-        f: 'pitching = short persuasive talk to investors',
         nx: ['', 'تدريس خصوصي، وليس عرضًا للمستثمرين', 'إلهام، وليس عرضًا شفهيًا', 'تأسيس، وليس عرضًا شفهيًا']
       },
       {
@@ -78,7 +73,6 @@
         k: 'app',
         src: CP5,
         w: 'معرفة ما إذا كانت "all items were in stock" تحتاج مراجعة "inventory" أي جرد المخزون. و"calendar" تقويم، و"schedule" جدول مواعيد، و"receipt" إيصال.',
-        f: 'reviewed the inventory to check stock',
         nx: ['تقويم، ولا يُظهر المخزون', '', 'جدول مواعيد، ولا يُظهر المخزون', 'إيصال، ولا يُظهر المخزون']
       },
       {
@@ -88,7 +82,6 @@
         k: 'app',
         src: CP5,
         w: 'الطريقة أو الأسلوب الجديد الذي يساعد الطلاب على الفهم هو "approach". و"mistake" خطأ، و"excuse" عذر، و"delay" تأخير، ولا واحدة منها وسيلة تعليم.',
-        f: 'a new approach to teaching',
         nx: ['', 'خطأ، ولا يساعد على الفهم', 'عذر، ولا يساعد على الفهم', 'تأخير، ولا يساعد على الفهم']
       },
       {
@@ -98,7 +91,6 @@
         k: 'app',
         src: CP5,
         w: 'الدعوة سبقت الإدراك ("realised")، فالمطلوب الماضي التام: "After I had invited my friend". و"will invite" مستقبل، و"invite" مضارع، و"have invited" مضارع تام لا يناسب حدثًا أسبق في الماضي.',
-        f: 'after + past perfect (earlier action)',
         nx: ['مستقبل، والجملة في الماضي', 'مضارع، والجملة في الماضي', 'مضارع تام، ولا يناسب الحدث الأسبق', '']
       },
       {
@@ -108,7 +100,6 @@
         k: 'app',
         src: CP5,
         w: 'الشرب سبق الرفض، فالمطلوب الماضي التام: "I had had enough" أي كنت قد شربت ما يكفي. و"have" مضارع، و"have had" مضارع تام، و"was having" ماضٍ مستمر يدل على الاستمرار لا على الاكتمال.',
-        f: 'refused because I had had enough',
         nx: ['مضارع، والرفض في الماضي', 'مضارع تام، ولا يناسب حدثًا أسبق', 'ماضٍ مستمر، ولا يعني الاكتمال', '']
       },
       {
@@ -118,7 +109,6 @@
         k: 'app',
         src: CP5,
         w: 'القبض سبق الإرسال إلى السجن، والمبني للمجهول في الماضي التام هو "had been arrested". و"arrested" بلا فعل مساعد، و"has been arrested" مضارع تام، و"was being arrested" ماضٍ مستمر لا يدل على الاكتمال.',
-        f: 'as soon as + past perfect passive: had been arrested',
         nx: ['بلا فعل مساعد، ولا يصح مبنيًا للمجهول', 'مضارع تام، والجملة في الماضي', '', 'ماضٍ مستمر، ولا يدل على اكتمال القبض']
       },
 
@@ -129,7 +119,6 @@
         k: 'app',
         src: HW5,
         ans: 'نموذج مقال (١٧٧ كلمة، والورقة تطلب نحو ١٨٠):\n\nHow to Attract Tourists\n\nTourism is one of the most important sources of income for any country, and attracting visitors needs planning rather than luck. First, a country should make travelling easy. Good airports, clean trains and clear signs help tourists move without stress, and simple visa rules encourage them to come. Second, safety matters more than anything else. Visitors who feel secure walk in the streets at night and stay longer. Third, advertising should show what is special about the place: its history, its food, its beaches and its people. Short films on social media reach millions of people at a low cost, and happy visitors who share their photos are the best advertisement of all. Prices also count, so hotels and museums should offer fair prices for families. Finally, trained guides who speak foreign languages turn a good trip into an unforgettable one, because they explain what a visitor is looking at. A country that keeps its cities clean, treats tourists kindly and protects its monuments will always find people ready to visit it again.\n\nملاحظة على البناء: مقدمة تحدد الفكرة، ثم أفكار مرتبة (التسهيلات، الأمان، الدعاية، الأسعار، المرشدون)، ثم خاتمة تلخص. والورقة تطلب نحو ١٨٠ كلمة، وهذا النموذج في هذا الحدود.',
-        f: 'essay: introduction + facilities, safety, advertising, prices, guides + conclusion'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -140,7 +129,6 @@
         k: 'app',
         src: GA,
         w: 'بعد التخرج وإيجاد عمل يشعر الشخص بـ"independence" أي الاستقلال، وهو ما يناسب "After graduating and finding a job". و"confusion" ارتباك، و"boredom" ملل، و"weakness" ضعف.',
-        f: 'graduating and working → a sense of independence',
         nx: ['', 'ارتباك، ولا يناسب التخرج والعمل', 'ملل، ولا يناسب السياق', 'ضعف، ولا يناسب السياق']
       },
       {
@@ -150,7 +138,6 @@
         k: 'app',
         src: GA,
         w: 'المعنى المطلوب هو القائمون على الهلال الأحمر الذين يعملون على تقديم المساعدة الطبية في الكوارث، و"founders" أي المؤسسون هي الخيار المناسب الوحيد من بين المطبوع. و"neighbors" الجيران، و"tourists" السياح، و"entertainers" الفنانون.',
-        f: 'founders of the Red Crescent',
         nx: ['الجيران، ولا علاقة لهم بالهلال الأحمر', 'السياح، ولا يقدمون المساعدة الطبية', '', 'الفنانون، ولا علاقة لهم بالهلال الأحمر']
       },
       {
@@ -160,7 +147,6 @@
         k: 'app',
         src: GA,
         w: 'الكتاب لم يُنشر حتى راجعه المؤلف، فالمطلوب المبني للمجهول المنفي في الماضي: "wasn\'t published". و"published" مبني للمعلوم بلا نفي، و"didn\'t publish" مبني للمعلوم (الكتاب لا ينشر غيره)، و"will publish" مستقبل.',
-        f: 'the book wasn\'t published until he had revised it',
         nx: ['مبني للمعلوم وبلا نفي', '', 'مبني للمعلوم، والكتاب لا ينشر', 'مستقبل، والجملة في الماضي']
       },
       {
@@ -169,7 +155,6 @@
         k: 'app',
         src: GA,
         ans: 'الترجمة: «لقد حلّت الشاشات الذكية التفاعلية المثبَّتة في معظم المدارس محل الأقلام والدفاتر (الكشاكيل) والكتب الدراسية.»\nملاحظات: "interactive" تفاعلية، و"installed" مثبَّتة، و"have replaced" حلّت محل، و"course books" الكتب الدراسية.',
-        f: 'have replaced = have taken the place of'
       },
 
       /* ===== التقييم الأسبوعي · Group (B) — صفحة ٤ ===== */
@@ -180,7 +165,6 @@
         k: 'app',
         src: GB,
         w: 'الحدث الذي يعرض فيه الطلاب مشاريعهم المبتكرة هو "competition" أي مسابقة، ويؤكده "to showcase their innovative projects". و"vacation" إجازة، و"celebration" احتفال، و"assignment" واجب.',
-        f: 'a science competition to showcase projects',
         nx: ['', 'إجازة، ولا يُعرض فيها مشروع', 'احتفال، ولا يعرض المشاريع', 'واجب، ولا يعرض المشاريع']
       },
       {
@@ -190,7 +174,6 @@
         k: 'app',
         src: GB,
         w: 'تجميع القوات للدفاع عن البلاد هو "mobilization" أي تعبئة. و"hesitation" تردد، و"decoration" زينة، ولا معنى لها هنا. وملاحظة على الورقة: الخياران a) وb) مطبوعان بالكلمة نفسها "decoration" (تكرار في الطباعة)، ولا يتأثر به الجواب لأن المطلوب "mobilization".',
-        f: 'mobilization of troops',
         nx: ['زينة، ولا معنى لها مع القوات', 'مكررة بالخطأ في الطباعة، ولا معنى لها', 'تردد، وهو نقيض المطلوب', '']
       },
       {
@@ -200,7 +183,6 @@
         k: 'app',
         src: GB,
         w: 'الدهان سبق التأثيث، والمبني للمجهول في الماضي التام يحتاج "had been painted". و"had" وحدها لا تكوّن المبني للمجهول، و"has been" مضارع تام، و"was being" ماضٍ مستمر لا يدل على الاكتمال.',
-        f: 'had been painted (past perfect passive)',
         nx: ['ناقصة، ولا تكوّن المبني للمجهول', '', 'مضارع تام، والجملة في الماضي', 'ماضٍ مستمر، ولا يدل على الاكتمال']
       },
       {
@@ -209,7 +191,6 @@
         k: 'app',
         src: GB,
         ans: 'الترجمة: «يبدو الانتقال إلى مدرسة جديدة أمرًا صعبًا جدًا لأنك لا تجد فيها أصدقاء يساعدونك. ومن السهل جدًا أن تشعر بالتوتر، لكن الأمور ستصبح أسهل.»\nملاحظات: "Starting at a new school" البدء في مدرسة جديدة، و"feel stressed" تشعر بالتوتر أو الضغط، و"things will get easier" الأمور ستتحسن.',
-        f: 'feel stressed = feel under pressure; get easier = improve'
       },
 
       /* ===== التقييم الأسبوعي · Group (C) — صفحة ٤ ===== */
@@ -220,7 +201,6 @@
         k: 'app',
         src: GC,
         w: 'التركيب الصحيح هو "launch a campaign" أي تطلق حملة. و"prevent" يمنع، و"control" يسيطر، و"destroy" يدمر، ولا واحدة منها تُستخدم مع "campaign" بهذا المعنى.',
-        f: 'launch a campaign against smoking',
         nx: ['يمنع، ولا يُستخدم مع campaign هنا', 'يسيطر، ولا يعني إطلاق حملة', '', 'يدمر، ولا يصح مع campaign']
       },
       {
@@ -230,7 +210,6 @@
         k: 'app',
         src: GC,
         w: 'التركيب "take risks" أي يخاطرون، وهو ما يفسره "if they want to discover new opportunities". و"orders" أوامر، و"change" تغيير، و"device" جهاز، ولا واحدة تُستخدم مع "take" بهذا المعنى.',
-        f: 'take risks to find opportunities',
         nx: ['', 'أوامر، ولا تعني المخاطرة', 'تغيير، ولا تُستخدم مع take هنا', 'جهاز، ولا معنى لها هنا']
       },
       {
@@ -240,7 +219,6 @@
         k: 'app',
         src: GC,
         w: 'التركيب "Having read the manual" يدل على حدث سبق الحدث الرئيسي (الفهم)، وهو المطلوب هنا. و"To read" تدل على الهدف، و"Had read" لا تبدأ بها الجملة بهذه الصورة، و"After being read" مبني للمجهول ولا يصح لأن الذي قرأ هو المتكلم.',
-        f: 'Having read the manual, I understood ...',
         nx: ['تدل على الهدف لا على السبب', '', 'صيغة غير صحيحة في بداية الجملة', 'مبني للمجهول، والفاعل هو من قرأ']
       },
       {
@@ -249,7 +227,6 @@
         k: 'app',
         src: GC,
         ans: 'الترجمة: «تمتلك مصر كل مقومات السياحة البيئية، مثل المحميات الطبيعية والواحات الرائعة والشواطئ البعيدة عن المناطق المأهولة بالسكان.»\nملاحظات: "elements" مقومات أو عناصر، و"eco-tourism" السياحة البيئية، و"nature reserves" المحميات الطبيعية، و"populated areas" المناطق المأهولة بالسكان.',
-        f: 'eco-tourism = السياحة البيئية; nature reserves = المحميات الطبيعية'
       }
     ]
   };

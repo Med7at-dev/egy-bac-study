@@ -96,125 +96,125 @@ window.MZK_MANIFEST = [
   "id": null,
   "subject": "chem",
   "week": 9,
-  "bytes": 16201
+  "bytes": 15170
  },
  {
   "file": "eng-hw1.js",
   "id": "eng-hw1",
   "subject": "eng",
   "week": 1,
-  "bytes": 18692
+  "bytes": 17033
  },
  {
   "file": "eng-hw10.js",
   "id": "eng-hw10",
   "subject": "eng",
   "week": 10,
-  "bytes": 16227
+  "bytes": 14881
  },
  {
   "file": "eng-hw11.js",
   "id": "eng-hw11",
   "subject": "eng",
   "week": 11,
-  "bytes": 19542
+  "bytes": 18228
  },
  {
   "file": "eng-hw12.js",
   "id": "eng-hw12",
   "subject": "eng",
   "week": 12,
-  "bytes": 18039
+  "bytes": 16690
  },
  {
   "file": "eng-hw13.js",
   "id": "eng-hw13",
   "subject": "eng",
   "week": 13,
-  "bytes": 18034
+  "bytes": 16687
  },
  {
   "file": "eng-hw2.js",
   "id": "eng-hw2",
   "subject": "eng",
   "week": 2,
-  "bytes": 20911
+  "bytes": 18932
  },
  {
   "file": "eng-hw3.js",
   "id": "eng-hw3",
   "subject": "eng",
   "week": 2,
-  "bytes": 18885
+  "bytes": 17215
  },
  {
   "file": "eng-hw4.js",
   "id": "eng-hw4",
   "subject": "eng",
   "week": 4,
-  "bytes": 18861
+  "bytes": 17391
  },
  {
   "file": "eng-hw5.js",
   "id": "eng-hw5",
   "subject": "eng",
   "week": 5,
-  "bytes": 17394
+  "bytes": 16087
  },
  {
   "file": "eng-hw6.js",
   "id": "eng-hw6",
   "subject": "eng",
   "week": 6,
-  "bytes": 18892
+  "bytes": 17296
  },
  {
   "file": "eng-hw7.js",
   "id": "eng-hw7",
   "subject": "eng",
   "week": 7,
-  "bytes": 19354
+  "bytes": 17848
  },
  {
   "file": "eng-hw9.js",
   "id": "eng-hw9",
   "subject": "eng",
   "week": 9,
-  "bytes": 15486
+  "bytes": 14387
  },
  {
   "file": "mathp-hw1.js",
   "id": "mathp-hw1",
   "subject": "mathp",
   "week": 1,
-  "bytes": 17600
+  "bytes": 16001
  },
  {
   "file": "mathp-hw2.js",
   "id": "mathp-hw2",
   "subject": "mathp",
   "week": 2,
-  "bytes": 19220
+  "bytes": 17063
  },
  {
   "file": "phys-hw1.js",
   "id": "phys-hw1",
   "subject": "phys",
   "week": 1,
-  "bytes": 19988
+  "bytes": 18370
  },
  {
   "file": "phys-hw2.js",
   "id": "phys-hw2",
   "subject": "phys",
   "week": 2,
-  "bytes": 19785
+  "bytes": 18970
  },
  {
   "file": "phys-hw5.js",
   "id": "phys-hw5",
   "subject": "phys",
   "week": 5,
-  "bytes": 31879
+  "bytes": 30342
  }
 ];

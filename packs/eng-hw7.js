@@ -28,7 +28,6 @@
         k: 'app',
         src: CP7,
         w: '"provide affordable housing for low-income families" أي سكنًا ميسور التكلفة للأسر محدودة الدخل. و"expensive" غالي، و"luxurious" فاخر، و"unaffordable" غير ميسور، وهو نقيض ما يحتاجه مشروع للأسر محدودة الدخل.',
-        f: 'affordable housing for low-income families',
         nx: ['', 'غالي، وهو نقيض المطلوب', 'فاخر، ولا يناسب محدودي الدخل', 'غير ميسور، وهو نقيض المطلوب']
       },
       {
@@ -38,7 +37,6 @@
         k: 'app',
         src: CP7,
         w: 'السياسات التي تستقر بها "the country\'s economy" هي "economic policies" أي السياسات الاقتصادية، والكلمتان من جذر واحد. و"social" اجتماعية، و"cultural" ثقافية، و"environmental" بيئية.',
-        f: 'economic policies stabilize the economy',
         nx: ['', 'اجتماعية، ولا تستقر بها الاقتصاد مباشرة', 'ثقافية، ولا تستقر بها الاقتصاد', 'بيئية، ولا تستقر بها الاقتصاد']
       },
       {
@@ -48,7 +46,6 @@
         k: 'app',
         src: CP7,
         w: 'الحديقة المصممة "with facilities for people of all ages and abilities" هي "inclusive" أي شاملة تراعي الجميع. و"exclusive" حصرية، و"restrictive" مقيّدة، و"limited" محدودة، وكلها نقيض المراد.',
-        f: 'inclusive park for all ages and abilities',
         nx: ['', 'حصرية، وهي نقيض الشمول', 'مقيّدة، وهي نقيض الشمول', 'محدودة، وهي نقيض الشمول']
       },
       {
@@ -58,7 +55,6 @@
         k: 'app',
         src: CP7,
         w: 'ما يُطوَّر لتحسين "transportation and connectivity" هو "infrastructure" أي البنية الأساسية من طرق ومواصلات ومرافق. و"superstructure" البنية العلوية، و"architecture" العمارة، و"landscape" المنظر الطبيعي.',
-        f: 'infrastructure improves transportation and connectivity',
         nx: ['', 'البنية العلوية، ولا تخص المواصلات', 'العمارة، ولا تخص المواصلات', 'المنظر الطبيعي، ولا يخص المواصلات']
       },
       {
@@ -68,7 +64,6 @@
         k: 'app',
         src: CP7,
         w: 'الممارسات التي "minimize its environmental impact" هي "sustainable practices" أي ممارسات مستدامة. و"unsustainable" غير مستدامة، و"profitable" مربحة، و"inefficient" غير كفؤة، ولا واحدة تعني الحد من الأثر البيئي.',
-        f: 'sustainable practices minimize environmental impact',
         nx: ['', 'غير مستدامة، وهي نقيض المراد', 'مربحة، ولا تعني الحد من الأثر البيئي', 'غير كفؤة، ولا تعني الاستدامة']
       },
       {
@@ -78,7 +73,6 @@
         k: 'app',
         src: CP7,
         w: 'ما يهدف إلى "promote education and awareness about climate change" هو "initiative" أي مبادرة. و"disaster" كارثة، و"stop" توقف، و"restriction" قيد، ولا واحدة تعني عملًا يهدف إلى نشر الوعي.',
-        f: 'a new initiative promotes awareness',
         nx: ['', 'كارثة، ولا تهدف إلى نشر الوعي', 'توقف، ولا يعني مبادرة', 'قيد، وهو نقيض نشر الوعي']
       },
       {
@@ -88,7 +82,6 @@
         k: 'app',
         src: CP7,
         w: 'التركيب "The company\'s vision for the future" أي رؤية الشركة للمستقبل، وهي الصيغة الشائعة مع "for the future ... to become a leader". و"emission" انبعاثات، و"plane" طائرة، و"objective" هدف؛ و"objective" يكوّن جملة صحيحة نحويًا لكن "vision for the future" هي التركيب المقصود هنا.',
-        f: 'vision for the future',
         nx: ['', 'انبعاثات، ولا معنى لها هنا', 'طائرة، ولا معنى لها هنا', 'هدف، ويصح نحويًا لكن التركيب المقصود هو vision for the future']
       },
       {
@@ -98,7 +91,6 @@
         k: 'app',
         src: CP7,
         w: 'المطلوب ظرف يصف الفعل "spoke"، وهو "slowly" أي ببطء، وهو ما يفسره "to allow the students to understand him". و"slow" صفة، و"badly" بشكل سيئ، و"worse" أسوأ.',
-        f: 'spoke slowly (adverb of manner)',
         nx: ['صفة، ولا تصف الفعل', '', 'بشكل سيئ، وهو نقيض المراد', 'أسوأ، ولا يناسب المعنى']
       },
       {
@@ -108,7 +100,6 @@
         k: 'app',
         src: CP7,
         w: 'المقارنة الضمنية بين محل وآخر تحتاج صيغة المقارنة: "I saw this shirt cheaper in another shop". و"cheap" و"cheapest" و"a cheap" لا تصلح في هذا التركيب.',
-        f: 'cheaper in another shop (comparative)',
         nx: ['صفة بلا مقارنة', 'التفضيل، وهو يحتاج أكثر من اثنين', 'صفة بأداة نكرة، ولا تصلح هنا', '']
       },
       {
@@ -118,7 +109,6 @@
         k: 'app',
         src: CP7,
         w: 'الصفة القوية "exhausted" تأخذ "completely" أي مُنهك تمامًا، وهو ما يفسره "I didn\'t sleep well for two days". و"quite" تعني إلى حد ما، و"quiet" هادئ وهي كلمة مختلفة، و"very" لا تُستخدم عادة مع الصفات القوية في هذا التركيب.',
-        f: 'completely exhausted (strong adjective)',
         nx: ['لا تُستخدم عادة مع الصفات القوية', 'تعني إلى حد ما، وهي أقل من المراد', '', 'كلمة مختلفة تمامًا تعني هادئ']
       },
 
@@ -129,7 +119,6 @@
         k: 'app',
         src: HW7,
         ans: 'الترجمة: People should make good use of their free time and choose positive activities instead of wasting time browsing the internet aimlessly.\nملاحظات: "يجب على الناس" = People should، و"استغلال أوقات فراغهم بشكل مفيد" = make good use of their free time، و"بدلًا من" = instead of، و"إضاعة الوقت" = wasting time، و"بدون هدف" = aimlessly أو without a purpose.',
-        f: 'make good use of free time; instead of wasting time; aimlessly'
       },
       {
         q: 'B) Translate into Arabic:\nWe owe much to our parents. Our parents do many things to provide us with comfortable life in a healthy environment.',
@@ -137,7 +126,6 @@
         k: 'app',
         src: HW7,
         ans: 'الترجمة: «نحن مدينون بالكثير لوالدينا. فوالدينا يفعلان أشياء كثيرة ليوفرا لنا حياة مريحة في بيئة صحية.»\nملاحظات: "owe much to" ندين بالكثير لـ، و"provide us with" يوفر لنا، و"comfortable life" حياة مريحة، و"healthy environment" بيئة صحية.',
-        f: 'owe much to = ندين بالكثير لـ; provide us with = يوفر لنا'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n1. Eman behaves politely with her classmates. (polite)',
@@ -145,7 +133,6 @@
         k: 'app',
         src: HW7,
         ans: 'الإجابة: Eman is polite with her classmates.\nالسبب: الكلمة المطلوبة "polite" صفة، فتأتي بعد فعل الكينونة "is" لتصف إيمان نفسها، بدلًا من الظرف "politely" الذي يصف سلوكها.',
-        f: 'behaves politely → is polite'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n2. Mohamed Salah is a quick runner on the pitch. (quickly)',
@@ -153,7 +140,6 @@
         k: 'app',
         src: HW7,
         ans: 'الإجابة: Mohamed Salah runs quickly on the pitch.\nالسبب: الكلمة المطلوبة "quickly" ظرف، فيُحوَّل التركيب من "is a quick runner" إلى فعل + ظرف: "runs quickly".',
-        f: 'is a quick runner → runs quickly'
       },
       {
         q: 'Rewrite the following sentence using the word(s) in the brackets to give the same meaning:\n3. How well do you play football? (good)',
@@ -161,7 +147,6 @@
         k: 'app',
         src: HW7,
         ans: 'الإجابة: Are you a good football player?\nالسبب: السؤال الأصلي يسأل عن المهارة بالظرف "well"، والمطلوب استخدام الصفة "good" قبل اسم يدل على اللاعب: "a good football player".\nومن الصيغ الصحيحة أيضًا: How good are you at football? (وتحفظ السؤال كما هو).',
-        f: 'How well do you play → Are you a good football player?'
       },
 
       /* ===== التقييم الأسبوعي · Group (A) — صفحة ٤ ===== */
@@ -172,7 +157,6 @@
         k: 'app',
         src: GA,
         w: '"universal access to healthcare for all" أي وصول شامل للرعاية الصحية للجميع. و"limited" محدود، و"restricted" مقيّد، و"exclusive" حصري، وكلها نقيض "for all".',
-        f: 'universal access for all',
         nx: ['', 'محدود، وهو نقيض for all', 'مقيّد، وهو نقيض for all', 'حصري، وهو نقيض for all']
       },
       {
@@ -182,7 +166,6 @@
         k: 'app',
         src: GA,
         w: 'ما يُعد أساسًا للنجاح هو "pillars" أي ركائز: "The country\'s pillars of strong institutions and good governance". و"presentations" عروض، و"introductions" مقدمات، و"buildings" مبانٍ.',
-        f: 'pillars of strong institutions',
         nx: ['', 'عروض، ولا تعني الركائز', 'مقدمات، ولا تعني الركائز', 'مبانٍ، والمعنى هنا مجازي لا حرفي']
       },
       {
@@ -192,7 +175,6 @@
         k: 'app',
         src: GA,
         w: 'المقارنة بين "all the players" أي أكثر من اثنين تحتاج صيغة التفضيل "best": "I like Mohammad Salah best". و"better" للمقارنة بين اثنين، و"worst" تعني الأسوأ، و"good" صفة لا تصلح بعد الفعل هنا.',
-        f: 'of all the players → best',
         nx: ['للمقارنة بين اثنين فقط', 'الأسوأ، وهو نقيض المراد', 'صفة، ولا تصلح هنا', '']
       },
       {
@@ -202,7 +184,6 @@
         k: 'app',
         src: GA,
         w: '"had hardly ever done any sport" أي لم تكن قد مارست أي رياضة تقريبًا، وهو ما يناسب "before she started doing powerlifting". و"quick" صفة، و"hard" بجد، و"quietly" بهدوء، ولا واحدة تعطي معنى النفي الجزئي.',
-        f: 'had hardly ever done any sport',
         nx: ['صفة، ولا تصلح هنا', '', 'بجد، ولا يعطي معنى "تقريبًا لم"', 'بهدوء، ولا يصلح هنا']
       },
       {
@@ -212,7 +193,6 @@
         k: 'app',
         src: GA,
         w: 'ما يؤدي إليه التعليم في الأمم هو "prosperity" أي الازدهار. و"laziness" الكسل، و"poverty" الفقر، و"silence" الصمت، ولا واحدة نتيجة للتعليم.',
-        f: 'education is key to prosperity',
         nx: ['الكسل، ولا ينتج عن التعليم', 'الفقر، وهو نقيض المراد', '', 'الصمت، ولا معنى له هنا']
       },
 
@@ -224,7 +204,6 @@
         k: 'app',
         src: GB,
         w: 'التعريف المطبوع "how good or bad it is" هو تعريف "quality" أي الجودة. و"asthma" الربو، و"insurance" التأمين، و"fairness" العدالة.',
-        f: 'quality = how good or bad something is',
         nx: ['الربو، ولا علاقة له بالتعريف', 'التأمين، ولا علاقة له بالتعريف', 'العدالة، ولا تعني جودة الشيء', '']
       },
       {
@@ -234,7 +213,6 @@
         k: 'app',
         src: GB,
         w: 'الاسم المعدود المفرد "boy" يحتاج أداة نكرة قبل الصفة: "a cruel boy". و"cruel" صفة بلا أداة، و"cruelly" ظرف لا يصف الاسم، و"a cruelly" ظرف بأداة نكرة.',
-        f: 'is a cruel boy',
         nx: ['صفة بلا أداة نكرة', '', 'ظرف، ولا يصف الاسم', 'ظرف بأداة نكرة، ولا يصح']
       },
       {
@@ -244,7 +222,6 @@
         k: 'app',
         src: GB,
         w: '"work under this continuous pressure" أي تحت هذا الضغط المستمر، والتركيب "work under pressure" هو الصيغة الشائعة. و"recovery" التعافي، و"prosperity" الازدهار، و"diabetes" السكري.',
-        f: 'work under continuous pressure',
         nx: ['التعافي، ولا يعني الضغط', 'الازدهار، ولا يعني الضغط', 'السكري، ولا معنى له هنا', '']
       },
       {
@@ -254,7 +231,6 @@
         k: 'app',
         src: GB,
         w: '"try hard to make up for the last time" أي يجتهدون بجدية، و"hard" هنا ظرف يصف الاجتهاد. و"hardly" تعني بالكاد وهي نقيض المراد، و"harden" فعل، و"hardness" اسم.',
-        f: 'try hard = make a great effort',
         nx: ['تعني بالكاد، وهي نقيض المراد', 'فعل، ولا يصلح بعد try هنا', 'اسم، ولا يصلح بعد try', '']
       },
       {
@@ -264,7 +240,6 @@
         k: 'app',
         src: GB,
         w: 'الناس يتلقون اللقاح: "people ... receive vaccines". و"give" و"provide" و"produce" تصف من يقدّم اللقاح أو ينتجه، لا من يأخذه.',
-        f: 'people receive vaccines',
         nx: ['', 'يعطي، وهو دور الطبيب لا الناس', 'يوفر، وهو دور الجهة المانحة', 'ينتج، وهو دور الشركة']
       },
 
@@ -276,7 +251,6 @@
         k: 'app',
         src: GC,
         w: '"enhance learning with activities" أي يعززون التعلم بالأنشطة. و"enter" يدخل، و"erase" يمحو، و"empty" يفرغ، ولا واحدة تعني التعزيز.',
-        f: 'enhance learning with activities',
         nx: ['يدخل، ولا يعني التعزيز', 'يمحو، وهو نقيض التعزيز', 'يفرغ، ولا معنى له هنا', '']
       },
       {
@@ -286,7 +260,6 @@
         k: 'app',
         src: GC,
         w: 'من "understands many subjects" هو "knowledgeable" أي واسع المعرفة. و"lazy" كسول، و"noisy" صاخب، و"weak" ضعيف.',
-        f: 'knowledgeable person understands many subjects',
         nx: ['', 'كسول، ولا يفهم موضوعات كثيرة', 'صاخب، ولا علاقة له بالفهم', 'ضعيف، ولا علاقة له بالفهم']
       },
       {
@@ -296,7 +269,6 @@
         k: 'app',
         src: GC,
         w: '"become capable of solving problems" أي قادرين على حل المشكلات، والتركيب "capable of + -ing" هو الصيغة الصحيحة. و"tired of" ملّ من، و"afraid of" خائف من، و"away from" بعيدًا عن.',
-        f: 'capable of solving problems',
         nx: ['', 'ملّ من، وهو نقيض المراد', 'خائف من، وهو نقيض المراد', 'بعيدًا عن، ولا معنى له هنا']
       },
       {
@@ -306,7 +278,6 @@
         k: 'app',
         src: GC,
         w: 'المطلوب ظرف يصف هيئة النظر، وهو "angrily" أي بغضب. و"angry" صفة تحتاج فعل كينونة، و"anger" اسم، و"the angriest" تفضيل. وملاحظة على الورقة: تُطبع "with me" والصواب "at me" في هذا التركيب، ولا يتأثر به الجواب.',
-        f: 'looked angrily at me',
         nx: ['صفة، وتحتاج فعل كينونة', 'اسم، ولا يصف الفعل', '', 'تفضيل، ولا يصلح هنا']
       },
       {
@@ -316,7 +287,6 @@
         k: 'app',
         src: GC,
         w: '"a comprehensive picture of the problem" أي صورة شاملة للمشكلة، وهي الصيغة الشائعة مع "picture of the problem". و"short" قصير، و"tiny" ضئيل، و"broken" مكسور.',
-        f: 'a comprehensive picture of the problem',
         nx: ['قصير، ولا يعني الشمول', 'ضئيل، ولا يعني الشمول', 'مكسور، ولا معنى له هنا', '']
       }
     ]
