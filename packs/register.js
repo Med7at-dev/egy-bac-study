@@ -42,7 +42,7 @@
 
   // lesson tagging: which curriculum lesson each pack's items belong to.
   // Only History is tagged so far; the map is filled from packs/lessons/<subject>.json.
-  var LESSON_OF = { 'hist-hw1': 'hi2-01', 'hist-hw2': 'hi2-01', 'hist-hw3': 'hi2-02' };
+  var LESSON_OF = { 'hist-hw1': 'hi2-01', 'hist-hw2': 'hi2-01', 'hist-hw3': 'hi2-02', 'hist-hw6': 'hi2-03' };
   function stampLessons(lesson) {
     var les = LESSON_OF[lesson.id];
     if (!les || !lesson.qs) return;
