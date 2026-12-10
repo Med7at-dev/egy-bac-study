@@ -183,6 +183,20 @@ window.MZK_MANIFEST = [
   "bytes": 14387
  },
  {
+  "file": "hist-hw1.js",
+  "id": "hist-hw1",
+  "subject": "hist",
+  "week": 1,
+  "bytes": 20096
+ },
+ {
+  "file": "hist-hw2.js",
+  "id": "hist-hw2",
+  "subject": "hist",
+  "week": 2,
+  "bytes": 19843
+ },
+ {
   "file": "mathp-hw1.js",
   "id": "mathp-hw1",
   "subject": "mathp",
