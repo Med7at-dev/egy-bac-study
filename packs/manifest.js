@@ -383,7 +383,7 @@ window.MZK_MANIFEST = [
   "id": "mathp-hw5",
   "subject": "mathp",
   "week": 5,
-  "bytes": 15982
+  "bytes": 16100
  },
  {
   "file": "phys-hw1.js",
