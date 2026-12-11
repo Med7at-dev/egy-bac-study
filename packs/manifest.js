@@ -218,6 +218,13 @@ window.MZK_MANIFEST = [
   "bytes": 17843
  },
  {
+  "file": "geo-hw6.js",
+  "id": "geo-hw6",
+  "subject": "geo",
+  "week": 6,
+  "bytes": 8819
+ },
+ {
   "file": "hist-hw1.js",
   "id": "hist-hw1",
   "subject": "hist",
