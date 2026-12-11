@@ -94,7 +94,7 @@ function viewHome(subs) {
   SC.exam = sec('exam', '🎯 الامتحانات الشاملة', es, eb);
   var pb = pl.length ? pl.slice(0, 3).map(function (x) { return '<div class="row"><div class="days">' + ar(x.per) + '</div><div class="grow"><b>' + esc(x.e.subject) + '</b><small>' + esc(planLine(x)) + '</small></div></div>'; }).join('') + '<p class="note">متوزّع على الأيام الباقية لحد الامتحان.</p>' : '<p class="note">هتظهر هنا لما تضيف امتحان وتدخل دروس المنهج.</p>';
   SC.plan = sec('plan', '📚 المطلوب من المنهج', pl.length ? ar(pl.length) + ' مادة النهارده' : 'مفيش حاجة دلوقتي', pb);
-  var rb = rv.length ? rv.slice(0, 6).map(function (r) { return '<div class="row"><button class="check" type="button" data-a="rvdone" data-v="' + r.l.id + '" data-s="' + esc(r.sub) + '" aria-pressed="false" aria-label="راجعت"></button><div class="grow"><b>' + esc(r.l.t) + '</b><small>' + esc(r.sub) + ' · ' + (r.st === 0 ? 'مراجعة بعد يوم' : 'مراجعة بعد أسبوع') + '</small></div></div>'; }).join('') + (rv.length > 6 ? '<p class="note">وفيه ' + ar(rv.length - 6) + ' كمان في تبويب المنهج.</p>' : '') : '<p class="note">مفيش مراجعات مستنياك.</p>';
+  var rb = rv.length ? rv.slice(0, 6).map(function (r) { return '<div class="row"><button class="check" type="button" data-a="rvdone" data-v="' + r.l.id + '" data-s="' + esc(r.sub) + '" aria-pressed="false" aria-label="راجعت"></button><div class="grow"><b>' + lesTitle(r.l.t) + '</b><small>' + esc(r.sub) + ' · ' + (r.st === 0 ? 'مراجعة بعد يوم' : 'مراجعة بعد أسبوع') + '</small></div></div>'; }).join('') + (rv.length > 6 ? '<p class="note">وفيه ' + ar(rv.length - 6) + ' كمان في تبويب المنهج.</p>' : '') : '<p class="note">مفيش مراجعات مستنياك.</p>';
   SC.rev = sec('rev', '🔁 وقت المراجعة', rv.length ? ar(rv.length) + ' درس مستني مراجعة' : 'مفيش مراجعات', rb);
   SC.tasks = sec('tasks', '📋 جدول النهارده', tl.length ? ar(dn) + ' من ' + ar(tl.length) + ' خلصوا' : 'فاضي', taskList(tl, 'ضيف أول مادة في الجدول.') + '<button class="btn" type="button" data-a="tab" data-v="plan">ضيف حصة مذاكرة</button>');
   SC.subs = sec('subs', '📖 موادك', ar(subs.length) + ' مواد', subs.map(function (sb) { var p = progress(sb); return '<div class="sp"><span>' + esc(sb) + '</span><b>' + (p.total ? ar(p.pct) + '٪' : '-') + '</b></div>' + bar(p.pct); }).join(''));
@@ -280,7 +280,7 @@ function quizCard() {
     }
     mine.forEach(function (l) {
       var n = l.qs.length, st = quizStat(l.id);
-      h += '<div class="row"><div class="grow"><b>' + esc(l.t) + '</b><small>' +
+      h += '<div class="row"><div class="grow"><b>' + lesTitle(l.t) + '</b><small>' +
         (n ? qCount(n) + ' · ' + (l.sub ? esc(l.sub) : pgTxt(esc(l.pg))) : 'مفيش أسئلة منشورة على الدرس ده') + qStatTxt(st) + '</small></div>' +
         (l.sharh ? '<button class="btn sec sm" type="button" data-a="lesopen" data-v="' + esc(l.id) + '">افتح الدرس</button>' : (n ? '<button class="btn sec sm" type="button" data-a="qzopen" data-v="' + esc(l.id) + '">ابدأ</button>' : '<span class="tag">—</span>')) + '</div>';
     });
@@ -299,7 +299,7 @@ function viewQuiz() {
   if (!r) return '<p class="note">الاختبار مش موجود.</p>';
   var l = r.l, n = l.qs.length, i = U.qi || 0, q = l.qs[i], picked = (U.qpick === null || U.qpick === undefined) ? null : U.qpick;
   if (!q) { U.qz = ''; return '<p class="note">خلصت الاختبار.</p>'; }
-  var h = '<section class="card lift"><h2>📝 اختبار على ' + esc(l.t) + '</h2>';
+  var h = '<section class="card lift"><h2>📝 اختبار على ' + lesTitle(l.t) + '</h2>';
   var qpg = q.pg || l.pg, qpdf = q.pdf || l.pdf;
   var srcLine = q.src ? esc(q.src) : ('كتاب الوزارة صفحة ' + esc(qpg) + ' · PDF صفحة ' + esc(qpdf));
   h += '<p class="note">' + esc(r.sub) + ' · سؤال ' + ar(i + 1) + ' من ' + ar(n) + ' · ' + srcLine + '</p>';
@@ -336,7 +336,7 @@ function viewQuiz() {
   q.o.forEach(function (o, k) {
     var cls = 'opt';
     if (picked !== null) { if (k === q.a) cls += ' ok'; else if (k === picked) cls += ' bad'; }
-    h += '<button class="' + cls + '" type="button" data-a="qzpick" data-v="' + k + '"' + (picked !== null ? ' disabled' : '') + '><i>' + 'ABCD'.charAt(k) + '</i><span>' + esc(bd(o)) + '</span></button>';
+    h += '<button class="' + cls + '" type="button" data-a="qzpick" data-v="' + k + '"' + (picked !== null ? ' disabled' : '') + '><i>' + 'أبجد'.charAt(k) + '</i><span>' + esc(bd(o)) + '</span></button>';
   });
   h += '</div>';
   if (picked !== null) {
@@ -379,7 +379,7 @@ function viewQlog() {
   var bad = qlogList(true), h = '<section class="card lift"><h2>🔁 غلطات الاختبارات</h2>';
   if (!bad.length) return h + '<p class="note">مفيش غلطات محفوظة.</p><button class="btn ghost" type="button" data-a="qlogback">رجوع</button></section>';
   bad.forEach(function (x) {
-    h += '<div class="qlogi"><div class="qlsub">' + esc(x.l.t) + ' · ' + (x.q.src ? esc(x.q.src) : 'كتاب صفحة ' + esc(x.q.pg || x.l.pg)) + '</div>' +
+    h += '<div class="qlogi"><div class="qlsub">' + lesTitle(x.l.t) + ' · ' + (x.q.src ? esc(x.q.src) : 'كتاب صفحة ' + esc(x.q.pg || x.l.pg)) + '</div>' +
       '<div class="qtext">' + esc(bd(x.q.q)) + '</div>' +
       '<div class="qla"><b>الإجابة الصح:</b> <span class="eqi" dir="ltr">' + esc(x.q.o[x.q.a]) + '</span></div>' +
       (x.q.nx && x.q.nx[x.r.o] ? '<div class="qla bad">اختيارك: ' + esc(bd(x.q.nx[x.r.o])) + '</div>' : '') +
@@ -392,6 +392,10 @@ function viewQlog() {
 
 
 function rx(s) { return esc(s).replace(/&lt;sup&gt;/g, '<sup>').replace(/&lt;\/sup&gt;/g, '</sup>'); }
+function lesTitle(t) {
+  // رقم الدرس زي ما الكتاب مطبوع (١-٦): المقطع كله LTR معزول، عشان الأرقام ما تتعكسش في سطر عربي.
+  return esc(String(t == null ? '' : t)).replace(/([\u0660-\u0669]+[-\u2013][\u0660-\u0669]+)/g, '<span class="ln" dir="ltr">$1</span>');
+}
 function supLines(s) { return String(s == null ? '' : s).split(/\n+/).map(function (x) { return '<p>' + rx(bd(x)) + '</p>'; }).join(''); }
 function mathLines(s) {
   return String(s == null ? '' : s).split(/\n+/).map(function (x) {
@@ -422,7 +426,7 @@ function viewBookLesson() {
       '<section class="card"><h2>الدرس في مسار تاني</h2><p class="note">الدرس ده في ' + esc(trackLabel(l.track)) + '، ومسارك ' + esc(trackLabel(myTrack)) + '. مفيش محتوى لمسارك لسه.</p></section>';
   }
   h += '<div class="backrow"><button class="pill dark" type="button" data-a="lesback">رجوع</button></div>';
-  h += '<section class="card lift"><h2>\ud83d\udcd6 ' + rx(l.t) + '</h2>';
+  h += '<section class="card lift"><h2>\ud83d\udcd6 ' + lesTitle(l.t) + '</h2>';
   h += '<p class="note">' + esc(r.sub) + (l.sub ? ' · ' + esc(l.sub) : '') + ' · صفحة الكتاب ' + esc(l.pg) + ' (PDF ' + esc(l.pdf) + ')</p>';
   h += '<p class="note">الشرح والأسئلة منقولة من كتاب الوزارة، وكل واحد معاه رقم صفحته. الوزارة مش بتنشر مفتاح، فكل إجابة وشرح هنا من عمل التطبيق.</p></section>';
   if (l.sharh && l.sharh.length) {
@@ -477,7 +481,7 @@ function viewSyl(subs) {
   if (pr.grade === '2' && tr) h += '<section class="card"><h2>مادة المسار</h2><p class="note">اختار مادتك التخصصية. الدروس المتسجلة بتفضل محفوظة.</p>' + chips('se2', subjOpts(tr.el), pr.elective || tr.el[0]) + '</section>';
   if (rv.length) {
     h += '<section class="card"><h2>مراجعات مستنياك (' + ar(rv.length) + ')</h2>' + rv.map(function (r) {
-      return '<div class="row"><button class="check" type="button" data-a="rvdone" data-v="' + r.l.id + '" data-s="' + esc(r.sub) + '" aria-pressed="false" aria-label="راجعت"></button><div class="grow"><b>' + esc(r.l.t) + '</b><small>' + esc(r.sub) + ' · ' + (r.st === 0 ? 'مراجعة بعد يوم' : 'مراجعة بعد أسبوع') + '</small></div></div>';
+      return '<div class="row"><button class="check" type="button" data-a="rvdone" data-v="' + r.l.id + '" data-s="' + esc(r.sub) + '" aria-pressed="false" aria-label="راجعت"></button><div class="grow"><b>' + lesTitle(r.l.t) + '</b><small>' + esc(r.sub) + ' · ' + (r.st === 0 ? 'مراجعة بعد يوم' : 'مراجعة بعد أسبوع') + '</small></div></div>';
     }).join('') + '</section>';
   }
   h += '<section class="card lift"><h2>المنهج</h2>' + chips('ys', subs.map(function (x) { var q = progress(x); return [x, x + (q.total ? ' · ' + ar(q.pct) + '٪' : '')]; }), sb);
@@ -616,7 +620,7 @@ function viewLesson() {
   for (i = 0; i < list.length; i++) if (String(list[i].id) === String(lid)) l = list[i];
   if (!l) return '<p class="note">الدرس مش موجود.</p>';
   var c = contentFor(sb, lid), of = officialFor(sb), h = '';
-  h += '<section class="card lift"><h2>📖 ' + esc(l.t) + '</h2><p class="note">' + esc(sb) + (of ? ' · ' + esc(of.src) : '') + '</p>';
+  h += '<section class="card lift"><h2>📖 ' + lesTitle(l.t) + '</h2><p class="note">' + esc(sb) + (of ? ' · ' + esc(of.src) : '') + '</p>';
   h += '<div class="stat"><span>حالتك في الدرس</span><b>' + (l.done ? 'خلصته' : l.weak ? 'متعلّم ضعيف' : 'لسه') + '</b></div>';
   if (c && c.src) h += '<p class="note">المصدر: ' + esc(c.src) + '</p>';
   h += '</section>';
