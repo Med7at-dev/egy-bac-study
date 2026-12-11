@@ -315,3 +315,12 @@ a.btn { text-decoration: none; }
 .qla.bad { color: #a4503f; }
 
 .qimg { width: 100%; height: auto; border-radius: 12px; margin: .4rem 0 .6rem; background: #fff; }
+
+/* درس الكتاب: قائمة مهام الأداء الصفي واختيارات للقراءة فقط */
+.tsk { margin: 8px 34px 0 0; padding-inline-start: 1.1em; color: var(--ink); font-size: 14px; }
+.tsk li { margin: 4px 0; }
+.opts.ro .opt { cursor: default; }
+.opts.ro .opt.ok { border-color: var(--copper); background: #f7efe3; }
+
+/* سطور رياضية: الاتجاه من أول حرف قوي في السطر، فالمعادلة تفضل بترتيبها المطبوع */
+.math { unicode-bidi: plaintext; text-align: start; margin: .25rem 0; }

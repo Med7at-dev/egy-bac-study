@@ -275,7 +275,7 @@ function quizCard() {
       var n = l.qs.length, st = quizStat(l.id);
       h += '<div class="row"><div class="grow"><b>' + esc(l.t) + '</b><small>' +
         (n ? qCount(n) + ' · ' + (l.sub ? esc(l.sub) : pgTxt(esc(l.pg))) : 'مفيش أسئلة منشورة على الدرس ده') + qStatTxt(st) + '</small></div>' +
-        (n ? '<button class="btn sec sm" type="button" data-a="qzopen" data-v="' + esc(l.id) + '">ابدأ</button>' : '<span class="tag">—</span>') + '</div>';
+        (l.sharh ? '<button class="btn sec sm" type="button" data-a="lesopen" data-v="' + esc(l.id) + '">افتح الدرس</button>' : (n ? '<button class="btn sec sm" type="button" data-a="qzopen" data-v="' + esc(l.id) + '">ابدأ</button>' : '<span class="tag">—</span>')) + '</div>';
     });
   });
   h += '</section>';
@@ -382,7 +382,58 @@ function viewQlog() {
   h += '<p class="note">الإجابة والشرح من التطبيق مش من الوزارة.</p><button class="btn ghost" type="button" data-a="qlogback">رجوع</button></section>';
   return h;
 }
+
+
+function mathLines(s) {
+  return String(s == null ? '' : s).split(/\n+/).map(function (x) { return '<p class="math">' + esc(bd(x)) + '</p>'; }).join('');
+}
+
+// ===== درس من الكتاب (البكالوريا): شرح + أداء صفي + أداء منزلي =====
+function bookLesson(id) {
+  var g = (typeof QUIZ !== 'undefined' && QUIZ[S.profile.grade]) ? QUIZ[S.profile.grade] : {};
+  for (var sub in g) {
+    var b = g[sub], ls = (b && b.lessons) || [];
+    for (var i = 0; i < ls.length; i++) if (String(ls[i].id) === String(id)) return { sub: sub, src: b.src, l: ls[i] };
+  }
+  return null;
+}
+function viewBookLesson() {
+  var r = bookLesson(U.les);
+  if (!r) return '<div class="backrow"><button class="pill dark" type="button" data-a="lesback">رجوع</button></div><p class="note">الدرس مش موجود.</p>';
+  var l = r.l, h = '';
+  h += '<div class="backrow"><button class="pill dark" type="button" data-a="lesback">رجوع</button></div>';
+  h += '<section class="card lift"><h2>\ud83d\udcd6 ' + esc(l.t) + '</h2>';
+  h += '<p class="note">' + esc(r.sub) + (l.sub ? ' · ' + esc(l.sub) : '') + ' · صفحة الكتاب ' + esc(l.pg) + ' (PDF ' + esc(l.pdf) + ')</p>';
+  h += '<p class="note">الشرح والأسئلة منقولة من كتاب الوزارة، وكل واحد معاه رقم صفحته. الوزارة مش بتنشر مفتاح، فكل إجابة وشرح هنا من عمل التطبيق.</p></section>';
+  if (l.sharh && l.sharh.length) {
+    h += '<section class="card"><h2>\ud83d\udcd8 الشرح من الكتاب</h2>';
+    l.sharh.forEach(function (x) {
+      h += '<div class="def"><b>' + esc(x.h) + '</b><span>' + mathLines(x.body) + '</span>' +
+        (x.pg ? '<div class="qmeta">صفحة الكتاب ' + esc(x.pg) + '</div>' : '') + '</div>';
+    });
+    h += '</section>';
+  }
+  if (l.safi) {
+    h += '<section class="card"><h2>\u270d\ufe0f الأداء الصفي</h2><p class="note">' + esc(l.safi.title) + (l.safi.pg ? ' · صفحة الكتاب ' + esc(l.safi.pg) : '') + '</p>';
+    h += '<div class="qk">' + mathLines(l.safi.given) + '</div>';
+    if (l.safi.tasks && l.safi.tasks.length) h += '<ol class="tsk">' + l.safi.tasks.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ol>';
+    if (l.safi.note) h += '<p class="note"><b>ملاحظة التطبيق:</b> ' + esc(l.safi.note) + '</p>';
+    h += '</section>';
+  }
+  if (l.qs && l.qs.length) {
+    h += '<section class="card"><h2>\ud83c\udfe0 الأداء المنزلي</h2>';
+    l.qs.forEach(function (q, n) {
+      h += '<div class="q"><div class="qhead"><span class="qn">' + ar(n + 1) + '</span><span>' + esc(q.q) + '</span></div>';
+      if (q.o) h += '<div class="opts ro">' + q.o.map(function (o, i) { return '<div class="opt' + (i === q.a ? ' ok' : '') + '"><i>' + 'أبجد'[i] + '</i><span>' + esc(o) + '</span></div>'; }).join('') + '</div>';
+      h += '<div class="qk">' + mathLines(q.ans) + '</div>';
+      h += '<div class="qmeta">' + (q.src ? esc(q.src) + ' · ' : '') + 'الإجابة من عمل التطبيق</div></div>';
+    });
+    h += '</section>';
+  }
+  return h;
+}
 function viewExams(subs) {
+  if (U.les) return viewBookLesson();
   if (U.qz) return viewQuiz();
   if (U.qlog) return viewQlog();
   if (subs.indexOf(U.exSubj) < 0) U.exSubj = subs[0];
@@ -652,6 +703,8 @@ document.addEventListener('click', function (e) {
   else if (a === 'cl') { U.csub = b.dataset.s; U.clid = v; window.scrollTo(0, 0); }
   else if (a === 'clback') { U.clid = ''; U.csub = ''; window.scrollTo(0, 0); }
   else if (a === 'qzopen') { U.qz = v; U.qi = 0; U.qpick = null; U.qshow = 0; window.scrollTo(0, 0); }
+  else if (a === 'lesopen') { U.les = v; window.scrollTo(0, 0); }
+  else if (a === 'lesback') { U.les = ''; window.scrollTo(0, 0); }
   else if (a === 'qzpick') {
     var qr = quizLesson(U.qz), qq = qr && qr.l.qs[U.qi];
     if (qq && (U.qpick === null || U.qpick === undefined)) {

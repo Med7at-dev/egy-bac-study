@@ -25,6 +25,8 @@ window.addEventListener('load', function () {
     S.profile.grade = '2'; S.profile.track = 'eng'; S.profile.elective = 'الكيمياء';
     U.tab = p.get('tab') || 'exams'; U.sub = '';
     render();
+    var les = p.get('les');
+    if (les) { var lb = document.querySelector('[data-a="lesopen"][data-v="' + les + '"]'); if (lb) lb.click(); else document.title = 'NOLES'; render(); }
     var qz = p.get('qz');
     if (qz) {
       var b = document.querySelector('[data-a="qzopen"][data-v="' + qz + '"]');
