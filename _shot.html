@@ -22,7 +22,7 @@
 window.addEventListener('load', function () {
   var p = new URLSearchParams(location.search);
   setTimeout(function(){ try {
-    S.profile.grade = '2'; S.profile.track = 'eng'; S.profile.elective = 'الكيمياء';
+    S.profile.grade = '2'; S.profile.track = p.get('track') || 'eng'; S.profile.elective = (S.profile.track === 'med' ? 'الرياضيات' : 'الكيمياء');
     U.tab = p.get('tab') || 'exams'; U.sub = '';
     render();
     var les = p.get('les');

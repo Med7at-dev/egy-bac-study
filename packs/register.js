@@ -56,6 +56,7 @@
 
   MZK.register = function (pack) {
     if (!pack || !pack.lesson || !pack.lesson.id) throw new Error('MZK.register: pack needs lesson.id');
+    if (pack.track && !pack.lesson.track) pack.lesson.track = pack.track;   // كل باك بيحمل مساره
     var sub = resolve(pack.subject);
     if (!sub) {
       if (typeof console !== 'undefined') console.error('MZK.register: unknown subject "' + pack.subject + '" in ' + pack.lesson.id + ' - pack skipped');
@@ -76,7 +77,7 @@
       known.sort(function (x, y) { return wk[x.id] - wk[y.id]; });
       slots.forEach(function (pos, k) { b.lessons[pos] = known[k]; });
     }
-    MZK.packs.push({ subject: sub.key, name: sub.name, week: pack.week, id: pack.lesson.id });
+    MZK.packs.push({ subject: sub.key, name: sub.name, week: pack.week, id: pack.lesson.id, track: pack.lesson.track || null });
     return { ok: true };
   };
 
