@@ -254,7 +254,9 @@ function quizCard() {
     if (typeof MZK !== 'undefined' && MZK.SUBJECTS) MZK.SUBJECTS.forEach(function (x) { if (x.name === sub) subKey = x.key; });
     var les = subKey ? lesLessons(subKey) : null;
     if (les) {
-      h += '<div class="grp">' + esc(sub) + ' · ' + ar(les.list.length) + ' دروس · ' + esc(d.src) + '</div>';
+      var nLes = 0, nQ = 0;
+      les.list.forEach(function (x) { if (x.n) { nLes++; nQ += x.n; } });
+      h += '<div class="grp">' + esc(sub) + ' · ' + (nLes ? ar(nLes) + ' دروس · ' + qCount(nQ) : 'مفيش أسئلة') + ' · ' + esc(d.src) + '</div>';
       les.list.forEach(function (x) {
         var badge = x.n ? qCount(x.n) : (x.avail ? 'مفيش أسئلة منشورة على الدرس ده' : 'غير متاح');
         h += '<div class="row"><div class="grow"><b>' + esc(x.name) + '</b><small>' +
