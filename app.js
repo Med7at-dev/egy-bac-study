@@ -407,7 +407,7 @@ function viewSyl(subs) {
   h += '<div class="sumrow"><div><b class="big">' + ar(p.pct) + '٪</b><small>' + (list.length ? ar(p.done) + ' من ' + ar(list.length) + ' درس' : 'لسه مفيش دروس') + '</small></div></div>' + (list.length ? bar(p.pct) : '');
   var of = officialFor(sb);
   if (pr.grade !== '2') h += '<p class="note">موقع الوزارة للبكالوريا المصرية فيه الصف التاني بس. قوايم الصف ده مش من الموقع ده.</p>';
-  if (of && of.na) h += '<p class="note"><b>مش متاح:</b> موقع الوزارة مفيهوش دروس منشورة للمادة دي (' + esc(of.src) + '). ضيف دروسك بنفسك.</p>';
+  if (of && of.na) h += '<p class="note"><b>مفيش دروس متسجلة:</b> المادة دي (' + esc(of.src) + ') لسه مفيها دروس متحطة في التطبيق. ضيف دروسك بنفسك.</p>';
   else if (of) { var have = {}; list.forEach(function (l) { have[l.t] = 1; }); var nn = of.items.filter(function (t) { return !have[t]; }).length;
     if (nn) h += '<button class="btn" type="button" data-a="loff">حمّل دروس الوزارة (' + ar(nn) + ')</button><p class="note">' + esc(of.src) + '. من مكتبة وزارة التربية والتعليم.</p>'; }
   else if (!list.length) h += '<p class="note">مفيش قايمة رسمية متأكد منها للمادة دي لسه. ضيف دروسك بنفسك.</p>';
@@ -555,7 +555,7 @@ function viewLesson() {
   if (c && c.qs && c.qs.length) {
     h += c.qs.map(function (q, n) {
       return '<div class="q"><div class="qhead"><span class="qn">' + ar(n + 1) + '</span><span>' + esc(q.t) + '</span></div>' +
-        (q.k ? '<div class="qk">الإجابة: ' + esc(q.k) + '</div>' : '<div class="qk na">مفتاح الإجابة مش منشور من الوزارة، راجعها من الكتاب.</div>') +
+        (q.k ? '<div class="qk">الإجابة: ' + esc(q.k) + '</div>' : '<div class="qk na">الإجابة من التطبيق، راجعها من الكتاب.</div>') +
         ((q.pg || q.pdf) ? '<div class="qmeta">' + (q.pg ? 'صفحة الكتاب ' + esc(q.pg) : '') + (q.pg && q.pdf ? ' · ' : '') + (q.pdf ? 'PDF ' + esc(q.pdf) : '') + '</div>' : '') + '</div>';
     }).join('');
   } else h += '<p class="note">مش متاح من مصدر الوزارة لحد دلوقتي. مفيش أسئلة متحطة من عندنا.</p>';

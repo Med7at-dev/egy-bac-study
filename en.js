@@ -31,7 +31,7 @@ EN = {
   "📑 التعريفات والقواعد": "Definitions and rules",
   "مش متاح من مصدر الوزارة لحد دلوقتي.": "Not available from the ministry source yet.",
   "❓ أسئلة الدرس": "Lesson questions",
-  "مفتاح الإجابة مش منشور من الوزارة، راجعها من الكتاب.": "The ministry published no answer key; check it in the book.",
+  "الإجابة من التطبيق، راجعها من الكتاب.": "The answer is the app's; check it in the book.",
   "مش متاح من مصدر الوزارة لحد دلوقتي. مفيش أسئلة متحطة من عندنا.": "Not available from the ministry source yet. We don't add questions ourselves.",
   "المصادر الرسمية وكتب المدرسة": "Official sources and school books",
   "مذاكرة البكالوريا المصرية": "Egyptian Baccalaureate Study",
