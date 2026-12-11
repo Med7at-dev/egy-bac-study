@@ -229,7 +229,7 @@ window.MZK_MANIFEST = [
   "id": "hist-hw9",
   "subject": "hist",
   "week": 9,
-  "bytes": 23304
+  "bytes": 21303
  },
  {
   "file": "mathp-hw1.js",
