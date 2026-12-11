@@ -240,6 +240,11 @@ function viewSettings() {
 
 // ===== اختبارات الدروس =====
 function quizStat(id) { var r = (S.quiz || {})[id] || {}; return { n: r.n || 0, ok: r.ok || 0 }; }
+function quizEmptyCard() {
+  var by = quizGrades();
+  if (Object.keys(by).length) return '';
+  return '<section class="card lift"><h2>\ud83d\udcda المحتوى اتشال وهيرجع من المصدر الصح</h2><p class="note">الأسئلة اللي كانت هنا (جغرافيا، رياضيات، فيزياء، كيمياء، إنجليزي، عربي، تاريخ) كانت من أوراق الثانوية العامة القديمة \u00abللصف الثاني الثانوي علمي/أدبي\u00bb، ودي مش منهج البكالوريا المصرية، فاتشالت كلها. المحتوى الجديد هيتبني من كتب الوزارة للبكالوريا المصرية: كتاب المدرسة والأداءات والتقييمات لكل مسار. مفيش حاجة هتظهر هنا غير لما تكون منقولة من الكتاب نفسه، واللي مش هنقدر نقراه هيتكتب عليه إنه مش مقروء.</p></section>';
+}
 function quizCard() {
   var by = quizGrades(), keys = Object.keys(by), t = quizTotal(), h = '';
   if (typeof MZK !== 'undefined' && MZK.ord) keys.sort(function (a, b) { return (MZK.ord(a) - MZK.ord(b)) || (a < b ? -1 : a > b ? 1 : 0); });
@@ -382,7 +387,7 @@ function viewExams(subs) {
   if (U.qlog) return viewQlog();
   if (subs.indexOf(U.exSubj) < 0) U.exSubj = subs[0];
   var list = S.exams.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
-  var h = quizCard() + '<section class="card lift"><h2>' + (list.length ? ar(list.length) + ' جاية' : 'ضيف أول ميعاد امتحان شامل') + '</h2>';
+  var h = quizEmptyCard() + quizCard() + '<section class="card lift"><h2>' + (list.length ? ar(list.length) + ' جاية' : 'ضيف أول ميعاد امتحان شامل') + '</h2>';
   if (!list.length) h += '<p class="note">اكتب ميعاد الامتحانات الشاملة من تحت، وهتشوف كام يوم باقي.</p>';
   list.forEach(function (e) {
     var n = daysUntil(e.date);
