@@ -187,14 +187,14 @@ window.MZK_MANIFEST = [
   "id": "geo-hw1",
   "subject": "geo",
   "week": 1,
-  "bytes": 18629
+  "bytes": 18648
  },
  {
   "file": "geo-hw2.js",
   "id": "geo-hw2",
   "subject": "geo",
   "week": 2,
-  "bytes": 20791
+  "bytes": 20813
  },
  {
   "file": "geo-hw3.js",
