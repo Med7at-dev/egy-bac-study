@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mozakarty</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+<script src="i18n.js"></script>
+<script src="en.js"></script>
+<script src="library.js"></script>
+<script src="core.js"></script>
+<script src="quiz.js"></script>
+<script src="packs/register.js"></script>
+<script src="packs/manifest.js"></script>
+<script src="packs/all.js"></script>
+<script src="app.js"></script>
+<script src="assistant.js"></script>
+<script>
+window.addEventListener('load', function () {
+  var p = new URLSearchParams(location.search);
+  setTimeout(function(){ try {
+    S.profile.grade = '2'; S.profile.track = 'eng'; S.profile.elective = 'الكيمياء';
+    U.tab = p.get('tab') || 'exams'; U.sub = '';
+    render();
+    var qz = p.get('qz');
+    if (qz) {
+      var b = document.querySelector('[data-a="qzopen"][data-v="' + qz + '"]');
+      if (b) b.click(); else document.title = 'NOBTN';
+      var steps = parseInt(p.get('next') || '0', 10);
+      for (var i = 0; i < steps; i++) { var n = document.querySelector('[data-a="qznext"]'); if (n) n.click(); }
+      var walk = parseInt(p.get('walk') || '0', 10);
+      for (var w = 0; w < walk; w++) {
+        var op = document.querySelector('[data-a="qzpick"]:not([disabled])'); if (op) op.click();
+        var nb = document.querySelector('[data-a="qznext"]'); if (nb) nb.click();
+      }
+      var pk = p.get('pick');
+      if (pk !== null && pk !== '') {
+        var o = document.querySelector('[data-a="qzpick"][data-v="' + pk + '"]');
+        if (o) o.click(); else document.title = 'NOPICK';
+      }
+      if (p.get('show')) { var s = document.querySelector('[data-a="qzshow"]'); if (s) s.click(); else document.title = 'NOSHOW'; }
+    }
+    var only = p.get('only');
+    if (only) {
+      var card = document.querySelector('#page .card');
+      var grps = [].slice.call(card.querySelectorAll('.grp'));
+      var target = grps.filter(function (g) { return g.textContent.indexOf(only) >= 0; })[0];
+      if (target) {
+        var keep = [card.querySelector('h2'), card.querySelector('p.note'), target];
+        var nxt = target.nextElementSibling;
+        while (nxt && nxt.className.indexOf('row') >= 0) { keep.push(nxt); nxt = nxt.nextElementSibling; }
+        [].slice.call(card.children).forEach(function (k) { if (keep.indexOf(k) < 0) k.remove(); });
+      } else document.title = 'NOGRP';
+    }
+  } catch (e) { document.title = 'ERR ' + e.message; } }, 120);
+});
+</script>
+</body>
+</html>
