@@ -317,12 +317,12 @@ function viewQuiz() {
     }
     if (miss.length) h += '<p class="note">' + esc(lesGapTxt(miss)) + '</p>';
   }
-  h += '<div class="qtext">' + esc(bd(q.q)) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">' : '');
+  h += '<div class="qtext">' + rx(bd(q.q)) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">' : '');
   if (q.kind === 'written') {
     var done = !!(S.qlog && S.qlog[U.qz + '#' + i] && S.qlog[U.qz + '#' + i].done);
     if (!U.qshow) h += '<button class="btn" type="button" data-a="qzshow">شوف الحل</button>';
     if (U.qshow) {
-      h += '<div class="callout qok"><b>الحل</b></div><div class="why">' + bdLines(q.ans) +
+      h += '<div class="callout qok"><b>الحل</b></div><div class="why">' + supLines(q.ans) +
         (q.f ? '<div class="eq" dir="ltr">' + esc(q.f) + '</div>' : '') +
         '<p class="note">الحل ده من التطبيق مش من الوزارة. راجع ' + (q.src ? esc(q.src) : 'كتاب الوزارة صفحة ' + esc(qpg)) + '.</p></div>';
     }
@@ -342,7 +342,7 @@ function viewQuiz() {
   if (picked !== null) {
     var right = picked === q.a;
     h += '<div class="callout ' + (right ? 'qok' : 'qbad') + '"><b>' + (right ? 'صح ✓' : 'غلط ✗') + '</b> الإجابة الصح: <span class="eqi" dir="ltr">' + esc(q.o[q.a]) + '</span></div>';
-    h += '<div class="why">' + bdLines(q.w) + (q.f ? '<div class="eq" dir="ltr">' + esc(q.f) + '</div>' : '');
+    h += '<div class="why">' + supLines(q.w) + (q.f ? '<div class="eq" dir="ltr">' + esc(q.f) + '</div>' : '');
     if (q.nx && q.nx[picked] && !right) h += '<p class="note">اختيارك: ' + esc(bd(q.nx[picked])) + '</p>';
     h += '<p class="note">الإجابة والشرح من التطبيق مش من الوزارة. راجع ' + (q.src ? esc(q.src) : 'كتاب الوزارة صفحة ' + esc(qpg)) + '.</p></div>';
     h += (i + 1 < n) ? '<button class="btn" type="button" data-a="qznext">السؤال اللي بعده</button>' : '<button class="btn" type="button" data-a="qzend">خلصت الاختبار</button>';
@@ -392,6 +392,7 @@ function viewQlog() {
 
 
 function rx(s) { return esc(s).replace(/&lt;sup&gt;/g, '<sup>').replace(/&lt;\/sup&gt;/g, '</sup>'); }
+function supLines(s) { return String(s == null ? '' : s).split(/\n+/).map(function (x) { return '<p>' + rx(bd(x)) + '</p>'; }).join(''); }
 function mathLines(s) {
   return String(s == null ? '' : s).split(/\n+/).map(function (x) {
     return '<p class="math">' + rx(bd(x)) + '</p>';

@@ -24,9 +24,17 @@ window.addEventListener('load', function () {
   setTimeout(function(){ try {
     S.profile.grade = '2'; S.profile.track = p.get('track') || 'eng'; S.profile.elective = (S.profile.track === 'med' ? 'الرياضيات' : 'الكيمياء');
     U.tab = p.get('tab') || 'exams'; U.sub = '';
+    if (p.get('qzid')) { U.qz = p.get('qzid'); U.qi = parseInt(p.get('qi') || '0', 10); U.qpick = null; U.qshow = 0; }
     render();
     var les = p.get('les');
     if (les) { var lb = document.querySelector('[data-a="lesopen"][data-v="' + les + '"]'); if (lb) lb.click(); else document.title = 'NOLES'; render(); }
+    if (p.get('qzles')) {
+      var qb = document.querySelector('[data-a="qzopen"]');
+      if (qb) qb.click(); else document.title = 'NOQZ';
+      var pk2 = p.get('pick');
+      if (pk2) { var o2 = document.querySelector('[data-a="qzpick"][data-v="' + pk2 + '"]'); if (o2) o2.click(); }
+      if (p.get('show')) { var s2 = document.querySelector('[data-a="qzshow"]'); if (s2) s2.click(); }
+    }
     var qz = p.get('qz');
     if (qz) {
       var b = document.querySelector('[data-a="qzopen"][data-v="' + qz + '"]');
@@ -44,6 +52,11 @@ window.addEventListener('load', function () {
         if (o) o.click(); else document.title = 'NOPICK';
       }
       if (p.get('show')) { var s = document.querySelector('[data-a="qzshow"]'); if (s) s.click(); else document.title = 'NOSHOW'; }
+    }
+    if (p.get('qzid')) {
+      var pk3 = p.get('pick');
+      if (pk3) { var o3 = document.querySelector('[data-a="qzpick"][data-v="' + pk3 + '"]'); if (o3) o3.click(); else document.title = 'NOPICK'; }
+      if (p.get('show')) { var s3 = document.querySelector('[data-a="qzshow"]'); if (s3) s3.click(); else document.title = 'NOSHOW'; }
     }
     var only = p.get('only');
     if (only) {
