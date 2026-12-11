@@ -115,6 +115,7 @@ function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '
    entity must not be isolated. */
 var NUMTOK = /([-+\u2212]?\d+(?:[.,]\d+)?)/g;
 function bd(s) { return String(s == null ? '' : s).replace(NUMTOK, '\u2066$1\u2069'); }
+function bdLines(s) { return String(s == null ? '' : s).split(/\n+/).map(function (x) { return '<p>' + esc(bd(x)) + '</p>'; }).join(''); }
 function dkey(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
 function daysUntil(iso) { var p = iso.split('-').map(Number), n = new Date(); return Math.round((new Date(p[0], p[1] - 1, p[2]) - new Date(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); }
 function addDays(key, n) { var p = key.split('-').map(Number), d = new Date(p[0], p[1] - 1, p[2] + n); return dkey(d); }
