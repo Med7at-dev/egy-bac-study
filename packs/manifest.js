@@ -197,6 +197,13 @@ window.MZK_MANIFEST = [
   "bytes": 22062
  },
  {
+  "file": "hist-hw11.js",
+  "id": "hist-hw11",
+  "subject": "hist",
+  "week": 11,
+  "bytes": 18547
+ },
+ {
   "file": "hist-hw2.js",
   "id": "hist-hw2",
   "subject": "hist",
