@@ -445,6 +445,7 @@ function viewBookLesson() {
       h += '<div class="q"><div class="qhead"><span class="qn">' + ar(n + 1) + '</span><span>' + rx(q.q) + '</span></div>';
       if (q.o) h += '<div class="opts ro">' + q.o.map(function (o, i) { return '<div class="opt' + (i === q.a ? ' ok' : '') + '"><i>' + 'أبجد'[i] + '</i><span>' + rx(o) + '</span></div>'; }).join('') + '</div>';
       h += '<div class="qk">' + mathLines(q.ans) + '</div>';
+      if (q.note) h += '<p class="note"><b>ملاحظة التطبيق:</b> ' + rx(q.note) + '</p>';
       h += '<div class="qmeta">' + (q.src ? esc(q.src) + ' · ' : '') + 'الإجابة من عمل التطبيق</div></div>';
     });
     h += '</section>';

@@ -324,3 +324,6 @@ a.btn { text-decoration: none; }
 
 /* سطور رياضية: الاتجاه من أول حرف قوي في السطر، فالمعادلة تفضل بترتيبها المطبوع */
 .math { unicode-bidi: plaintext; text-align: start; margin: .25rem 0; }
+
+/* الأس: مقروء على شاشة الموبايل بدل ما يتقري صفر */
+.math sup, .qhead sup, .qk sup, .def sup, .tsk sup, .opts sup { font-size: max(.86em, 13px); line-height: 0; vertical-align: .38em; font-weight: 700; }
