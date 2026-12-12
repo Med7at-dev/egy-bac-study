@@ -8,6 +8,13 @@ window.MZK_MANIFEST = [
   "bytes": 9553
  },
  {
+  "file": "ass-w2.js",
+  "id": null,
+  "subject": "mathp",
+  "week": null,
+  "bytes": 9848
+ },
+ {
   "file": "ebm-hw1.js",
   "id": null,
   "subject": "mathp",
