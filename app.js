@@ -427,11 +427,11 @@ function viewBookLesson() {
       '<section class="card"><h2>الدرس في مسار تاني</h2><p class="note">الدرس ده في ' + esc(trackLabel(l.track)) + '، ومسارك ' + esc(trackLabel(myTrack)) + '. مفيش محتوى لمسارك لسه.</p></section>';
   }
   h += '<div class="backrow"><button class="pill dark" type="button" data-a="lesback">رجوع</button></div>';
-  h += '<section class="card lift"><h2>\ud83d\udcd6 ' + lesTitle(l.t) + '</h2>';
+  h += '<section class="card lift"><h2>' + lesTitle(l.t) + '</h2>';
   h += '<p class="note">' + esc(r.sub) + (l.sub ? ' · ' + esc(l.sub) : '') + ' · صفحة الكتاب ' + lnNum(l.pg) + ' (PDF ' + lnNum(l.pdf) + ')</p>';
   h += '<p class="note">الشرح والأسئلة منقولة من كتاب الوزارة، وكل واحد معاه رقم صفحته. الوزارة مش بتنشر مفتاح، فكل إجابة وشرح هنا من عمل التطبيق.</p></section>';
   if (l.sharh && l.sharh.length) {
-    h += '<section class="card"><h2>\ud83d\udcd8 الشرح من الكتاب</h2>';
+    h += '<section class="card"><h2>الشرح من الكتاب</h2>';
     l.sharh.forEach(function (x) {
       h += '<div class="def"><b>' + rx(x.h) + '</b><span>' + mathLines(x.body) + '</span>' +
         (x.pg ? '<div class="qmeta">صفحة الكتاب ' + lnNum(x.pg) + '</div>' : '') + '</div>';
@@ -439,14 +439,14 @@ function viewBookLesson() {
     h += '</section>';
   }
   if (l.safi) {
-    h += '<section class="card"><h2>\u270d\ufe0f الأداء الصفي</h2><p class="note">' + esc(l.safi.title) + (l.safi.pg ? ' · صفحة الكتاب ' + esc(l.safi.pg) : '') + '</p>';
+    h += '<section class="card"><h2>الأداء الصفي</h2><p class="note">' + esc(l.safi.title) + (l.safi.pg ? ' · صفحة الكتاب ' + esc(l.safi.pg) : '') + '</p>';
     h += '<div class="qk">' + mathLines(l.safi.given) + '</div>';
     if (l.safi.tasks && l.safi.tasks.length) h += '<ol class="tsk">' + l.safi.tasks.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ol>';
     if (l.safi.note) h += '<p class="note"><b>ملاحظة التطبيق:</b> ' + rx(l.safi.note) + '</p>';
     h += '</section>';
   }
   if (l.qs && l.qs.length) {
-    h += '<section class="card"><h2>\ud83c\udfe0 الأداء المنزلي</h2>';
+    h += '<section class="card"><h2>الأداء المنزلي</h2>';
     l.qs.forEach(function (q, n) {
       h += '<div class="q"><div class="qhead"><span class="qn">' + ar(n + 1) + '</span><span>' + rx(q.q) + '</span></div>';
       if (q.o) h += '<div class="opts ro">' + q.o.map(function (o, i) { return '<div class="opt' + (i === q.a ? ' ok' : '') + '"><i>' + 'أبجد'[i] + '</i><span>' + rx(o) + '</span></div>'; }).join('') + '</div>';
