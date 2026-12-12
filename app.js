@@ -391,7 +391,7 @@ function viewQlog() {
 }
 
 
-function rx(s) { return esc(s).replace(/&lt;sup&gt;/g, '<sup>').replace(/&lt;\/sup&gt;/g, '</sup>'); }
+function rx(s) { return esc(s).replace(/&lt;sup&gt;/g, '<sup>').replace(/&lt;\/sup&gt;/g, '</sup>').replace(/&lt;sub&gt;/g, '<sub>').replace(/&lt;\/sub&gt;/g, '</sub>'); }
 function lesTitle(t) {
   // رقم الدرس زي ما الكتاب مطبوع (١-٦): المقطع كله LTR معزول، عشان الأرقام ما تتعكسش في سطر عربي.
   return esc(String(t == null ? '' : t)).replace(/([\u0660-\u0669]+[-\u2013][\u0660-\u0669]+)/g, '<span class="ln" dir="ltr">$1</span>');
