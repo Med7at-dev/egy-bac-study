@@ -43,6 +43,13 @@ window.MZK_MANIFEST = [
   "bytes": 11696
  },
  {
+  "file": "ass-rv1.js",
+  "id": null,
+  "subject": "mathp",
+  "week": null,
+  "bytes": 17679
+ },
+ {
   "file": "ass-w1.js",
   "id": null,
   "subject": "mathp",
