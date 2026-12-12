@@ -392,6 +392,7 @@ function viewQlog() {
 
 
 function rx(s) { return esc(s).replace(/&lt;sup&gt;/g, '<sup>').replace(/&lt;\/sup&gt;/g, '</sup>').replace(/&lt;sub&gt;/g, '<sub>').replace(/&lt;\/sub&gt;/g, '</sub>'); }
+function lnNum(s) { return '<span class="ln">' + esc(String(s == null ? '' : s)) + '</span>'; }
 function lesTitle(t) {
   // رقم الدرس زي ما الكتاب مطبوع (١-٦): المقطع كله LTR معزول، عشان الأرقام ما تتعكسش في سطر عربي.
   return esc(String(t == null ? '' : t)).replace(/([\u0660-\u0669]+[-\u2013][\u0660-\u0669]+)/g, '<span class="ln" dir="ltr">$1</span>');
@@ -427,13 +428,13 @@ function viewBookLesson() {
   }
   h += '<div class="backrow"><button class="pill dark" type="button" data-a="lesback">رجوع</button></div>';
   h += '<section class="card lift"><h2>\ud83d\udcd6 ' + lesTitle(l.t) + '</h2>';
-  h += '<p class="note">' + esc(r.sub) + (l.sub ? ' · ' + esc(l.sub) : '') + ' · صفحة الكتاب ' + esc(l.pg) + ' (PDF ' + esc(l.pdf) + ')</p>';
+  h += '<p class="note">' + esc(r.sub) + (l.sub ? ' · ' + esc(l.sub) : '') + ' · صفحة الكتاب ' + lnNum(l.pg) + ' (PDF ' + lnNum(l.pdf) + ')</p>';
   h += '<p class="note">الشرح والأسئلة منقولة من كتاب الوزارة، وكل واحد معاه رقم صفحته. الوزارة مش بتنشر مفتاح، فكل إجابة وشرح هنا من عمل التطبيق.</p></section>';
   if (l.sharh && l.sharh.length) {
     h += '<section class="card"><h2>\ud83d\udcd8 الشرح من الكتاب</h2>';
     l.sharh.forEach(function (x) {
       h += '<div class="def"><b>' + rx(x.h) + '</b><span>' + mathLines(x.body) + '</span>' +
-        (x.pg ? '<div class="qmeta">صفحة الكتاب ' + esc(x.pg) + '</div>' : '') + '</div>';
+        (x.pg ? '<div class="qmeta">صفحة الكتاب ' + lnNum(x.pg) + '</div>' : '') + '</div>';
     });
     h += '</section>';
   }

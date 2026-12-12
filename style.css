@@ -327,3 +327,5 @@ a.btn { text-decoration: none; }
 
 /* الأس: مقروء على شاشة الموبايل بدل ما يتقري صفر */
 .math sup, .qhead sup, .qk sup, .def sup, .tsk sup, .opts sup { font-size: max(.86em, 13px); line-height: 0; vertical-align: .38em; font-weight: 700; }
+/* أرقام الدروس والمدى الصفحي: عزل LTR عشان ما تتعكسش في سطر عربي */
+.ln{direction:ltr;unicode-bidi:isolate;display:inline-block}
