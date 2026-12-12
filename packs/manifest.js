@@ -27,5 +27,12 @@ window.MZK_MANIFEST = [
   "subject": "mathp",
   "week": null,
   "bytes": 9015
+ },
+ {
+  "file": "ebm-hw5.js",
+  "id": null,
+  "subject": "mathp",
+  "week": null,
+  "bytes": 7481
  }
 ];
