@@ -174,5 +174,12 @@ window.MZK_MANIFEST = [
   "subject": "phys",
   "week": null,
   "bytes": 20909
+ },
+ {
+  "file": "phys-7-1.js",
+  "id": null,
+  "subject": "phys",
+  "week": null,
+  "bytes": 20248
  }
 ];
