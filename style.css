@@ -329,3 +329,31 @@ a.btn { text-decoration: none; }
 .math sup, .qhead sup, .qk sup, .def sup, .tsk sup, .opts sup { font-size: max(.86em, 13px); line-height: 0; vertical-align: .38em; font-weight: 700; }
 /* أرقام الدروس والمدى الصفحي: عزل LTR عشان ما تتعكسش في سطر عربي */
 .ln{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+.flink{background:none;border:0;padding:0;color:var(--ink2);font:inherit;text-decoration:underline;cursor:pointer}
+
+.why p:dir(ltr), .why p.lat{direction:ltr;text-align:left;unicode-bidi:isolate}
+.resbig{display:flex;align-items:baseline;gap:.5rem;margin:.2rem 0 .8rem}
+.resbig b{font-size:2.4rem;color:#b06a2c}
+.resrow{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-bottom:.6rem}
+.resrow div{background:#f7f1e7;border-radius:12px;padding:.6rem;text-align:center}
+.resrow b{display:block;font-size:1.4rem}
+.resrow span{font-size:.8rem;color:#6b6257}
+#qzclock,.clock{display:inline-block;direction:ltr;unicode-bidi:isolate;font-size:12px;font-weight:700;color:#b06a2c;background:#f7f1e7;border-radius:8px;padding:1px 8px;margin:0 4px;font-variant-numeric:tabular-nums;line-height:1.6;position:static;float:none}
+/* exam screen refresh */
+.card.lift h2{letter-spacing:0}
+.qtext{font-size:1.05rem;line-height:1.9;margin:.4rem 0 .9rem}
+.opts{display:grid;gap:.55rem;margin:.2rem 0 .9rem}
+.opt{border:1.5px solid #e6dccb;border-radius:14px;background:#fff;padding:.85rem .9rem;display:flex;align-items:center;gap:.6rem;transition:border-color .15s,background .15s,transform .08s}
+.opt:active{transform:scale(.995)}
+.opt i{flex:0 0 30px;height:30px;border-radius:50%;background:#f2ead9;color:#8a6a3d;display:grid;place-items:center;font-style:normal;font-weight:700}
+.opt.ok{border-color:#8fbf9a;background:#f2f9f3}
+.opt.ok i{background:#dff0e2;color:#2f6b3d}
+.opt.bad{border-color:#e0a6a0;background:#fdf4f3}
+.opt.bad i{background:#f8dedb;color:#9b3a32}
+.opt:disabled{opacity:1}
+.why{border-radius:14px;border:1px solid #ece2d2}
+.resbig b{letter-spacing:-.02em}
+.callout.qok{border-radius:14px}
+.qbar{height:6px;background:#efe6d6;border-radius:99px;overflow:hidden;margin:.1rem 0 .9rem}
+.qbar i{display:block;height:100%;background:linear-gradient(90deg,#c98b45,#b06a2c);border-radius:99px;transition:width .25s}

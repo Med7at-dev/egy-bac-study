@@ -370,6 +370,7 @@ EN = {
   "الجوكر": "Joker",
   "الحفظ على الموبايل": "Saved on your phone",
   "الخصوصية": "Privacy",
+  "إيه اللي بيتسجل وإيه اللي لأ": "What is and is not recorded",
   "الدرجة": "Grade",
   "الدرس اللي تعلّمه خلصان بيظهر للمراجعة بعد يوم، وبعدين بعد أسبوع. لما تراجعه دوس المربع جنبه في «وقت المراجعة».": "A lesson you mark done shows for review after a day, then after a week. When you review it, tick the box next to it in Review time.",
   "الدروس اللي بتغلط فيها": "Lessons you get wrong",
