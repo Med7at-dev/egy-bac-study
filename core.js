@@ -22,13 +22,63 @@ var TRACKS = [
 var GRADE1 = ['اللغة العربية', 'لغة أجنبية أولى (إنجليزي)', 'تاريخ مصر', 'الرياضيات', 'العلوم المتكاملة', 'الفلسفة والمنطق', 'لغة أجنبية تانية (مثلاً فرنسي)', 'البرمجة والذكاء الاصطناعي', 'التربية الدينية'];
 var FOCUS = [25, 45, 60];
 
+// ===== حالة التخزين: الحفظ لو فشل لازم يبان، مش يتقال إنه اتحفظ =====
+var STORE_BAR = null, STORE_MSG = '', STORE_SAVEFAIL = false, STORE_HIDE_T = null;
+function storeT(x) { try { return (typeof i18nT === 'function') ? i18nT(x) : x; } catch (e) { return x; } }
+function storeBar(msg, ok) {
+  try {
+    if (!msg || !document || !document.body) {
+      if (msg && document && document.addEventListener) document.addEventListener('DOMContentLoaded', function () { storeBar(msg, ok); });
+      return;
+    }
+    if (!STORE_BAR) {
+      STORE_BAR = document.createElement('div');
+      STORE_BAR.setAttribute('role', 'alert');
+      STORE_BAR.setAttribute('aria-live', 'assertive');
+      STORE_BAR.dir = 'rtl';
+      STORE_BAR.style.cssText = 'position:fixed;z-index:9999;left:8px;right:8px;top:8px;display:flex;align-items:flex-start;gap:10px;padding:11px 13px;border-radius:14px;font:600 14px/1.65 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#f6ecdc;box-shadow:0 10px 30px rgba(0,0,0,.35);border:1px solid rgba(246,236,220,.28)';
+      var tx = document.createElement('div');
+      tx.className = 'storebar-txt';
+      tx.style.flex = '1';
+      var bt = document.createElement('button');
+      bt.type = 'button';
+      bt.textContent = storeT('تمام');
+      bt.setAttribute('aria-label', storeT('إخفاء التنبيه'));
+      bt.style.cssText = 'flex:none;border:0;border-radius:9px;background:rgba(246,236,220,.16);color:inherit;font:inherit;font-weight:700;padding:5px 10px;cursor:pointer';
+      bt.onclick = function () { try { STORE_BAR.style.display = 'none'; } catch (e) {} };
+      STORE_BAR.appendChild(tx);
+      STORE_BAR.appendChild(bt);
+      document.body.appendChild(STORE_BAR);
+    }
+    if (STORE_MSG !== msg) {
+      var el = STORE_BAR.querySelector('.storebar-txt');
+      if (el) el.textContent = msg;
+      STORE_MSG = msg;
+    }
+    STORE_BAR.style.background = ok ? '#2f5b4e' : '#8a4a22';
+    STORE_BAR.style.display = 'flex';
+    if (STORE_HIDE_T) { clearTimeout(STORE_HIDE_T); STORE_HIDE_T = null; }
+    if (ok) STORE_HIDE_T = setTimeout(function () { try { STORE_BAR.style.display = 'none'; } catch (e) {} }, 5000);
+  } catch (e) {}
+}
 // ===== الحفظ على الموبايل =====
 var KEY = 'egy-bac-study.v1';
 var S = { settings: { study: { on: false, t: '17:00' }, exam: { on: true }, focus: { on: true }, usage: { on: false, h: 4 }, dnd: { on: false }, alarm: { on: true } }, sess: {}, profile: { grade: '', track: '', elective: '', electives: {}, custom: [] }, tasks: [], exams: [], mins: {}, lessons: {}, notes: [], mist: [], rem: [], smins: {}, stop: {}, jk: {}, mg: {}, papers: [], auto: { b: 90 }, todos: [], quiz: {}, qlog: {} };
-var APP_VERSION = '1.2.7';
+var APP_VERSION = '1.2.8';
 // عنوان استقبال الاقتراحات والشكاوى
 var FEEDBACK_TO = 'mimoprograming847@gmail.com';
-try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) { for (var k in S) if (saved[k] !== undefined) S[k] = saved[k]; } } catch (e) {}
+var STORE_RAW = null;
+try { STORE_RAW = localStorage.getItem(KEY); }
+catch (e) { storeBar(storeT('المتصفح مش سايب التطبيق يقرا ولا يحفظ على جهازك، فأي حاجة بتعملها هنا مش هتتحفظ.'), false); }
+if (STORE_RAW) {
+  try {
+    var saved = JSON.parse(STORE_RAW);
+    if (saved && typeof saved === 'object') { for (var k in S) if (saved[k] !== undefined) S[k] = saved[k]; }
+  } catch (e) {
+    try { localStorage.setItem(KEY + '.corrupt', STORE_RAW); } catch (e2) {}
+    storeBar(storeT('البيانات المحفوظة على جهازك اتلفت ومقدرناش نقراها، فالتطبيق فتح من الأول. سيبنا نسخة من القديم في نفس المتصفح باسم egy-bac-study.v1.corrupt.'), false);
+  }
+}
 S.lessons = (S.lessons && typeof S.lessons === 'object') ? S.lessons : {}; S.notes = Array.isArray(S.notes) ? S.notes : []; S.mist = Array.isArray(S.mist) ? S.mist : []; S.rem = Array.isArray(S.rem) ? S.rem : []; S.smins = S.smins || {}; S.stop = S.stop || {}; S.jk = (S.jk && typeof S.jk === 'object') ? S.jk : {}; S.mg = (S.mg && typeof S.mg === 'object') ? S.mg : {}; S.papers = Array.isArray(S.papers) ? S.papers : []; S.todos = Array.isArray(S.todos) ? S.todos : []; S.auto = (S.auto && typeof S.auto === 'object') ? S.auto : { b: 90 }; S.mins = S.mins || {}; S.exams = S.exams || []; S.tasks = S.tasks || [];
 S.settings = S.settings || {}; ['study', 'exam', 'focus', 'usage', 'dnd', 'alarm'].forEach(function (k) { if (!S.settings[k]) S.settings[k] = { study: { on: false, t: '17:00' }, exam: { on: true }, focus: { on: true }, usage: { on: false, h: 4 }, dnd: { on: false }, alarm: { on: true } }[k]; });
 var THEMES = [['classic', 'كلاسيك', ['#1f3a33', '#faf6f0', '#b0702f']], ['light', 'فاتح', ['#26485a', '#f6f8fa', '#2f7f86']], ['dark', 'داكن', ['#1d3530', '#12161a', '#c98a4b']], ['sea', 'بحري', ['#12394a', '#f1f6f7', '#2a8c99']], ['rose', 'ورد هادئ', ['#4a2c33', '#fbf3f2', '#b0702f']], ['auto', 'حسب الجهاز', ['#1f3a33', '#12161a', '#c98a4b']]];
@@ -41,7 +91,19 @@ function applyTheme() {
 }
 applyTheme();
 try { if (window.matchMedia) matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { if (S.settings.theme === 'auto') applyTheme(); }); } catch (e) {}
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} syncAndroid(); }
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch (e) {
+    if (!STORE_SAVEFAIL) {
+      STORE_SAVEFAIL = true;
+      storeBar(storeT('مش قادر أحفظ على جهازك. المساحة على الموبايل غالبًا مليانة أو التخزين مقفول، فأي حاجة بتعملها دلوقتي ممكن تضيع لما تقفل التطبيق.'), false);
+    }
+    syncAndroid();
+    return;
+  }
+  if (STORE_SAVEFAIL) { STORE_SAVEFAIL = false; storeBar(storeT('الحفظ شغال تاني على جهازك.'), true); }
+  syncAndroid();
+}
 function cfgOut() { return { settings: S.settings, exams: S.exams, rem: remEvents(S, new Date()), stop: S.stop }; }
 function syncAndroid() {
   try { if (window.Android && Android.sync) Android.sync(JSON.stringify(cfgOut())); else swPost({ type: 'cfg', cfg: cfgOut() }); } catch (e) {}
