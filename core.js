@@ -36,15 +36,24 @@ function storeBar(msg, ok) {
       STORE_BAR.setAttribute('role', 'alert');
       STORE_BAR.setAttribute('aria-live', 'assertive');
       STORE_BAR.dir = 'rtl';
-      STORE_BAR.style.cssText = 'position:fixed;z-index:9999;left:8px;right:8px;top:8px;display:flex;align-items:flex-start;gap:10px;padding:11px 13px;border-radius:14px;font:600 14px/1.65 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#f6ecdc;box-shadow:0 10px 30px rgba(0,0,0,.35);border:1px solid rgba(246,236,220,.28)';
+      STORE_BAR.style.cssText = [
+        'position:fixed', 'z-index:9999', 'inset:0.5rem 0.5rem auto 0.5rem',
+        'display:flex', 'flex-wrap:wrap', 'align-items:flex-start', 'gap:0.6rem',
+        'box-sizing:border-box', 'max-width:34rem', 'margin-inline:auto',
+        'padding:0.8rem 0.95rem', 'border-radius:0.9rem',
+        'font:600 0.875rem/1.7 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif',
+        'color:#f6ecdc', 'box-shadow:0 10px 30px rgba(0,0,0,.35)',
+        'border:1px solid rgba(246,236,220,.28)',
+        'max-height:calc(100vh - 1rem)', 'overflow:auto'
+      ].join(';');
       var tx = document.createElement('div');
       tx.className = 'storebar-txt';
-      tx.style.flex = '1';
+      tx.style.cssText = 'flex:1 1 12rem;min-width:0;overflow-wrap:anywhere;word-break:break-word';
       var bt = document.createElement('button');
       bt.type = 'button';
       bt.textContent = storeT('تمام');
       bt.setAttribute('aria-label', storeT('إخفاء التنبيه'));
-      bt.style.cssText = 'flex:none;border:0;border-radius:9px;background:rgba(246,236,220,.16);color:inherit;font:inherit;font-weight:700;padding:5px 10px;cursor:pointer';
+      bt.style.cssText = 'flex:0 0 auto;align-self:flex-start;border:0;border-radius:0.6rem;background:rgba(246,236,220,.16);color:inherit;font:inherit;font-weight:700;padding:0.35rem 0.7rem;cursor:pointer';
       bt.onclick = function () { try { STORE_BAR.style.display = 'none'; } catch (e) {} };
       STORE_BAR.appendChild(tx);
       STORE_BAR.appendChild(bt);
@@ -64,7 +73,7 @@ function storeBar(msg, ok) {
 // ===== الحفظ على الموبايل =====
 var KEY = 'egy-bac-study.v1';
 var S = { settings: { study: { on: false, t: '17:00' }, exam: { on: true }, focus: { on: true }, usage: { on: false, h: 4 }, dnd: { on: false }, alarm: { on: true } }, sess: {}, profile: { grade: '', track: '', elective: '', electives: {}, custom: [] }, tasks: [], exams: [], mins: {}, lessons: {}, notes: [], mist: [], rem: [], smins: {}, stop: {}, jk: {}, mg: {}, papers: [], auto: { b: 90 }, todos: [], quiz: {}, qlog: {} };
-var APP_VERSION = '1.2.8';
+var APP_VERSION = '1.2.9';
 // عنوان استقبال الاقتراحات والشكاوى
 var FEEDBACK_TO = 'mimoprograming847@gmail.com';
 var STORE_RAW = null;

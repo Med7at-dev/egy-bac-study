@@ -315,6 +315,7 @@ a.btn { text-decoration: none; }
 .qla.bad { color: #a4503f; }
 
 .qimg { width: 100%; height: auto; border-radius: 12px; margin: .4rem 0 .6rem; background: #fff; }
+.qsrc { font-size: .72rem; color: #8b8377; margin: -.2rem 0 .55rem; letter-spacing: 0; }
 
 /* درس الكتاب: قائمة مهام الأداء الصفي واختيارات للقراءة فقط */
 .tsk { margin: 8px 34px 0 0; padding-inline-start: 1.1em; color: var(--ink); font-size: 14px; }
@@ -357,3 +358,10 @@ a.btn { text-decoration: none; }
 .callout.qok{border-radius:14px}
 .qbar{height:6px;background:#efe6d6;border-radius:99px;overflow:hidden;margin:.1rem 0 .9rem}
 .qbar i{display:block;height:100%;background:linear-gradient(90deg,#c98b45,#b06a2c);border-radius:99px;transition:width .25s}
+/* مجموعات أسئلة الدرس واختيار الورقة في الاختبار */
+.qjump{display:flex;flex-wrap:wrap;gap:6px;margin:.55rem 0 .2rem}
+.jbtn{font:inherit;font-size:.87rem;min-height:38px;padding:4px 11px;border-radius:12px;border:1px solid var(--line);background:var(--field);color:var(--head);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:transform .15s,background .2s}
+.jbtn b{font-size:.75rem;font-weight:600;opacity:.72}
+.jbtn:active{transform:scale(.96)}
+section.card[id^="qsec"]{scroll-margin-top:64px}
+:root[data-theme="dark"] .jbtn{color:var(--ink)}

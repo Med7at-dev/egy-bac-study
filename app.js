@@ -319,8 +319,92 @@ function qzMins(l) {
   (l.qs || []).forEach(function (q) { if (q.kind === 'written') wr++; else mcq++; });
   var secs = mcq * 45 + wr * 180;
   var mins = Math.ceil(secs / 300) * 5;
-  if (mins > 120) mins = 120;
   return Math.max(20, mins);
+}
+function qzMinsTxt(m) {
+  if (m < 90) return ar(m) + ' دقيقة';
+  var hh = Math.floor(m / 60), mm = m % 60;
+  return ar(hh) + ' ساعة' + (mm ? ' و' + ar(mm) + ' دقيقة' : '');
+}
+// ورقة الوزارة من سطر المصدر: بنشيل رقم الصفحة و«(تابع)» عشان أسئلة الورقة الواحدة تفضل مجموعة واحدة
+function srcSheet(s) {
+  s = String(s || '');
+  var i = s.indexOf(' · ');
+  var lab = i > 0 ? s.slice(0, i) : s;
+  return lab.replace(/\s*\(تابع\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function isAppSrc(s) { return /إعداد التطبيق/.test(String(s || '')); }
+// اللي بيظهر للطالب: من غير أي إشارة لمين كتب السؤال
+function srcShow(q) {
+  var t = String((q && q.src) || '');
+  if (!t || isAppSrc(t)) return '';
+  return t.replace(/\s*·\s*الإجابة من (عمل|إعداد) التطبيق\s*/g, '').replace(/\s*·\s*إجابته من التطبيق\s*/g, '').trim();
+}
+function noteShow(t) {
+  var x = String(t || '');
+  if (!/من (إعداد|عمل) التطبيق/.test(x)) return x;
+  return 'أسئلة هذا الدرس منقولة من كتاب الوزارة وكتاب الأدوات والتقييمات، ومرتبة زي الكتاب. راجع معلمك في أي إجابة تشك فيها.';
+}
+function safiNoteShow(t) {
+  var x = String(t || '');
+  return /من (إعداد|عمل) التطبيق/.test(x) ? '' : x;
+}
+function srcPage1(q) { var m = /صفحة\s*([٠-٩0-9]+)/.exec(String((q && q.src) || '')); return m ? m[1] : ''; }
+// الورقة بتتعرف باسمها وصفحتها: الكتاب بيكرر اسم الورقة في «تابع» على صفحة تانية،
+// ولو اتجمعوا في مجموعة واحدة بيتلخبط الترتيب والاختبار الجزئي
+function srcSheetKey(q) { if (isAppSrc(q && q.src)) return 'app'; var p = srcPage1(q); return srcSheet(q && q.src) + (p ? '@' + p : ''); }
+function srcKeyLabel(k) { if (k === 'app') return 'أسئلة إضافية'; var i = String(k).lastIndexOf('@'); return i > 0 ? String(k).slice(0, i) : String(k); }
+function srcKeyPage(k) { var i = String(k).lastIndexOf('@'); return i > 0 ? String(k).slice(i + 1) : ''; }
+function srcPages(qs) {
+  var out = [];
+  qs.forEach(function (q) {
+    var m = /صفحة\s*([٠-٩0-9]+)/.exec(String((q && q.src) || ''));
+    if (m && out.indexOf(m[1]) < 0) out.push(m[1]);
+  });
+  return out;
+}
+// مجموعات متتالية زي ترتيب الكتاب؛ نفس الورقة لو رجعت تاني بتتكتب «(تابع)»
+function qSections(qs) {
+  var secs = [], seen = {};
+  (qs || []).forEach(function (q, i) {
+    var k = srcSheetKey(q), last = secs[secs.length - 1];
+    if (last && last.key === k) { last.items.push(i); return; }
+    var cont = !!seen[k];
+    seen[k] = 1;
+    secs.push({ key: k, app: k === 'app', cont: cont, items: [i] });
+  });
+  return secs;
+}
+// اختيارات الاختبار: ورقة ورقة، والمجموعة اللي من إعدادنا في الآخر
+function qzScopes(l) {
+  var out = [], by = {};
+  ((l && l.qs) || []).forEach(function (q) {
+    var k = srcSheetKey(q);
+    if (!by[k]) { by[k] = { key: k, app: k === 'app', n: 0, pg: '' }; out.push(by[k]); }
+    by[k].n++;
+    if (!by[k].pg) by[k].pg = srcKeyPage(k);
+  });
+  return out;
+}
+function qzScopeLabel(s) {
+  if (s.app) return 'أسئلة إضافية';
+  return srcKeyLabel(s.key) + (s.pg ? ' · ص' + s.pg : '');
+}
+function qzCur() {
+  var r = quizLesson(U.qz);
+  if (!r || !U.qscope) return r;
+  var qs = (r.l.qs || []).filter(function (q) { return srcSheetKey(q) === U.qscope; });
+  var l = {}, k;
+  for (k in r.l) l[k] = r.l[k];
+  l.qs = qs;
+  return { sub: r.sub, src: r.src, l: l };
+}
+function qzKey() { return String(U.qz || '') + (U.qscope ? '@' + U.qscope : ''); }
+function qzScopeName() {
+  if (!U.qscope) return '';
+  if (U.qscope === 'app') return 'أسئلة إضافية';
+  var sc = qzScopes(quizLesson(U.qz).l).filter(function (x) { return x.key === U.qscope; })[0];
+  return sc ? qzScopeLabel(sc) : U.qscope;
 }
 function qzClock() {
   var el = document.getElementById('qzclock');
@@ -335,7 +419,7 @@ function viewQuizResults(r) {
   var mcq = 0, right = 0, wrong = 0, blank = 0, wTot = 0, wDone = 0;
   qs.forEach(function (q, i) {
     var a = ans[i];
-    if (q.kind === 'written') { wTot++; if (log[U.qz + '#' + i] && log[U.qz + '#' + i].done) wDone++; return; }
+    if (q.kind === 'written') { wTot++; if (log[qzKey() + '#' + i] && log[qzKey() + '#' + i].done) wDone++; return; }
     mcq++;
     if (a === undefined || a === null) blank++;
     else if (a === q.a) right++; else wrong++;
@@ -350,20 +434,30 @@ function viewQuizResults(r) {
     '<button class="btn" type="button" data-a="qzagain">جرّبه تاني</button> <button class="btn sec" type="button" data-a="qzback">رجوع</button></section>';
 }
 function viewQuiz() {
-  var r = quizLesson(U.qz);
+  var r = qzCur();
   if (!r) return '<p class="note">الاختبار مش موجود.</p>';
   if (U.qdone) return viewQuizResults(r);
   if (!U.qstarted) {
-    var mm = qzMins(r.l), nq = (r.l.qs || []).length;
-    return '<section class="card lift"><h2>' + esc(lesTitle(r.l.t)) + '</h2>' +
-      '<p class="note">' + esc(r.sub) + ' · ' + ar(nq) + ' سؤال</p>' +
-      '<div class="resrow"><div><b>' + ar(mm) + '</b><span>دقيقة مقترحة</span></div></div>' +
+    var mm = qzMins(r.l), nq = (r.l.qs || []).length, scopes = qzScopes(quizLesson(U.qz).l);
+    var h0 = '<section class="card lift"><h2>' + esc(lesTitle(r.l.t)) + '</h2>' +
+      '<p class="note">' + esc(r.sub) + (U.qscope ? ' · ' + esc(qzScopeName()) : '') + ' · ' + qCount(nq) + '</p>' +
+      '<p class="note">الوقت المقترح: <b>' + qzMinsTxt(mm) + '</b></p>' +
       '<p class="note">الوقت المقترح محسوب من نوع الأسئلة: الاختيار دقيقة إلا ربع، والمقالي ٣ دقايق.</p>' +
-      '<button class="btn" type="button" data-a="qzstart">ابدأ الاختبار</button> <button class="btn sec" type="button" data-a="qzback">رجوع</button></section>';
+      '<button class="btn" type="button" data-a="qzstart">ابدأ الاختبار</button> ' +
+      (U.qscope ? '<button class="btn sec" type="button" data-a="qzall">اختبار الدرس كله</button> ' : '') +
+      '<button class="btn sec" type="button" data-a="qzback">رجوع</button>';
+    var scPick = scopes.filter(function (s) { return s.n >= 5; });
+    if (!U.qscope && scPick.length > 1) {
+      h0 += '<div class="label">أو اختبر ورقة لوحدها</div><div class="qjump">' + scPick.map(function (s) {
+        return '<button class="jbtn" type="button" data-a="qzscope" data-v="' + esc(s.key) + '">' +
+          esc(qzScopeLabel(s)) + ' <b>(' + ar(s.n) + ')</b></button>';
+      }).join('') + '</div>';
+    }
+    return h0 + '</section>';
   }
   var l = r.l, n = l.qs.length, i = U.qi || 0, q = l.qs[i], picked = (U.qpick === null || U.qpick === undefined) ? null : U.qpick, sub = !!U.qsub;
   if (!q) { U.qz = ''; return '<p class="note">خلصت الاختبار.</p>'; }
-  var h = '<section class="card lift"><h2>📝 اختبار على ' + lesTitle(l.t) + '</h2>';
+  var h = '<section class="card lift"><h2>📝 اختبار على ' + lesTitle(l.t) + (U.qscope ? ' — ' + esc(qzScopeName()) : '') + '</h2>';
   h += '<p class="note">' + esc(r.sub) + ' · سؤال ' + ar(i + 1) + ' من ' + ar(n) + ' · <span id="qzclock" class="clock">—</span></p>';
   h += '<div class="qbar"><i style="width:' + Math.round(((i + 1) * 100) / Math.max(1, n)) + '%"></i></div>';
   if (U.qtimeup) h += '<div class="callout qbad"><b>انتهى الوقت.</b> إجاباتك لسه محفوظة. سلّم الاختبار أو كمّل لو المسموح.</div>';
@@ -381,9 +475,9 @@ function viewQuiz() {
     }
     if (miss.length) h += '<p class="note">' + esc(lesGapTxt(miss)) + '</p>';
   }
-  h += '<div class="qtext">' + rx(bd(q.q)) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">' : '');
+  h += '<div class="qtext">' + rx(bd(q.q)) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">' : '') + (srcShow(q) ? '<div class="qsrc">' + esc(srcShow(q)) + '</div>' : '');
   if (q.kind === 'written') {
-    var done = !!(S.qlog && S.qlog[U.qz + '#' + i] && S.qlog[U.qz + '#' + i].done);
+    var done = !!(S.qlog && S.qlog[qzKey() + '#' + i] && S.qlog[qzKey() + '#' + i].done);
     if (sub && !U.qshow) h += '<button class="btn" type="button" data-a="qzshow">شوف الإجابة</button>';
     if (U.qshow) {
       h += '<div class="label">الإجابة</div><div class="why">' + supLines(q.ans) +
@@ -498,6 +592,7 @@ function viewBookLesson() {
   h += '<div class="backrow"><button class="pill dark" type="button" data-a="lesback">رجوع</button></div>';
   h += '<section class="card lift"><h2>' + lesTitle(l.t) + '</h2>';
   h += '<p class="note">' + esc(r.sub) + (l.sub ? ' · ' + esc(l.sub) : '') + '</p>';
+  if (noteShow(l.note)) h += '<p class="note">' + rx(noteShow(l.note)) + '</p>';
   h += '</section>';
   if (l.sharh && l.sharh.length) {
     h += '<section class="card"><h2>الشرح</h2>';
@@ -511,19 +606,44 @@ function viewBookLesson() {
     h += '<section class="card"><h2>خطوات الحل</h2><p class="note">' + esc(l.safi.title) + '</p>';
     h += '<div class="qk">' + mathLines(l.safi.given) + '</div>';
     if (l.safi.tasks && l.safi.tasks.length) h += '<ol class="tsk">' + l.safi.tasks.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ol>';
-    if (l.safi.note) h += '<p class="note">' + rx(l.safi.note) + '</p>';
+    if (safiNoteShow(l.safi.note) && !l.note) h += '<p class="note">' + rx(safiNoteShow(l.safi.note)) + '</p>';
     h += '</section>';
   }
   if (l.qs && l.qs.length) {
-    h += '<section class="card"><h2>الأداء المنزلي</h2>';
-    l.qs.forEach(function (q, n) {
-      h += '<div class="q"><div class="qhead"><span class="qn">' + ar(n + 1) + '</span><span>' + rx(q.q) + '</span></div>';
-      if (q.o) h += '<div class="opts ro">' + q.o.map(function (o, i) { return '<div class="opt' + (i === q.a ? ' ok' : '') + '"><i>' + 'أبجد'[i] + '</i><span>' + rx(o) + '</span></div>'; }).join('') + '</div>';
-      if (q.ans) h += '<div class="label">الإجابة</div><div class="why">' + mathLines(q.ans) + '</div>';
-      if (q.note) h += '<p class="note">' + rx(q.note) + '</p>';
-      h += '</div>';
-    });
-    h += '</section>';
+    var hasSrc = l.qs.some(function (q) { return !!q.src; });
+    var qItemHtml = function (q, n) {
+      var o = '<div class="q"><div class="qhead"><span class="qn">' + ar(n + 1) + '</span><span>' + rx(q.q) + '</span></div>';
+      if (q.img) o += '<img class="qimg" src="' + esc(q.img) + '" alt="شكل السؤال زي ما هو في ورقة الوزارة">';
+      if (srcShow(q)) o += '<div class="qsrc">' + esc(srcShow(q)) + '</div>';
+      if (q.o) o += '<div class="opts ro">' + q.o.map(function (x, i) { return '<div class="opt' + (i === q.a ? ' ok' : '') + '"><i>' + 'أبجد'[i] + '</i><span>' + rx(x) + '</span></div>'; }).join('') + '</div>';
+      if (q.ans) o += '<div class="label">الإجابة</div><div class="why">' + mathLines(q.ans) + '</div>';
+      if (q.note) o += '<p class="note">' + rx(q.note) + '</p>';
+      return o + '</div>';
+    };
+    if (hasSrc) {
+      var secs = qSections(l.qs);
+      h += '<section class="card" id="qnav"><h2>أسئلة الدرس · ' + qCount(l.qs.length) + '</h2>' +
+        '<p class="note">الأسئلة بترتيب الكتاب: كل ورقة من أوراق الوزارة لوحدها.</p>' +
+        '<div class="qjump">' + secs.map(function (sec, k) {
+          var np = srcPages(sec.items.map(function (i) { return l.qs[i]; }));
+          return '<button class="jbtn" type="button" data-a="qjump" data-v="' + k + '">' +
+            esc(sec.app ? 'أسئلة إضافية' : srcKeyLabel(sec.key) + (np.length ? ' · ص' + np.join('،') : '') + (sec.cont ? ' (تابع)' : '')) +
+            ' <b>(' + ar(sec.items.length) + ')</b></button>';
+        }).join('') + '</div></section>';
+      secs.forEach(function (sec, k) {
+        var sq = sec.items.map(function (i) { return l.qs[i]; }), pgs = srcPages(sq);
+        h += '<section class="card" id="qsec' + k + '"><h2>' +
+          esc(sec.app ? 'أسئلة إضافية' : srcKeyLabel(sec.key) + (sec.cont ? ' (تابع)' : '')) + '</h2>' +
+          '<p class="note">' + qCount(sec.items.length) +
+          (sec.app ? '' : (pgs.length ? ' · كتاب الوزارة صفحة ' + pgs.join(' و ') : '')) + '</p>';
+        sec.items.forEach(function (i) { h += qItemHtml(l.qs[i], i); });
+        h += '</section>';
+      });
+    } else {
+      h += '<section class="card"><h2>الأداء المنزلي</h2>';
+      l.qs.forEach(function (q, n) { h += qItemHtml(q, n); });
+      h += '</section>';
+    }
   }
   return h;
 }
@@ -706,7 +826,7 @@ function viewLesson() {
   if (c && c.qs && c.qs.length) {
     h += c.qs.map(function (q, n) {
       return '<div class="q"><div class="qhead"><span class="qn">' + ar(n + 1) + '</span><span>' + esc(q.t) + '</span></div>' +
-        (q.k ? '<div class="qk">الإجابة: ' + esc(q.k) + '</div>' : '<div class="qk na">الإجابة من التطبيق، راجعها من الكتاب.</div>') +
+        (q.k ? '<div class="qk">الإجابة: ' + esc(q.k) + '</div>' : '<div class="qk na">الإجابة مش متاحة هنا، راجعها من الكتاب.</div>') +
         '</div>';
     }).join('');
   } else h += '<p class="note">مش متاح لحد دلوقتي.</p>';
@@ -798,11 +918,11 @@ document.addEventListener('click', function (e) {
   else if (a === 'lx') U.lx = (U.lx === v ? '' : v);
   else if (a === 'cl') { U.csub = b.dataset.s; U.clid = v; window.scrollTo(0, 0); }
   else if (a === 'clback') { U.clid = ''; U.csub = ''; window.scrollTo(0, 0); }
-  else if (a === 'qzopen') { U.qz = v; U.qi = 0; U.qpick = null; U.qshow = 0; U.qsub = false; U.qdone = false; U.qans = {}; U.qstarted = false; U.qdeadline = 0; U.qtimeup = false; window.scrollTo(0, 0); }
+  else if (a === 'qzopen') { U.qz = v; U.qscope = ''; U.qi = 0; U.qpick = null; U.qshow = 0; U.qsub = false; U.qdone = false; U.qans = {}; U.qstarted = false; U.qdeadline = 0; U.qtimeup = false; window.scrollTo(0, 0); }
   else if (a === 'lesopen') { U.les = v; window.scrollTo(0, 0); }
   else if (a === 'lesback') { U.les = ''; window.scrollTo(0, 0); }
   else if (a === 'qzpick') {
-    var qr = quizLesson(U.qz), qq = qr && qr.l.qs[U.qi];
+    var qr = qzCur(), qq = qr && qr.l.qs[U.qi];
     if (qq && !U.qsub) {
       U.qpick = parseInt(v, 10);
       if (!U.qans) U.qans = {};
@@ -811,16 +931,19 @@ document.addEventListener('click', function (e) {
       if (!S.quiz[U.qz]) S.quiz[U.qz] = { n: 0, ok: 0 };
       S.quiz[U.qz].n++; if (U.qpick === qq.a) S.quiz[U.qz].ok++;
       if (!S.qlog) S.qlog = {};
-      S.qlog[U.qz + '#' + U.qi] = { o: U.qpick, ok: (U.qpick === qq.a) ? 1 : 0, t: Date.now() };
+      S.qlog[qzKey() + '#' + U.qi] = { o: U.qpick, ok: (U.qpick === qq.a) ? 1 : 0, t: Date.now() };
       save();
     }
   }
   else if (a === 'qzsub') { U.qsub = true; U.qshow = 0; }
-  else if (a === 'qzstart') { U.qstarted = true; U.qdeadline = Date.now() + qzMins(quizLesson(U.qz).l) * 60000; U.qstart = Date.now(); U.qtimeup = false; window.scrollTo(0, 0); }
+  else if (a === 'qzstart') { U.qstarted = true; U.qdeadline = Date.now() + qzMins(qzCur().l) * 60000; U.qstart = Date.now(); U.qtimeup = false; window.scrollTo(0, 0); }
+  else if (a === 'qzscope') { U.qscope = v; U.qi = 0; U.qpick = null; U.qshow = 0; U.qsub = false; U.qdone = false; U.qans = {}; U.qstarted = true; U.qdeadline = Date.now() + qzMins(qzCur().l) * 60000; U.qstart = Date.now(); U.qtimeup = false; window.scrollTo(0, 0); }
+  else if (a === 'qzall') { U.qscope = ''; U.qstarted = false; U.qi = 0; U.qpick = null; U.qshow = 0; U.qsub = false; U.qdone = false; U.qans = {}; U.qdeadline = 0; U.qtimeup = false; window.scrollTo(0, 0); }
+  else if (a === 'qjump') { setTimeout(function () { var qsec = document.getElementById('qsec' + v); if (qsec) qsec.scrollIntoView({ block: 'start' }); }, 0); }
   else if (a === 'qzshow') { U.qshow = 1; }
   else if (a === 'qzdone') {
     if (!S.qlog) S.qlog = {};
-    var dk2 = U.qz + '#' + U.qi, cur = S.qlog[dk2];
+    var dk2 = qzKey() + '#' + U.qi, cur = S.qlog[dk2];
     S.qlog[dk2] = { done: cur && cur.done ? 0 : 1, t: Date.now() };
     save();
   }
@@ -829,7 +952,7 @@ document.addEventListener('click', function (e) {
   else if (a === 'qlogback') { U.qlog = 0; window.scrollTo(0, 0); }
   else if (a === 'qzend') { U.qdone = true; window.scrollTo(0, 0); }
   else if (a === 'qzagain') { U.qi = 0; U.qpick = null; U.qshow = 0; U.qsub = false; U.qdone = false; U.qans = {}; U.qstart = Date.now(); window.scrollTo(0, 0); }
-  else if (a === 'qzback') { U.qz = ''; U.qi = 0; U.qpick = null; U.qshow = 0; U.qdone = false; U.qans = {}; U.qstarted = false; U.qdeadline = 0; U.qtimeup = false; window.scrollTo(0, 0); }
+  else if (a === 'qzback') { U.qz = ''; U.qscope = ''; U.qi = 0; U.qpick = null; U.qshow = 0; U.qdone = false; U.qans = {}; U.qstarted = false; U.qdeadline = 0; U.qtimeup = false; window.scrollTo(0, 0); }
   else if (a === 'lf') U.lf = v;
   else if (a === 'se') { s.elective = v; S.profile.electives = S.profile.electives || {}; S.profile.electives[s.track] = v; save(); }
   else if (a === 'start') { if (setupReady(s)) { U.anim = 'in-up'; U.tab = 'home'; S.profile = { grade: s.grade, track: s.track, elective: s.elective, electives: S.profile.electives || {}, custom: S.profile.custom || [] }; U.editing = false; save(); } }

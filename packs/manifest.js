@@ -407,6 +407,76 @@ window.MZK_MANIFEST = [
   "bytes": 39039
  },
  {
+  "file": "hist-u2-final-b8872df1.js",
+  "id": "hist-u2-final",
+  "subject": "hist",
+  "week": 9,
+  "bytes": 25360
+ },
+ {
+  "file": "hist-u2-l1-e41824db.js",
+  "id": "hist-u2-l1",
+  "subject": "hist",
+  "week": 5,
+  "bytes": 75082
+ },
+ {
+  "file": "hist-u2-l2-278defdf.js",
+  "id": "hist-u2-l2",
+  "subject": "hist",
+  "week": 6,
+  "bytes": 58141
+ },
+ {
+  "file": "hist-u2-l3-46961c4a.js",
+  "id": "hist-u2-l3",
+  "subject": "hist",
+  "week": 7,
+  "bytes": 52321
+ },
+ {
+  "file": "hist-u2-l4-6394b9f2.js",
+  "id": "hist-u2-l4",
+  "subject": "hist",
+  "week": 8,
+  "bytes": 74941
+ },
+ {
+  "file": "hist-u3-final-c2d52a1b.js",
+  "id": "hist-u3-final",
+  "subject": "hist",
+  "week": 14,
+  "bytes": 29969
+ },
+ {
+  "file": "hist-u3-l1-387984c4.js",
+  "id": "hist-u3-l1",
+  "subject": "hist",
+  "week": 10,
+  "bytes": 94470
+ },
+ {
+  "file": "hist-u3-l2-12048462.js",
+  "id": "hist-u3-l2",
+  "subject": "hist",
+  "week": 11,
+  "bytes": 61425
+ },
+ {
+  "file": "hist-u3-l3-2004f8fd.js",
+  "id": "hist-u3-l3",
+  "subject": "hist",
+  "week": 12,
+  "bytes": 54886
+ },
+ {
+  "file": "hist-u3-l4-bb9bc12b.js",
+  "id": "hist-u3-l4",
+  "subject": "hist",
+  "week": 13,
+  "bytes": 55191
+ },
+ {
   "file": "phys-1-1.js",
   "id": null,
   "subject": "phys",
