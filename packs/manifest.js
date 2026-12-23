@@ -15,6 +15,286 @@ window.MZK_MANIFEST = [
   "bytes": 7168
  },
  {
+  "file": "ar-u1-r1.js",
+  "id": "ar-u1-r1",
+  "subject": "arab",
+  "week": 1,
+  "bytes": 7412
+ },
+ {
+  "file": "ar-u1-r2.js",
+  "id": "ar-u1-r2",
+  "subject": "arab",
+  "week": 4,
+  "bytes": 6450
+ },
+ {
+  "file": "ar-u1-r3.js",
+  "id": "ar-u1-r3",
+  "subject": "arab",
+  "week": 8,
+  "bytes": 4875
+ },
+ {
+  "file": "ar-u1-rv.js",
+  "id": "ar-u1-rv",
+  "subject": "arab",
+  "week": 12,
+  "bytes": 12638
+ },
+ {
+  "file": "ar-u1-s1.js",
+  "id": "ar-u1-s1",
+  "subject": "arab",
+  "week": 2,
+  "bytes": 9525
+ },
+ {
+  "file": "ar-u1-s2.js",
+  "id": "ar-u1-s2",
+  "subject": "arab",
+  "week": 5,
+  "bytes": 4928
+ },
+ {
+  "file": "ar-u1-s3.js",
+  "id": "ar-u1-s3",
+  "subject": "arab",
+  "week": 7,
+  "bytes": 8656
+ },
+ {
+  "file": "ar-u1-s4.js",
+  "id": "ar-u1-s4",
+  "subject": "arab",
+  "week": 10,
+  "bytes": 9068
+ },
+ {
+  "file": "ar-u1-w1.js",
+  "id": "ar-u1-w1",
+  "subject": "arab",
+  "week": 3,
+  "bytes": 14708
+ },
+ {
+  "file": "ar-u1-w2.js",
+  "id": "ar-u1-w2",
+  "subject": "arab",
+  "week": 6,
+  "bytes": 7409
+ },
+ {
+  "file": "ar-u1-w3.js",
+  "id": "ar-u1-w3",
+  "subject": "arab",
+  "week": 9,
+  "bytes": 8302
+ },
+ {
+  "file": "ar-u1-w4.js",
+  "id": "ar-u1-w4",
+  "subject": "arab",
+  "week": 11,
+  "bytes": 10328
+ },
+ {
+  "file": "ar-u2-r1.js",
+  "id": "ar-u2-r1",
+  "subject": "arab",
+  "week": 13,
+  "bytes": 6472
+ },
+ {
+  "file": "ar-u2-r2.js",
+  "id": "ar-u2-r2",
+  "subject": "arab",
+  "week": 16,
+  "bytes": 14157
+ },
+ {
+  "file": "ar-u2-r3.js",
+  "id": "ar-u2-r3",
+  "subject": "arab",
+  "week": 16,
+  "bytes": 6822
+ },
+ {
+  "file": "ar-u2-rv.js",
+  "id": "ar-u2-rv",
+  "subject": "arab",
+  "week": 16,
+  "bytes": 15575
+ },
+ {
+  "file": "ar-u2-s1.js",
+  "id": "ar-u2-s1",
+  "subject": "arab",
+  "week": 14,
+  "bytes": 8793
+ },
+ {
+  "file": "ar-u2-s2.js",
+  "id": "ar-u2-s2",
+  "subject": "arab",
+  "week": 16,
+  "bytes": 9292
+ },
+ {
+  "file": "ar-u2-s3.js",
+  "id": "ar-u2-s3",
+  "subject": "arab",
+  "week": 16,
+  "bytes": 4156
+ },
+ {
+  "file": "ar-u2-w1.js",
+  "id": "ar-u2-w1",
+  "subject": "arab",
+  "week": 15,
+  "bytes": 10595
+ },
+ {
+  "file": "ar-u2-w2.js",
+  "id": "ar-u2-w2",
+  "subject": "arab",
+  "week": 16,
+  "bytes": 16851
+ },
+ {
+  "file": "ar-u2-w3.js",
+  "id": "ar-u2-w3",
+  "subject": "arab",
+  "week": 16,
+  "bytes": 14163
+ },
+ {
+  "file": "ar-u2-w4.js",
+  "id": "ar-u2-w4",
+  "subject": "arab",
+  "week": 16,
+  "bytes": 5901
+ },
+ {
+  "file": "ar-u3-r1.js",
+  "id": "ar-u3-r1",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 7752
+ },
+ {
+  "file": "ar-u3-r2.js",
+  "id": "ar-u3-r2",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 3898
+ },
+ {
+  "file": "ar-u3-r3.js",
+  "id": "ar-u3-r3",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 5124
+ },
+ {
+  "file": "ar-u3-r4.js",
+  "id": "ar-u3-r4",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 4946
+ },
+ {
+  "file": "ar-u3-r5.js",
+  "id": "ar-u3-r5",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 8882
+ },
+ {
+  "file": "ar-u3-r6.js",
+  "id": "ar-u3-r6",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 8212
+ },
+ {
+  "file": "ar-u3-rv.js",
+  "id": "ar-u3-rv",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 11640
+ },
+ {
+  "file": "ar-u3-s1.js",
+  "id": "ar-u3-s1",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 8731
+ },
+ {
+  "file": "ar-u3-s2.js",
+  "id": "ar-u3-s2",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 3766
+ },
+ {
+  "file": "ar-u3-s3.js",
+  "id": "ar-u3-s3",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 7397
+ },
+ {
+  "file": "ar-u3-s4.js",
+  "id": "ar-u3-s4",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 4377
+ },
+ {
+  "file": "ar-u3-s5.js",
+  "id": "ar-u3-s5",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 7158
+ },
+ {
+  "file": "ar-u3-w1.js",
+  "id": "ar-u3-w1",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 15593
+ },
+ {
+  "file": "ar-u3-w2.js",
+  "id": "ar-u3-w2",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 13557
+ },
+ {
+  "file": "ar-u3-w3.js",
+  "id": "ar-u3-w3",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 5291
+ },
+ {
+  "file": "ar-u3-w4.js",
+  "id": "ar-u3-w4",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 7730
+ },
+ {
+  "file": "ar-u3-w5.js",
+  "id": "ar-u3-w5",
+  "subject": "arab",
+  "week": 17,
+  "bytes": 10931
+ },
+ {
   "file": "ass-md1.js",
   "id": null,
   "subject": "mathp",
@@ -146,6 +426,307 @@ window.MZK_MANIFEST = [
   "subject": "mathp",
   "week": null,
   "bytes": 17260
+ },
+ {
+  "file": "en-asm-review1.js",
+  "id": "en-asm-review1",
+  "subject": "eng",
+  "week": 61,
+  "bytes": 11692
+ },
+ {
+  "file": "en-asm-review2.js",
+  "id": "en-asm-review2",
+  "subject": "eng",
+  "week": 62,
+  "bytes": 8905
+ },
+ {
+  "file": "en-asm-review3.js",
+  "id": "en-asm-review3",
+  "subject": "eng",
+  "week": 63,
+  "bytes": 12172
+ },
+ {
+  "file": "en-asm-u1-l1.js",
+  "id": "en-asm-u1-l1",
+  "subject": "eng",
+  "week": 11,
+  "bytes": 5236
+ },
+ {
+  "file": "en-asm-u1-l2.js",
+  "id": "en-asm-u1-l2",
+  "subject": "eng",
+  "week": 12,
+  "bytes": 5977
+ },
+ {
+  "file": "en-asm-u1-l3.js",
+  "id": "en-asm-u1-l3",
+  "subject": "eng",
+  "week": 13,
+  "bytes": 5540
+ },
+ {
+  "file": "en-asm-u1-l4.js",
+  "id": "en-asm-u1-l4",
+  "subject": "eng",
+  "week": 14,
+  "bytes": 4759
+ },
+ {
+  "file": "en-asm-u1-story1.js",
+  "id": "en-asm-u1-story1",
+  "subject": "eng",
+  "week": 17,
+  "bytes": 5160
+ },
+ {
+  "file": "en-asm-u1-wa1.js",
+  "id": "en-asm-u1-wa1",
+  "subject": "eng",
+  "week": 15,
+  "bytes": 7897
+ },
+ {
+  "file": "en-asm-u1-wa2.js",
+  "id": "en-asm-u1-wa2",
+  "subject": "eng",
+  "week": 16,
+  "bytes": 7597
+ },
+ {
+  "file": "en-asm-u1-wa3.js",
+  "id": "en-asm-u1-wa3",
+  "subject": "eng",
+  "week": 18,
+  "bytes": 7068
+ },
+ {
+  "file": "en-asm-u2-l1.js",
+  "id": "en-asm-u2-l1",
+  "subject": "eng",
+  "week": 21,
+  "bytes": 5228
+ },
+ {
+  "file": "en-asm-u2-l2.js",
+  "id": "en-asm-u2-l2",
+  "subject": "eng",
+  "week": 22,
+  "bytes": 4881
+ },
+ {
+  "file": "en-asm-u2-l3.js",
+  "id": "en-asm-u2-l3",
+  "subject": "eng",
+  "week": 23,
+  "bytes": 5176
+ },
+ {
+  "file": "en-asm-u2-l4.js",
+  "id": "en-asm-u2-l4",
+  "subject": "eng",
+  "week": 24,
+  "bytes": 4549
+ },
+ {
+  "file": "en-asm-u2-story2.js",
+  "id": "en-asm-u2-story2",
+  "subject": "eng",
+  "week": 27,
+  "bytes": 5417
+ },
+ {
+  "file": "en-asm-u2-wa1.js",
+  "id": "en-asm-u2-wa1",
+  "subject": "eng",
+  "week": 25,
+  "bytes": 4339
+ },
+ {
+  "file": "en-asm-u2-wa2.js",
+  "id": "en-asm-u2-wa2",
+  "subject": "eng",
+  "week": 26,
+  "bytes": 7318
+ },
+ {
+  "file": "en-asm-u2-wa3.js",
+  "id": "en-asm-u2-wa3",
+  "subject": "eng",
+  "week": 28,
+  "bytes": 6963
+ },
+ {
+  "file": "en-asm-u3-l1.js",
+  "id": "en-asm-u3-l1",
+  "subject": "eng",
+  "week": 31,
+  "bytes": 4011
+ },
+ {
+  "file": "en-asm-u3-l2.js",
+  "id": "en-asm-u3-l2",
+  "subject": "eng",
+  "week": 32,
+  "bytes": 5210
+ },
+ {
+  "file": "en-asm-u3-l3.js",
+  "id": "en-asm-u3-l3",
+  "subject": "eng",
+  "week": 33,
+  "bytes": 5098
+ },
+ {
+  "file": "en-asm-u3-l4.js",
+  "id": "en-asm-u3-l4",
+  "subject": "eng",
+  "week": 34,
+  "bytes": 4194
+ },
+ {
+  "file": "en-asm-u3-story3.js",
+  "id": "en-asm-u3-story3",
+  "subject": "eng",
+  "week": 37,
+  "bytes": 4503
+ },
+ {
+  "file": "en-asm-u3-wa1.js",
+  "id": "en-asm-u3-wa1",
+  "subject": "eng",
+  "week": 35,
+  "bytes": 6287
+ },
+ {
+  "file": "en-asm-u3-wa2.js",
+  "id": "en-asm-u3-wa2",
+  "subject": "eng",
+  "week": 36,
+  "bytes": 6344
+ },
+ {
+  "file": "en-asm-u3-wa3.js",
+  "id": "en-asm-u3-wa3",
+  "subject": "eng",
+  "week": 38,
+  "bytes": 6271
+ },
+ {
+  "file": "en-asm-u4-l1.js",
+  "id": "en-asm-u4-l1",
+  "subject": "eng",
+  "week": 41,
+  "bytes": 4694
+ },
+ {
+  "file": "en-asm-u4-l2.js",
+  "id": "en-asm-u4-l2",
+  "subject": "eng",
+  "week": 42,
+  "bytes": 4494
+ },
+ {
+  "file": "en-asm-u4-l3.js",
+  "id": "en-asm-u4-l3",
+  "subject": "eng",
+  "week": 43,
+  "bytes": 3511
+ },
+ {
+  "file": "en-asm-u4-l4.js",
+  "id": "en-asm-u4-l4",
+  "subject": "eng",
+  "week": 44,
+  "bytes": 8549
+ },
+ {
+  "file": "en-asm-u4-story4.js",
+  "id": "en-asm-u4-story4",
+  "subject": "eng",
+  "week": 47,
+  "bytes": 4034
+ },
+ {
+  "file": "en-asm-u4-wa1.js",
+  "id": "en-asm-u4-wa1",
+  "subject": "eng",
+  "week": 45,
+  "bytes": 6416
+ },
+ {
+  "file": "en-asm-u4-wa2.js",
+  "id": "en-asm-u4-wa2",
+  "subject": "eng",
+  "week": 46,
+  "bytes": 5529
+ },
+ {
+  "file": "en-asm-u4-wa3.js",
+  "id": "en-asm-u4-wa3",
+  "subject": "eng",
+  "week": 48,
+  "bytes": 5144
+ },
+ {
+  "file": "en-asm-u5-l1.js",
+  "id": "en-asm-u5-l1",
+  "subject": "eng",
+  "week": 51,
+  "bytes": 4448
+ },
+ {
+  "file": "en-asm-u5-l2.js",
+  "id": "en-asm-u5-l2",
+  "subject": "eng",
+  "week": 52,
+  "bytes": 4780
+ },
+ {
+  "file": "en-asm-u5-l3.js",
+  "id": "en-asm-u5-l3",
+  "subject": "eng",
+  "week": 53,
+  "bytes": 4035
+ },
+ {
+  "file": "en-asm-u5-l4.js",
+  "id": "en-asm-u5-l4",
+  "subject": "eng",
+  "week": 54,
+  "bytes": 3907
+ },
+ {
+  "file": "en-asm-u5-story5.js",
+  "id": "en-asm-u5-story5",
+  "subject": "eng",
+  "week": 57,
+  "bytes": 3944
+ },
+ {
+  "file": "en-asm-u5-wa1.js",
+  "id": "en-asm-u5-wa1",
+  "subject": "eng",
+  "week": 55,
+  "bytes": 5490
+ },
+ {
+  "file": "en-asm-u5-wa2.js",
+  "id": "en-asm-u5-wa2",
+  "subject": "eng",
+  "week": 56,
+  "bytes": 6976
+ },
+ {
+  "file": "en-asm-u5-wa3.js",
+  "id": "en-asm-u5-wa3",
+  "subject": "eng",
+  "week": 58,
+  "bytes": 5738
  },
  {
   "file": "eng-story-ch1.js",

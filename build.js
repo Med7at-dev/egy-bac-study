@@ -76,7 +76,7 @@ const imgs = (fs.existsSync(qDir) ? fs.readdirSync(qDir) : [])
 // against the disk, because addAll() rejects the whole install if one path 404s.
 const BASE = ['./', './index.html', './style.css', './core.js', './i18n.js', './en.js',
   './library.js', './quiz.js', './packs/register.js', './packs/manifest.js', './packs/all.js',
-  './app.js', './assistant.js', './manifest.webmanifest',
+  './app.js', './assistant.js', './exam.js', './manifest.webmanifest',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 const missing = BASE.filter(b => !fs.existsSync(path.join(root, b.replace(/^\.\//, ''))));
 if (missing.length) {

@@ -365,3 +365,21 @@ a.btn { text-decoration: none; }
 .jbtn:active{transform:scale(.96)}
 section.card[id^="qsec"]{scroll-margin-top:64px}
 :root[data-theme="dark"] .jbtn{color:var(--ink)}
+
+/* ===== 1.2.9: الامتحانات التفاعلية ===== */
+.exclock { font-variant-numeric: tabular-nums; color: var(--copper); font-weight: 600; }
+.exta { margin-top: 4px; min-height: 150px; line-height: 1.9; }
+.opt.sel { border-color: var(--copper); background: color-mix(in srgb, var(--copper) 10%, var(--card)); }
+.opt.sel i { background: var(--copper); color: #fff; }
+.exacts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.exacts .btn { margin-top: 10px; }
+.exnav { display: grid; grid-template-columns: repeat(auto-fill, minmax(36px, 1fr)); gap: 6px; margin: 12px 0 4px; }
+.exnb { min-width: 34px; min-height: 34px; padding: 2px 6px; border-radius: 10px; border: 1px solid var(--line); background: var(--field); color: var(--ink2); font-size: .8rem; }
+.exnb.ans { border-color: var(--green2); color: var(--green2); font-weight: 600; }
+.exnb.cur { background: var(--green); border-color: var(--green); color: #f6ecdc; }
+.exmark { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 12px; }
+.exans { background: var(--field); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; line-height: 1.9; overflow-wrap: anywhere; }
+.exstep { display: flex; gap: 6px; flex-wrap: wrap; }
+.exsbtn { min-width: 44px; min-height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--field); color: var(--ink); font-weight: 600; }
+.exsbtn.on { background: var(--green); border-color: var(--green); color: #f6ecdc; }
+.resrow.two { grid-template-columns: repeat(2, 1fr); }

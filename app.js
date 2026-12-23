@@ -651,9 +651,10 @@ function viewExams(subs) {
   if (U.les) return viewBookLesson();
   if (U.qz) return viewQuiz();
   if (U.qlog) return viewQlog();
+  if (U.ex) return viewExam();
   if (subs.indexOf(U.exSubj) < 0) U.exSubj = subs[0];
   var list = S.exams.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
-  var h = quizEmptyCard() + quizCard() + '<section class="card lift"><h2>' + (list.length ? ar(list.length) + ' جاية' : 'ضيف أول ميعاد امتحان شامل') + '</h2>';
+  var h = examCard() + quizEmptyCard() + quizCard() + '<section class="card lift"><h2>' + (list.length ? ar(list.length) + ' جاية' : 'ضيف أول ميعاد امتحان شامل') + '</h2>';
   if (!list.length) h += '<p class="note">اكتب ميعاد الامتحانات الشاملة من تحت، وهتشوف كام يوم باقي.</p>';
   list.forEach(function (e) {
     var n = daysUntil(e.date);
@@ -856,6 +857,7 @@ function render() {
   U.anim = '';
   var y = window.scrollY; app.innerHTML = h; if (typeof i18nPass === 'function') i18nPass(); window.scrollTo(0, y);
   if (U.qz && U.qstarted && !U.qdone) { if (window.__qzt) clearInterval(window.__qzt); qzClock(); window.__qzt = setInterval(qzClock, 1000); }
+  if (typeof exTimer === 'function') exTimer();
 }
 
 // ===== المؤقت =====
@@ -878,11 +880,15 @@ function tick() {
 }
 function restore(d) {
   var keep = S.settings;
-  ['profile', 'tasks', 'exams', 'mins', 'sess', 'lessons', 'notes', 'mist', 'rem', 'smins', 'jk', 'mg', 'papers', 'auto', 'todos'].forEach(function (k) { if (d[k] !== undefined) S[k] = d[k]; });
+  ['profile', 'tasks', 'exams', 'mins', 'sess', 'lessons', 'notes', 'mist', 'rem', 'smins', 'jk', 'mg', 'papers', 'auto', 'todos', 'quiz', 'qlog', 'fin', 'ex'].forEach(function (k) { if (d[k] !== undefined) S[k] = d[k]; });
   if (d.settings) S.settings = d.settings; else S.settings = keep;
   ['study', 'exam', 'focus', 'usage', 'dnd', 'alarm'].forEach(function (k) { if (!S.settings[k]) S.settings[k] = keep[k]; });
   S.lessons = S.lessons || {}; S.notes = S.notes || []; S.mist = S.mist || []; S.rem = S.rem || []; S.smins = S.smins || {}; S.stop = S.stop || {}; S.jk = (S.jk && typeof S.jk === 'object') ? S.jk : {}; S.mg = (S.mg && typeof S.mg === 'object') ? S.mg : {}; S.mins = S.mins || {}; S.exams = S.exams || []; S.tasks = S.tasks || [];
   S.papers = Array.isArray(S.papers) ? S.papers : []; S.todos = Array.isArray(S.todos) ? S.todos : []; S.auto = (S.auto && typeof S.auto === 'object') ? S.auto : { b: 90 };
+  S.quiz = (S.quiz && typeof S.quiz === 'object') ? S.quiz : {}; S.qlog = (S.qlog && typeof S.qlog === 'object') ? S.qlog : {};
+  S.fin = (S.fin && typeof S.fin === 'object') ? S.fin : {};
+  S.ex = (S.ex && typeof S.ex === 'object') ? S.ex : { cur: null, hist: [] };
+  S.ex.hist = Array.isArray(S.ex.hist) ? S.ex.hist : [];
   applyTheme();
   save();
 }

@@ -1,0 +1,355 @@
+// ===== الامتحانات التفاعلية =====
+// امتحان لكل مادة لوحدها: نص الدرجات اختياري ونصها مقالي، والدرجات محسوبة بالدرجات
+// مش بعدد الأسئلة. الأسئلة كلها من اللي موجود في التطبيق من كتب الوزارة، ومفيش سؤال
+// بيتألف هنا. الاختياري بيتصحح لوحده، والمقالي بيتحل في خانة كتابة وبيتصحح بمقارنة
+// إجابة الطالب بالإجابة النموذجية، والطالب هو اللي بيحدد درجته. مفيش تصحيح تلقائي
+// للمقالي، ومبنقولش إن فيه.
+var EXAMS = {
+  mcqN: 20, mcqMk: 1,     // ٢٠ اختياري × درجة = ٢٠ درجة
+  essN: 5, essMk: 4,      // ٥ مقالي × ٤ درجات = ٢٠ درجة
+  essOnlyN: 10,           // مادة ملهاش اختياري: ١٠ مقالي × ٤ = ٤٠ درجة
+  // مفتاح واحد لمدى المواد اللي بتظهر في الامتحانات:
+  // 'all' = كل مادة علّمها خلصت · 'elective' = مواد المسار الاختيارية بس
+  scope: 'all'
+};
+
+function exGrade() { return (S.profile && S.profile.grade) || '2'; }
+function exFinMap() {
+  if (!S.fin || typeof S.fin !== 'object') S.fin = {};
+  var g = exGrade();
+  if (!S.fin[g] || typeof S.fin[g] !== 'object') S.fin[g] = {};
+  return S.fin[g];
+}
+function exFinSet(sub, v) {
+  var m = exFinMap();
+  if (v === null) delete m[sub]; else m[sub] = v ? 1 : 0;
+  save();
+}
+// علّمها الطالب خلصت؟ لو مفيش علامة، وكل دروس المنهج متعلمة، بتتحسب خلصت
+// (ده اللي بيخليها مسبقة لو المنهج ١٠٠٪، والطالب يقدر يلغيها بضغطة).
+function exFin(sub) {
+  var m = exFinMap();
+  if (m[sub] !== undefined) return !!m[sub];
+  var p = progress(sub);
+  return !!(p.total && p.pct === 100);
+}
+function exFinDerived(sub) {
+  var m = exFinMap();
+  return m[sub] === undefined && exFin(sub);
+}
+function exIsElective(sub) {
+  var tr = track(S.profile.track);
+  if (!tr) return false;
+  if (S.profile.elective === sub) return true;
+  return (tr.el || []).indexOf(sub) >= 0;
+}
+// المواد اللي ليها أسئلة في التطبيق، من مواد الطالب نفسه (الصف والمسار والاختيار)
+function exSubjects() {
+  var by = quizGrades(), out = [], mine = [];
+  try { mine = subjectsFor(S.profile) || []; } catch (e) { mine = []; }
+  mine.forEach(function (s) { if (by[s] && by[s].lessons && by[s].lessons.length) out.push(s); });
+  if (EXAMS.scope === 'elective') out = out.filter(exIsElective);
+  return out;
+}
+// ===== مصدر الأسئلة =====
+// الامتحان بيسحب أسئلة من كتاب المدرسة وكتاب الأداءات والتقييمات بتاع البكالوريا بس.
+// 'book': باكات المادة اتحوّلت من صفحات الكتاب (رأس كل باك فيه المرجع، وأرقام الصفحات
+//         في الـ CHANGELOG)، فأسئلتها من الكتاب.
+// 'item': كل سؤال لازم يكون معاه سطر مصدر بصفحة الكتاب، وأي سؤال مكتوب عليه إنه من
+//         إعداد التطبيق بيتشال.
+// أي مادة مش في الجدول ده أسئلتها مش من الكتاب، فمفيش امتحان فيها لحد ما تتحول.
+var EX_SRC = { 'الرياضيات': 'book', 'الفيزياء': 'book', 'التاريخ': 'item', 'اللغة العربية': 'item', 'لغة أجنبية أولى (إنجليزي)': 'item' };
+function exSrcOk(sub, lessonId, q) {
+  if (/إعداد التطبيق|عمل التطبيق/.test(String((q && q.src) || ''))) return false;
+  var k = EX_SRC[sub];
+  if (k === 'book') return true;
+  if (k === 'item') return !!String((q && q.src) || '').trim();
+  return false;
+}
+function exPool(sub) {
+  var by = quizGrades(), b = by[sub], pool = { mcq: [], ess: [] };
+  if (!b) return pool;
+  b.lessons.forEach(function (l) {
+    (l.qs || []).forEach(function (q, i) {
+      if (!exSrcOk(sub, l.id, q)) return; // سؤال مش من الكتاب مايدخلش امتحان
+      if (q.kind === 'written') { pool.ess.push({ l: l.id, i: i, q: q }); return; }
+      if (!q.o || !q.o.length || typeof q.a !== 'number' || q.a < 0 || q.a >= q.o.length) return; // سؤال ناقص الإجابة مايدخلش امتحان
+      pool.mcq.push({ l: l.id, i: i, q: q });
+    });
+  });
+  return pool;
+}
+function exHash(s) {
+  var h = 5381, x = String(s || '');
+  for (var i = 0; i < x.length; i++) h = ((h << 5) + h + x.charCodeAt(i)) | 0;
+  return (h >>> 0).toString(36);
+}
+function exShuffle(a) {
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+// سحب موزّع على الدروس: بنلف على الدروس درس درس عشان الامتحان مايجيش كله من درس واحد
+function exDraw(list, n) {
+  var byLes = {}, order = [], out = [];
+  list.forEach(function (x) { if (!byLes[x.l]) { byLes[x.l] = []; order.push(x.l); } byLes[x.l].push(x); });
+  order.forEach(function (k) { exShuffle(byLes[k]); });
+  exShuffle(order);
+  while (out.length < n) {
+    var got = false;
+    for (var j = 0; j < order.length && out.length < n; j++) {
+      if (byLes[order[j]].length) { out.push(byLes[order[j]].shift()); got = true; }
+    }
+    if (!got) break;
+  }
+  return out;
+}
+function exMins(nMcq, nEss) {
+  var secs = nMcq * 45 + nEss * 180;
+  return Math.max(20, Math.ceil(secs / 300) * 5);
+}
+function exQ(sub, it) {
+  var by = quizGrades(), b = by[sub], l = null;
+  if (!b || !it) return null;
+  b.lessons.forEach(function (x) { if (x.id === it.l) l = x; });
+  if (!l || !l.qs || !l.qs[it.i]) return null;
+  var q = l.qs[it.i];
+  if (it.h && exHash(q.q) !== it.h) return null;
+  return { q: q, l: l };
+}
+function exPlan(sub) {
+  var pool = exPool(sub), essOnly = !pool.mcq.length;
+  var nMcq = Math.min(EXAMS.mcqN, pool.mcq.length);
+  var nEss = Math.min(essOnly ? EXAMS.essOnlyN : EXAMS.essN, pool.ess.length);
+  return { pool: pool, essOnly: essOnly, nMcq: nMcq, nEss: nEss, ok: nEss >= (essOnly ? EXAMS.essOnlyN : EXAMS.essN) && (essOnly || nMcq >= EXAMS.mcqN) };
+}
+function exStart(sub) {
+  var open = (S.ex && S.ex.cur && S.ex.cur.stage !== 'done') ? S.ex.cur : null;
+  if (open && open.sub !== sub) { U.exmsg = 'فيه امتحان مفتوح في ' + open.sub + '. كمّله أو الغيه الأول، وبعدها ابدأ امتحان تاني.'; U.ex = false; render(); return; }
+  var pl = exPlan(sub);
+  if (!pl.ok) { U.exmsg = 'أسئلة المادة دي في التطبيق لسه مش كفاية لامتحان كامل.'; render(); return; }
+  var items = [];
+  exDraw(pl.pool.mcq, pl.nMcq).forEach(function (x) { items.push({ k: 'm', l: x.l, i: x.i, h: exHash(x.q.q) }); });
+  exDraw(pl.pool.ess, pl.nEss).forEach(function (x) { items.push({ k: 'e', l: x.l, i: x.i, h: exHash(x.q.q) }); });
+  if (!S.ex || typeof S.ex !== 'object') S.ex = { cur: null, hist: [] };
+  S.ex.cur = {
+    sub: sub, at: Date.now(), dl: Date.now() + exMins(pl.nMcq, pl.nEss) * 60000,
+    mins: exMins(pl.nMcq, pl.nEss), essOnly: pl.essOnly,
+    items: items, ans: {}, txt: {}, mk: {}, stage: 'run'
+  };
+  U.exi = 0; U.exmsg = ''; U.ex = true;
+  save(); window.scrollTo(0, 0); render();
+}
+function exTotals(cur) {
+  var r = { score: 0, max: 0, mcq: 0, mcqMax: 0, ess: 0, essMax: 0 };
+  (cur.items || []).forEach(function (it, i) {
+    var g = exQ(cur.sub, it); if (!g) return;
+    if (it.k === 'm') {
+      r.mcqMax += EXAMS.mcqMk;
+      if (cur.ans[i] === g.q.a) r.mcq += EXAMS.mcqMk;
+    } else {
+      r.essMax += EXAMS.essMk;
+      var m = +cur.mk[i]; if (!isFinite(m)) m = 0;
+      r.ess += Math.max(0, Math.min(EXAMS.essMk, Math.round(m)));
+    }
+  });
+  r.score = r.mcq + r.ess; r.max = r.mcqMax + r.essMax;
+  return r;
+}
+function exLeft(cur) { return Math.max(0, Math.round(((cur.dl || 0) - Date.now()) / 1000)); }
+// أول سؤال لسه من غير إجابة، عشان لما يرجع لامتحان مفتوح يكمّل من مكانه
+function exFirstOpen(cur) {
+  var items = cur.items || [];
+  for (var i = 0; i < items.length; i++) {
+    if (items[i].k === 'e' ? !String(cur.txt[i] || '').trim() : cur.ans[i] === undefined) return i;
+  }
+  return items.length ? items.length - 1 : 0;
+}
+function exClockTick() {
+  var el = document.getElementById('exclock'); if (!el) return;
+  var cur = S.ex && S.ex.cur; if (!cur || cur.stage !== 'run') return;
+  var left = exLeft(cur);
+  if (left <= 0) { el.textContent = 'انتهى الوقت'; if (!U.exTimeUp) { U.exTimeUp = true; render(); } return; }
+  var hh = Math.floor(left / 3600), mm = Math.floor((left % 3600) / 60), ss = left % 60;
+  el.textContent = 'باقي ' + (hh ? ar(hh) + ' س ' : '') + ar(mm) + ' د ' + ar(ss) + ' ث';
+}
+function exTimer() {
+  if (window.__ext) clearInterval(window.__ext);
+  var cur = S.ex && S.ex.cur;
+  if (!cur || cur.stage !== 'run' || !U.ex) return;
+  exClockTick();
+  window.__ext = setInterval(exClockTick, 1000);
+}
+function exSupplyTxt(pl) {
+  if (!pl.pool.mcq.length && !pl.pool.ess.length) return 'مفيش أسئلة من الكتاب للمادة دي في التطبيق لحد دلوقتي';
+  if (pl.essOnly) return 'مفيش أسئلة اختيار من متعدد للمادة دي في التطبيق لسه، فالامتحان مقالي كله: ' + ar(EXAMS.essOnlyN) + ' أسئلة × ' + ar(EXAMS.essMk) + ' درجات = ' + ar(EXAMS.essOnlyN * EXAMS.essMk) + ' درجة · ' + qzMinsTxt(exMins(0, EXAMS.essOnlyN));
+  return 'الامتحان: ' + ar(pl.nMcq) + ' اختياري × ' + ar(EXAMS.mcqMk) + ' + ' + ar(pl.nEss) + ' مقالي × ' + ar(EXAMS.essMk) + ' = ' + ar(pl.nMcq * EXAMS.mcqMk + pl.nEss * EXAMS.essMk) + ' درجة · ' + qzMinsTxt(exMins(pl.nMcq, pl.nEss));
+}
+function exLastTxt(sub) {
+  var hist = (S.ex && S.ex.hist) || [];
+  for (var i = 0; i < hist.length; i++) if (hist[i].sub === sub) {
+    var h = hist[i], pc = h.max ? Math.round(h.score * 100 / h.max) : 0;
+    return 'آخر امتحان: ' + ar(h.score) + ' من ' + ar(h.max) + ' (' + ar(pc) + '٪) · ' + esc(h.date || '');
+  }
+  return '';
+}
+// ===== كارت الامتحانات =====
+function examCard() {
+  var subs = exSubjects(), cur = (S.ex && S.ex.cur) || null, h = '';
+  h += '<section class="card lift"><h2>🎓 امتحان تفاعلي</h2>';
+  h += '<p class="note">امتحان في مادة واحدة: نص الدرجات اختياري ونصها مقالي. الاختياري بيتصحح لوحده، والمقالي بتكتبه بإيدك وبعدها بتقارن إجابتك بالإجابة النموذجية وتحدد درجتك.</p>';
+  h += '<p class="note">الأسئلة كلها من كتاب المدرسة وكتاب الأداءات والتقييمات بتاع البكالوريا. أي سؤال مش من الكتاب مش بيدخل الامتحان.</p>';
+  if (cur && cur.stage !== 'done') {
+    h += '<div class="callout pop"><b>امتحان مفتوح: ' + esc(cur.sub) + '</b><p class="note">باقي من وقته ' + qzMinsTxt(Math.max(1, Math.round(exLeft(cur) / 60))) + '، وإجاباتك محفوظة.</p>' +
+      '<div class="actions"><button class="btn" type="button" data-x="exresume">كمّل الامتحان</button> <button class="btn sec" type="button" data-x="exdrop">الغيه</button></div></div>';
+  }
+  if (!subs.length) {
+    h += '<p class="note">مفيش مواد ليها أسئلة في التطبيق لصفك ومسارك لحد دلوقتي.</p></section>';
+    return h + (U.exmsg ? '' : '');
+  }
+  h += '<p class="note">المواد اللي علّمت إنك خلصتها بس هي اللي بتظهر هنا. علّم المادة خلصت من المربع اللي جانبها.</p>';
+  subs.forEach(function (sub) {
+    var pl = exPlan(sub), fin = exFin(sub), der = exFinDerived(sub), last = exLastTxt(sub);
+    var none = !pl.pool.mcq.length && !pl.pool.ess.length;
+    var why = none ? 'أسئلة المادة دي في التطبيق لسه من إعداد التطبيق مش من الكتاب، فمش داخلة الامتحانات.'
+      : (!fin ? 'علّمها خلصت عشان تقدر تمتحن فيها' : (!pl.ok ? 'أسئلة الكتاب للمادة دي في التطبيق لسه مش كفاية لامتحان كامل' : ''));
+    h += '<div class="row"><button class="check" type="button" data-x="exfin" data-v="' + esc(sub) + '" aria-pressed="' + (fin ? 'true' : 'false') + '" aria-label="خلصت المادة">' + (fin ? '✓' : '') + '</button>' +
+      '<div class="grow"><b>' + esc(sub) + '</b>' + (none ? '' : '<small>' + esc(exSupplyTxt(pl)) + '</small>') +
+      (why ? '<small>' + esc(why) + '</small>' : '') +
+      (der ? '<small>محسوبة خلصت لأن كل دروس المنهج متعلمة.</small>' : '') +
+      (last ? '<small>' + last + '</small>' : '') + '</div>' +
+      (pl.ok ? '<button class="btn sec sm" type="button" data-x="exstart" data-v="' + esc(sub) + '">ابدأ</button>' : '<span class="tag">—</span>') + '</div>';
+  });
+  if (U.exmsg) h += '<div class="callout pop">' + esc(U.exmsg) + '</div>';
+  h += '</section>';
+  return h;
+}
+// ===== شاشة الامتحان =====
+function exNavBar(cur, i, up) {
+  var h = '<div class="exnav">';
+  (cur.items || []).forEach(function (it, n) {
+    var done = it.k === 'e' ? !!String(cur.txt[n] || '').trim() : cur.ans[n] !== undefined;
+    h += '<button class="exnb' + (n === i ? ' cur' : '') + (done ? ' ans' : '') + '" type="button" data-x="exjump" data-v="' + n + '" aria-label="سؤال ' + ar(n + 1) + '">' + ar(n + 1) + '</button>';
+  });
+  return h + '</div>';
+}
+function viewExam() {
+  var cur = S.ex && S.ex.cur;
+  if (!cur) return examCard();
+  if (cur.stage === 'done') return exResult(cur);
+  if (cur.stage === 'mark') return exMarking(cur);
+  var items = cur.items || [], i = U.exi || 0, g = null;
+  if (i < 0) i = 0; if (i >= items.length) i = items.length - 1;
+  g = exQ(cur.sub, items[i]);
+  while (!g && i < items.length - 1) { i++; g = exQ(cur.sub, items[i]); }
+  U.exi = i;
+  var up = exLeft(cur) <= 0;
+  var h = '<section class="card lift"><h2>🎓 ' + esc(cur.sub) + ' — امتحان</h2>';
+  h += '<p class="note">سؤال ' + ar(i + 1) + ' من ' + ar(items.length) + ' · <span id="exclock" class="exclock">—</span></p>';
+  h += '<div class="qbar"><i style="width:' + Math.round(((i + 1) * 100) / Math.max(1, items.length)) + '%"></i></div>';
+  if (up) h += '<div class="callout qbad"><b>انتهى الوقت.</b> إجاباتك محفوظة. سلّم الامتحان.</div>';
+  if (!g) {
+    h += '<p class="note">الأسئلة دي اتغيرت في تحديث للتطبيق. الغي الامتحان وابدأه من جديد.</p>' +
+      '<button class="btn" type="button" data-x="exdrop">الغي الامتحان</button></section>';
+    return h;
+  }
+  var q = g.q;
+  h += '<div class="qtext">' + rx(bd(q.q)) + '</div>' + (q.img ? '<img class="qimg" src="' + esc(q.img) + '" alt="">' : '');
+  if (items[i].k === 'e') {
+    h += '<div class="label">إجابتك</div><textarea class="exta" id="extxt" rows="7" placeholder="اكتب إجابتك هنا" ' + (up ? 'readonly' : '') + '>' + esc(cur.txt[i] || '') + '</textarea>';
+    h += '<p class="note">الإجابة النموذجية بتظهر بعد التسليم، وانت اللي بتحدد درجتك عليها.</p>';
+  } else {
+    h += '<div class="opts">';
+    (q.o || []).forEach(function (o, k) {
+      var sel = cur.ans[i] === k;
+      h += '<button class="opt' + (sel ? ' sel' : '') + '" type="button" data-x="expick" data-v="' + k + '" aria-pressed="' + (sel ? 'true' : 'false') + '"' + (up ? ' disabled' : '') + '><i>' + 'أبجد'.charAt(k) + '</i><span>' + esc(bd(o)) + '</span></button>';
+    });
+    h += '</div>';
+  }
+  h += exNavBar(cur, i, up);
+  h += '<div class="exacts">';
+  if (i > 0) h += '<button class="btn sec" type="button" data-x="exprev">السابق</button> ';
+  if (i < items.length - 1) h += '<button class="btn" type="button" data-x="exnext">التالي</button> ';
+  if (i === items.length - 1) h += '<button class="btn" type="button" data-x="exsub">سلّم الامتحان</button> ';
+  h += '<button class="btn ghost" type="button" data-x="exback">رجوع</button></div>';
+  if (U.exmsg) h += '<div class="callout pop">' + esc(U.exmsg) + '</div>';
+  return h + '</section>';
+}
+// ===== تصحيح المقالي =====
+function exMarking(cur) {
+  var t = exTotals(cur), h = '';
+  h += '<section class="card lift"><h2>تصحيح ' + esc(cur.sub) + '</h2>';
+  h += '<div class="resrow"><div><b>' + ar(t.mcq) + '</b><span>الاختياري من ' + ar(t.mcqMax) + '</span></div><div><b>' + ar(t.ess) + '</b><span>المقالي من ' + ar(t.essMax) + '</span></div></div>';
+  h += '<p class="note">الاختياري اتصحح لوحده. تحت كل سؤال مقالي إجابتك والإجابة النموذجية، وحدد درجة السؤال من صفر لـ' + ar(EXAMS.essMk) + '.</p>';
+  (cur.items || []).forEach(function (it, i) {
+    if (it.k !== 'e') return;
+    var g = exQ(cur.sub, it); if (!g) return;
+    var mk = +cur.mk[i]; if (!isFinite(mk)) mk = 0;
+    h += '<div class="exmark"><div class="qtext">' + rx(bd(g.q.q)) + '</div>';
+    h += '<div class="label">إجابتك</div><div class="exans">' + (String(cur.txt[i] || '').trim() ? esc(cur.txt[i]).replace(/\n/g, '<br>') : '<span class="note">مفيش إجابة</span>') + '</div>';
+    h += '<div class="label">الإجابة النموذجية</div><div class="why">' + supLines(g.q.ans) + '</div>';
+    h += '<div class="label">درجة السؤال</div><div class="exstep">';
+    for (var m = 0; m <= EXAMS.essMk; m++) {
+      h += '<button class="exsbtn' + (m === mk ? ' on' : '') + '" type="button" data-x="exmk" data-v="' + i + ':' + m + '" aria-pressed="' + (m === mk ? 'true' : 'false') + '">' + ar(m) + '</button>';
+    }
+    h += '</div></div>';
+  });
+  h += '<button class="btn" type="button" data-x="exsave">احفظ الدرجة</button> <button class="btn ghost" type="button" data-x="exback">رجوع</button>';
+  if (U.exmsg) h += '<div class="callout pop">' + esc(U.exmsg) + '</div>';
+  return h + '</section>';
+}
+function exResult(cur) {
+  var t = cur.res || exTotals(cur), pc = t.max ? Math.round(t.score * 100 / t.max) : 0, h = '';
+  h += '<section class="card lift res"><h2>نتيجة ' + esc(cur.sub) + '</h2>';
+  h += '<div class="resbig"><b>' + ar(pc) + '٪</b><span>' + ar(t.score) + ' من ' + ar(t.max) + '</span></div>';
+  h += '<div class="resrow"><div><b>' + ar(t.mcq) + '</b><span>اختياري من ' + ar(t.mcqMax) + '</span></div><div><b>' + ar(t.ess) + '</b><span>مقالي من ' + ar(t.essMax) + '</span></div></div>';
+  h += '<p class="note">الدرجة اتسجلت في «اختبارات سابقة» وهتظهر في اتجاه درجاتك.</p>';
+  h += '<button class="btn" type="button" data-x="exback">رجوع للامتحانات</button></section>';
+  return h;
+}
+function exSubmit(cur) {
+  var blank = 0;
+  (cur.items || []).forEach(function (it, i) { if (it.k === 'e' && !String(cur.txt[i] || '').trim()) blank++; });
+  if (blank) {
+    U.exmsg = 'لسه فيه ' + ar(blank) + ' سؤال مقالي من غير إجابة. لازم تجاوب كل الأسئلة المقالية قبل التسليم.';
+    render(); return;
+  }
+  cur.stage = 'mark'; U.exmsg = ''; save(); window.scrollTo(0, 0); render();
+}
+function exSave(cur) {
+  var t = exTotals(cur), date = dkey(new Date());
+  cur.res = t; cur.stage = 'done'; cur.savedAt = Date.now();
+  if (!S.ex || typeof S.ex !== 'object') S.ex = { cur: cur, hist: [] };
+  S.ex.hist = Array.isArray(S.ex.hist) ? S.ex.hist : [];
+  S.ex.hist.unshift({ sub: cur.sub, at: Date.now(), date: date, score: t.score, max: t.max, mcq: t.mcq, mcqMax: t.mcqMax, ess: t.ess, essMax: t.essMax });
+  S.ex.hist = S.ex.hist.slice(0, 30);
+  S.papers = Array.isArray(S.papers) ? S.papers : [];
+  S.papers.push({ id: Date.now(), sub: cur.sub, score: t.score, max: t.max, date: date });
+  save(); window.scrollTo(0, 0); render();
+}
+// ===== الأحداث =====
+document.addEventListener('click', function (e) {
+  var b = e.target && e.target.closest ? e.target.closest('[data-x]') : null;
+  if (!b) return;
+  var a = b.dataset.x, v = b.dataset.v, cur = S.ex && S.ex.cur;
+  if (a === 'exfin') { var now = exFin(v); exFinSet(v, now ? 0 : 1); U.exmsg = ''; render(); }
+  else if (a === 'exstart') exStart(v);
+  else if (a === 'exresume') { if (cur && cur.stage === 'run') U.exi = exFirstOpen(cur); U.ex = true; U.exmsg = ''; window.scrollTo(0, 0); render(); }
+  else if (a === 'exdrop') { S.ex.cur = null; U.ex = false; U.exmsg = ''; save(); render(); }
+  else if (a === 'exback') { U.ex = false; U.exmsg = ''; if (window.__ext) clearInterval(window.__ext); window.scrollTo(0, 0); render(); }
+  else if (!cur || cur.stage !== 'run') return;
+  else if (a === 'expick') { if (exLeft(cur) > 0) { cur.ans[U.exi] = parseInt(v, 10); save(); render(); } }
+  else if (a === 'exjump') { U.exi = parseInt(v, 10); U.exmsg = ''; window.scrollTo(0, 0); render(); }
+  else if (a === 'exnext') { if (U.exi < cur.items.length - 1) U.exi++; U.exmsg = ''; window.scrollTo(0, 0); render(); }
+  else if (a === 'exprev') { if (U.exi > 0) U.exi--; U.exmsg = ''; window.scrollTo(0, 0); render(); }
+  else if (a === 'exsub') exSubmit(cur);
+  else if (a === 'exmk') { var p = String(v).split(':'); cur.mk[+p[0]] = +p[1]; save(); render(); }
+  else if (a === 'exsave') exSave(cur);
+});
+document.addEventListener('input', function (e) {
+  if (!e.target || e.target.id !== 'extxt') return;
+  var cur = S.ex && S.ex.cur;
+  if (!cur || cur.stage !== 'run') return;
+  cur.txt[U.exi] = e.target.value;
+  if (window.__exsv) clearTimeout(window.__exsv);
+  window.__exsv = setTimeout(function () { save(); }, 500);
+});
