@@ -11,7 +11,10 @@ var EXAMS = {
   perSub: 10,             // ١٠ امتحانات لكل مادة في الترم
   // مفتاح واحد لمدى المواد اللي بتظهر في الامتحانات:
   // 'all' = كل مادة علّمها خلصت · 'elective' = مواد المسار الاختيارية بس
-  scope: 'all'
+  scope: 'all',
+  // المستويات: كل ورقة بتاخد مستوى واحد، والترتيب ده بيلف على المستويات المتاحة في
+  // المادة. لو مستوى مالوش ولا سؤال في بنك الطالب، بيتشال من اللفة والكارت بيقول كده.
+  tierOrder: ['easy', 'normal', 'hard']
 };
 
 function exGrade() { return (S.profile && S.profile.grade) || '2'; }
@@ -96,11 +99,31 @@ function exPool(sub) {
       if (!exSrcOk(sub, l.id, q)) return; // سؤال مش من الكتاب مايدخلش امتحان
       if (q.kind === 'written') { pool.ess.push({ l: l.id, i: i, q: q, u: l.ch }); return; }
       if (!q.o || !q.o.length || typeof q.a !== 'number' || q.a < 0 || q.a >= q.o.length) return; // سؤال ناقص الإجابة مايدخلش امتحان
-      pool.mcq.push({ l: l.id, i: i, q: q, u: l.ch });
+      pool.mcq.push({ l: l.id, i: i, q: q, u: l.ch, t: exTierOf(sub, q) });
     });
   });
   return pool;
 }
+// ===== تصنيف الصعوبة =====
+// بالبنية مش بالطول: عدد الخطوات ونوع الشرط اللي لازم تكتشفه، مش طول النص.
+// سهل = تعويض مباشر في قانون واحد · عادي = خطوة تحويل واحدة · صعب = خطوتين أو
+// شرط مخفي أو شرط وجود (مميز، نصف قطر، شرط دائرة).
+var EX_TIER_RULES = [
+  // صعب: شرط وجود أو خطوتين
+  ['hard', /أقصر مسافة|قيمة الثابت|تمثل دائرة|جذران حقيقيان|جذران موجبان|جذور المعادلة|مجموعة قيم|حلل|متطابقة|أثبت|باقي قسمة|باقي الجذور/],
+  // سهل: تعويض مباشر في قانون واحد
+  ['easy', /منتصف القطعة|المتماثلة|تقع في الربع|مجموع أول حدين|مجموع معاملات|قيمة ٥ ت|٥ ت<sup>٢/],
+  // عادي: خطوة تحويل واحدة
+  ['normal', /تقسم القطعة|محور السينات|مركز المثلث|يمر بالنقطة|الحد العام|علاقة التكرار|المستقيم الذي/]
+];
+function exTierOf(sub, q) {
+  // التصنيف مفتوح للرياضيات بس لحد ما يبقى لكل مادة قواعده المتأكدة
+  if (sub !== 'الرياضيات') return '';
+  var t = String((q && q.q) || '');
+  for (var i = 0; i < EX_TIER_RULES.length; i++) if (EX_TIER_RULES[i][1].test(t)) return EX_TIER_RULES[i][0];
+  return 'normal';   // الافتراضي: عادي، وده مش ادعاء إنه متوسط مقيس
+}
+var EX_TIER_NAME = { easy: 'سهل', normal: 'عادي', hard: 'صعب' };
 function exHash(s) {
   var h = 5381, x = String(s || '');
   for (var i = 0; i < x.length; i++) h = ((h << 5) + h + x.charCodeAt(i)) | 0;
@@ -181,7 +204,10 @@ function exPlan(sub) {
   var nEss = Math.min(essOnly ? EXAMS.essOnlyN : EXAMS.essN, pool.ess.length);
   // الورقة بتنزل أقصر لو المتاح أقل، ومفيش سحب من أسئلة مستعملة بدل النقص.
   var short = nMcq < EXAMS.mcqN || (!essOnly && nEss < EXAMS.essN);
-  return { pool: pool, essOnly: essOnly, nMcq: nMcq, nEss: nEss, short: short,
+  var byTier = { easy: 0, normal: 0, hard: 0 };
+  pool.mcq.forEach(function (x) { if (byTier[x.t] !== undefined) byTier[x.t]++; });
+  var tiersOn = EXAMS.tierOrder.filter(function (t) { return byTier[t] > 0; });
+  return { pool: pool, essOnly: essOnly, nMcq: nMcq, nEss: nEss, short: short, byTier: byTier, tiersOn: tiersOn,
     ok: nMcq + nEss > 0 && (essOnly ? nEss > 0 : (nMcq > 0 && nEss > 0)) };
 }
 // أقصى عدد امتحانات كاملة من غير تكرار سؤال في نفس المادة: البنك بيسمح بكام ورقة كاملة
@@ -193,7 +219,9 @@ function exCeil(sub) {
   var byEss = Math.floor(pl.pool.ess.length / perEss);
   return Math.max(1, Math.min(byMcq, byEss));
 }
-function exSlots(sub) { return exCeil(sub) ? EXAMS.perSub : 0; }
+// عدد الأوراق اللي بتظهر = اللي البنك يقدر يعمله فعلًا من غير تكرار، وبحد أقصى
+// EXAMS.perSub. مفيش أزرار لأوراق فاضية.
+function exSlots(sub) { var c = exCeil(sub); return c ? Math.min(EXAMS.perSub, c) : 0; }
 function exPaperStore() {
   if (!S.ex || typeof S.ex !== 'object') S.ex = { cur: null, hist: [] };
   if (!S.ex.papers || typeof S.ex.papers !== 'object') S.ex.papers = {};
@@ -229,9 +257,34 @@ function exStart(sub, n) {
   var slot = exPaper(sub, n);
   if (!slot || !slot.items || !slot.items.length || slot.state === 'done') {
     var used = exUsedHashes(sub, n), items = [];
-    exDrawFree(pl.pool.mcq, pl.nMcq, used).forEach(function (x) { items.push({ k: 'm', l: x.l, i: x.i, h: exHash(x.q.q) }); });
+    // الورقة بتاخد مستوى واحد: بنلف على المستويات المتاحة، والورقة رقم n تاخد
+    // المستوى اللي دوره في اللفة. اللي ميقدرش يتملى من مستواه بيكمّل من التانيين
+    // وبيتحسب كام سؤال جاي من برّه المستوى، والكارت بيقول الرقم ده للطالب.
+    var want = '', mixed = 0;
+    if (pl.tiersOn.length) {
+      want = pl.tiersOn[n % pl.tiersOn.length];
+      var same = [], rest = [];
+      pl.pool.mcq.forEach(function (x) { (x.t === want ? same : rest).push(x); });
+      var got = exDrawFree(same, pl.nMcq, used);
+      if (got.length < pl.nMcq) {
+        var fill = exDrawFree(rest, pl.nMcq - got.length, used);
+        mixed = fill.length; got = got.concat(fill);
+      }
+      got.forEach(function (x) { items.push({ k: 'm', l: x.l, i: x.i, h: exHash(x.q.q), t: x.t }); });
+      // لو مفيش ولا سؤال من مستوى الورقة، الورقة مش هتتسمى باسم مستوى مش فيه:
+      // بنسميها بالمستوى الغالب في اللي اتسحب فعلًا، والكارت بيقول الرقم.
+      var fromWant = 0, cnt = { easy: 0, normal: 0, hard: 0 };
+      items.forEach(function (x) { if (x.t) cnt[x.t]++; if (x.t === want) fromWant++; });
+      if (!fromWant && items.length) {
+        var best = want;
+        EXAMS.tierOrder.forEach(function (t) { if (cnt[t] > cnt[best]) best = t; });
+        want = best; mixed = items.length - cnt[best];
+      } else { mixed = items.length - fromWant; }
+    } else {
+      exDrawFree(pl.pool.mcq, pl.nMcq, used).forEach(function (x) { items.push({ k: 'm', l: x.l, i: x.i, h: exHash(x.q.q) }); });
+    }
     exDrawFree(pl.pool.ess, pl.nEss, used).forEach(function (x) { items.push({ k: 'e', l: x.l, i: x.i, h: exHash(x.q.q) }); });
-    slot = { items: items, state: 'new', at: Date.now() };
+    slot = { items: items, state: 'new', at: Date.now(), want: want, mixed: mixed };
     exSetPaper(sub, n, slot);
   }
   if (!S.ex || typeof S.ex !== 'object') S.ex = { cur: null, hist: [] };
@@ -305,16 +358,32 @@ function exLastTxt(sub) {
 }
 // ===== كارت الامتحانات =====
 function exSlotBtns(sub, cur) {
-  var n = exSlots(sub), h = '';
+  var n = exSlots(sub), h = '', pl = exPlan(sub);
   for (var i = 0; i < n; i++) {
     var pp = exPaper(sub, i), open = cur && cur.sub === sub && (cur.slot || 0) === i && cur.stage !== 'done';
     var done = pp && pp.state === 'done' && pp.res;
-    var txt = 'امتحان ' + ar(i + 1);
+    var lvl = (pp && pp.want) ? EX_TIER_NAME[pp.want] : (pl.tiersOn.length ? EX_TIER_NAME[pl.tiersOn[i % pl.tiersOn.length]] : '');
+    var txt = 'امتحان ' + ar(i + 1) + (lvl ? ' · ' + lvl : '');
     if (done) txt += ' · ' + ar(pp.res.score) + '/' + ar(pp.res.max);
     else if (open) txt += ' · كمّل';
     h += '<button class="btn sec sm" type="button" data-x="exstart" data-v="' + esc(sub) + '" data-s="' + i + '">' + txt + '</button> ';
   }
   return h;
+}
+// سطر المستويات: المتاح في بنك الطالب فعلًا، والأوراق اللي اتسحبت وطلع فيها أسئلة
+// من برّه مستواها — الرقم ده بيتقال مش بيتخبى.
+function exTierTxt(sub, pl) {
+  if (!pl.tiersOn.length) return '';
+  var h = 'المستويات في الدروس اللي علّمتها خلصت: ' + pl.tiersOn.map(function (t) { return EX_TIER_NAME[t] + ' ' + ar(pl.byTier[t]); }).join(' · ');
+  var off = EXAMS.tierOrder.filter(function (t) { return !pl.byTier[t]; });
+  if (off.length) h += ' · ' + off.map(function (t) { return EX_TIER_NAME[t]; }).join(' و') + ' مالوش أسئلة في بنكك، فمفيش ورقة بالمستوى ده';
+  var mixed = [];
+  for (var i = 0; i < exSlots(sub); i++) {
+    var pp = exPaper(sub, i);
+    if (pp && pp.mixed) mixed.push('امتحان ' + ar(i + 1) + ' (' + EX_TIER_NAME[pp.want] + ') فيه ' + ar(pp.mixed) + ' أسئلة من مستوى تاني');
+  }
+  if (mixed.length) h += '. ' + mixed.join(' · ');
+  return h + '.';
 }
 
 function examCard() {
@@ -331,7 +400,7 @@ function examCard() {
     return h + (U.exmsg ? '' : '');
   }
   h += '<p class="note">المواد اللي علّمت إنك خلصتها بس هي اللي بتظهر هنا. علّم المادة خلصت من المربع اللي جانبها.</p>';
-  h += '<p class="note">كل مادة ليها ' + ar(EXAMS.perSub) + ' امتحانات. كل ورقة بتتسحب من الدروس اللي علّمت إنك خلصتها بس، وبتاخد من كل وحدة فيها. والسؤال مش بيتكرر بين ورقتين: لو الدروس اللي خلصتها أسئلتها أقل من ورقة كاملة، الورقة بتطلع أقصر وبيتكتب لك ليه.</p>';
+  h += '<p class="note">كل مادة ليها لحد ' + ar(EXAMS.perSub) + ' امتحانات، وعدد الأوراق اللي بتظهر بيعتمد على أسئلة الدروس اللي علّمتها خلصت (ورقة كاملة = ' + ar(EXAMS.mcqN) + ' اختياري + ' + ar(EXAMS.essN) + ' مقالي، ومن غير تكرار سؤال). كل ورقة بتتسحب من الدروس اللي علّمت إنك خلصتها بس، وبتاخد من كل وحدة فيها. والسؤال مش بيتكرر بين ورقتين: لو الدروس اللي خلصتها أسئلتها أقل من ورقة كاملة، الورقة بتطلع أقصر وبيتكتب لك ليه.</p>';
   subs.forEach(function (sub) {
     var pl = exPlan(sub), fin = exFin(sub), der = exFinDerived(sub), last = exLastTxt(sub);
     var none = !pl.pool.mcq.length && !pl.pool.ess.length;
@@ -343,6 +412,7 @@ function examCard() {
       '<div class="grow"><b>' + esc(sub) + '</b>' + (none ? '' : '<small>' + esc(exSupplyTxt(pl)) + '</small>') +
       (why ? '<small>' + esc(why) + '</small>' : '') +
       (der ? '<small>محسوبة خلصت لأن كل دروس المنهج متعلمة.</small>' : '') +
+      ((!none && pl.tiersOn && pl.tiersOn.length) ? '<small>' + esc(exTierTxt(sub, pl)) + '</small>' : '') +
       (last ? '<small>' + last + '</small>' : '') + '</div>' +
       (pl.ok ? '<div class="acts">' + exSlotBtns(sub, cur) + '</div>' : '<span class="tag">—</span>') + '</div>';
   });
