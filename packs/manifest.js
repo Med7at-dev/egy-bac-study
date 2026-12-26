@@ -299,7 +299,7 @@ window.MZK_MANIFEST = [
   "id": null,
   "subject": "mathp",
   "week": null,
-  "bytes": 7589
+  "bytes": 17428
  },
  {
   "file": "ass-md2.js",
@@ -351,13 +351,6 @@ window.MZK_MANIFEST = [
   "bytes": 17960
  },
  {
-  "file": "ass-var3.js",
-  "id": null,
-  "subject": "mathp",
-  "week": null,
-  "bytes": 31910
- },
- {
   "file": "ass-w1.js",
   "id": null,
   "subject": "mathp",
@@ -390,14 +383,14 @@ window.MZK_MANIFEST = [
   "id": null,
   "subject": "mathp",
   "week": null,
-  "bytes": 13958
+  "bytes": 22033
  },
  {
   "file": "ass-w6.js",
   "id": null,
   "subject": "mathp",
   "week": null,
-  "bytes": 13144
+  "bytes": 19249
  },
  {
   "file": "ebm-hw1.js",
