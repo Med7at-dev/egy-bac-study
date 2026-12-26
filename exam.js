@@ -414,37 +414,6 @@ function exSlotBtns(sub, cur) {
   }
   return h;
 }
-// سطر المستويات: المتاح في بنك الطالب فعلًا، والأوراق اللي اتسحبت وطلع فيها أسئلة
-// من برّه مستواها — الرقم ده بيتقال مش بيتخبى.
-function exTierTxt(sub, pl) {
-  var part = pl.tierOnMcq ? 'الاختيار من متعدد' : 'المقالي';
-  var h = '';
-  if (!pl.tierOnMcq) h += 'المستوى في المادة دي بيتحدد من ' + part + ' (' + ar(pl.nEss) + ' أسئلة)، والاختياري فيها لسه من غير تصنيف. ';
-  if (!pl.tiersOn.length) {
-    h += 'مفيش مستوى في ' + part + ' يقدر يكوّن ورقة كاملة، فالأوراق من غير مستوى.';
-  } else {
-    h += 'المستويات في ' + part + ' من الدروس اللي علّمتها خلصت: ' +
-      pl.tiersOn.map(function (t) { return EX_TIER_NAME[t] + ' ' + ar(pl.byTier[t]); }).join(' · ') + '.';
-    var none = EXAMS.tierOrder.filter(function (t) { return !pl.byTier[t]; });
-    var few = (pl.tiersOff || []);
-    if (none.length) h += ' ' + none.map(function (t) { return EX_TIER_NAME[t]; }).join(' و') + ' مالوش أسئلة في بنكك، فمفيش ورقة بالمستوى ده.';
-    if (few.length) h += ' ' + few.map(function (t) { return EX_TIER_NAME[t] + ' فيه ' + ar(pl.byTier[t]) + ' سؤال بس'; }).join(' · ') + '، مش كفاية لورقة كاملة.';
-  }
-  var mixed = [];
-  for (var i = 0; i < exSlots(sub); i++) {
-    var pp = exPaper(sub, i);
-    if (pp && pp.mixed) mixed.push('امتحان ' + ar(i + 1) + ' (' + EX_TIER_NAME[pp.want] + ') فيه ' + ar(pp.mixed) + ' أسئلة من مستوى تاني');
-  }
-  if (mixed.length) h += ' ' + mixed.join(' · ') + '.';
-  return h;
-}
-// سبب قِصر الورقة، بيتكتب للطالب على الكارت
-function exShortTxt(pl) {
-  var from = (pl.pool.scope === 'done') ? 'الدروس اللي علّمتها خلصت'
-    : (pl.pool.scope === 'nomatch' ? 'مفيش درس في قائمتك مطابق لدروس الكتاب، فالورقة من المنهج كله' : 'مفيش درس معلّم خلصت، فالورقة من المنهج كله');
-  if (pl.essOnly) return from + ' فيها ' + ar(pl.pool.ess.length) + ' سؤال مقالي، فالورقة ' + ar(pl.nEss) + ' سؤال مقالي بس.';
-  return from + ' فيها ' + ar(pl.pool.mcq.length) + ' اختيار من متعدد و' + ar(pl.pool.ess.length) + ' مقالي، فالورقة ' + ar(pl.nMcq) + ' اختيار و' + ar(pl.nEss) + ' مقالي (بدل ' + ar(EXAMS.mcqN) + ' + ' + ar(EXAMS.essN) + ').';
-}
 function exLastTxt(sub) {
   var hist = (S.ex && S.ex.hist) || [];
   for (var i = 0; i < hist.length; i++) if (hist[i].sub === sub) {
@@ -470,17 +439,26 @@ function exSlotBtns(sub, cur) {
 // سطر المستويات: المتاح في بنك الطالب فعلًا، والأوراق اللي اتسحبت وطلع فيها أسئلة
 // من برّه مستواها — الرقم ده بيتقال مش بيتخبى.
 function exTierTxt(sub, pl) {
-  if (!pl.tiersOn.length) return '';
-  var h = 'المستويات في الدروس اللي علّمتها خلصت: ' + pl.tiersOn.map(function (t) { return EX_TIER_NAME[t] + ' ' + ar(pl.byTier[t]); }).join(' · ');
-  var off = EXAMS.tierOrder.filter(function (t) { return !pl.byTier[t]; });
-  if (off.length) h += ' · ' + off.map(function (t) { return EX_TIER_NAME[t]; }).join(' و') + ' مالوش أسئلة في بنكك، فمفيش ورقة بالمستوى ده';
+  var part = pl.tierOnMcq ? 'الاختيار من متعدد' : 'المقالي';
+  var h = '';
+  if (!pl.tierOnMcq) h += 'المستوى في المادة دي بيتحدد من ' + part + ' (' + ar(pl.nEss) + ' أسئلة)، والاختياري فيها لسه من غير تصنيف. ';
+  if (!pl.tiersOn.length) {
+    h += 'مفيش مستوى في ' + part + ' يقدر يكوّن ورقة كاملة، فالأوراق من غير مستوى.';
+  } else {
+    h += 'المستويات في ' + part + ' من الدروس اللي علّمتها خلصت: ' +
+      pl.tiersOn.map(function (t) { return EX_TIER_NAME[t] + ' ' + ar(pl.byTier[t]); }).join(' · ') + '.';
+    var none = EXAMS.tierOrder.filter(function (t) { return !pl.byTier[t]; });
+    var few = pl.tiersOff || [];
+    if (none.length) h += ' ' + none.map(function (t) { return EX_TIER_NAME[t]; }).join(' و') + ' مالوش أسئلة في بنكك، فمفيش ورقة بالمستوى ده.';
+    if (few.length) h += ' ' + few.map(function (t) { return EX_TIER_NAME[t] + ' فيه ' + ar(pl.byTier[t]) + ' سؤال بس'; }).join(' · ') + '، مش كفاية لورقة كاملة.';
+  }
   var mixed = [];
   for (var i = 0; i < exSlots(sub); i++) {
     var pp = exPaper(sub, i);
     if (pp && pp.mixed) mixed.push('امتحان ' + ar(i + 1) + ' (' + EX_TIER_NAME[pp.want] + ') فيه ' + ar(pp.mixed) + ' أسئلة من مستوى تاني');
   }
-  if (mixed.length) h += '. ' + mixed.join(' · ');
-  return h + '.';
+  if (mixed.length) h += ' ' + mixed.join(' · ') + '.';
+  return h;
 }
 
 function examCard() {
