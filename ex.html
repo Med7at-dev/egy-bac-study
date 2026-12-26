@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><title>wait</title></head><body style="margin:0;background:#efe7d8">
+<iframe id="f" style="width:430px;height:1400px;border:0"></iframe>
+<script>
+var p=new URLSearchParams(location.search), f=document.getElementById('f');
+f.src='_a.html?tab=exams';
+setTimeout(function(){ try {
+ var w=f.contentWindow, d=f.contentDocument;
+ w.S.profile.grade='2'; w.S.profile.track='med'; w.S.profile.elective='الرياضيات';
+ w.S.fin={'2':{}}; w.U.editing=false; w.U.tab='exams'; w.U.sub=''; w.U.ex=false; w.U.exmsg='';
+ ['اللغة العربية','لغة أجنبية أولى (إنجليزي)','التاريخ','الرياضيات','الفيزياء'].forEach(function(s){ w.S.fin['2'][s]=1; });
+ w.S.ex={cur:null,hist:[],papers:{}};
+ w.render();
+ setTimeout(function(){
+   var secs=[].slice.call(d.querySelectorAll('section.card'));
+   var tgt=secs.filter(function(s){return s.textContent.indexOf('امتحان تفاعلي')>=0;})[0];
+   if(tgt){ w.scrollTo(0, tgt.getBoundingClientRect().top + w.scrollY - 6); }
+   if(document.title==='wait') document.title='ok';
+ },500);
+} catch(e){ document.title='ERR '+e.message; } },2600);
+</script></body></html>

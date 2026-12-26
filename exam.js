@@ -8,7 +8,7 @@ var EXAMS = {
   mcqN: 20, mcqMk: 1,     // ٢٠ اختياري × درجة = ٢٠ درجة
   essN: 5, essMk: 4,      // ٥ مقالي × ٤ درجات = ٢٠ درجة
   essOnlyN: 10,           // مادة ملهاش اختياري: ١٠ مقالي × ٤ = ٤٠ درجة
-  perSub: 3,              // كذا امتحان لكل مادة، وكل واحد بيتسحب لوحده
+  perSub: 10,             // ١٠ امتحانات لكل مادة في الترم
   // مفتاح واحد لمدى المواد اللي بتظهر في الامتحانات:
   // 'all' = كل مادة علّمها خلصت · 'elective' = مواد المسار الاختيارية بس
   scope: 'all'
@@ -73,9 +73,9 @@ function exPool(sub) {
   b.lessons.forEach(function (l) {
     (l.qs || []).forEach(function (q, i) {
       if (!exSrcOk(sub, l.id, q)) return; // سؤال مش من الكتاب مايدخلش امتحان
-      if (q.kind === 'written') { pool.ess.push({ l: l.id, i: i, q: q }); return; }
+      if (q.kind === 'written') { pool.ess.push({ l: l.id, i: i, q: q, u: l.ch }); return; }
       if (!q.o || !q.o.length || typeof q.a !== 'number' || q.a < 0 || q.a >= q.o.length) return; // سؤال ناقص الإجابة مايدخلش امتحان
-      pool.mcq.push({ l: l.id, i: i, q: q });
+      pool.mcq.push({ l: l.id, i: i, q: q, u: l.ch });
     });
   });
   return pool;
@@ -102,6 +102,43 @@ function exDraw(list, n) {
     }
     if (!got) break;
   }
+  return out;
+}
+// سحب على كل المنهج: بنلف على الوحدات وحدة وحدة، وجوه كل وحدة على دروسها،
+// فكل امتحان بياخد من كل وحدات المادة مش من جزء واحد منها.
+function exDrawStrat(list, n) {
+  var byUnit = {}, units = [], out = [];
+  list.forEach(function (x) {
+    var u = (x.u === undefined || x.u === null || x.u === '') ? '?' : String(x.u);
+    if (!byUnit[u]) { byUnit[u] = { __order: [], __les: {} }; units.push(u); }
+    var k = x.l;
+    if (!byUnit[u].__les[k]) { byUnit[u].__les[k] = []; byUnit[u].__order.push(k); }
+    byUnit[u].__les[k].push(x);
+  });
+  units.forEach(function (u) {
+    var o = byUnit[u].__order;
+    o.forEach(function (k) { exShuffle(byUnit[u].__les[k]); });
+    byUnit[u].__order = exShuffle(o);
+  });
+  exShuffle(units);
+  var guard = 0;
+  while (out.length < n && guard < 200) {
+    var got = false;
+    for (var a = 0; a < units.length && out.length < n; a++) {
+      var u = units[a], ord = byUnit[u].__order;
+      for (var b = 0; b < ord.length; b++) {
+        var arr = byUnit[u].__les[ord[b]];
+        if (arr && arr.length) { out.push(arr.shift()); got = true; break; }
+      }
+    }
+    if (!got) break;
+    guard++;
+  }
+  return out;
+}
+function exUnitsOf(list) {
+  var seen = {}, out = [];
+  list.forEach(function (x) { var u = (x.u === undefined || x.u === null || x.u === '') ? '?' : String(x.u); if (!seen[u]) { seen[u] = 1; out.push(u); } });
   return out;
 }
 function exMins(nMcq, nEss) {
@@ -132,7 +169,7 @@ function exCeil(sub) {
   var byEss = Math.floor(pl.pool.ess.length / perEss);
   return Math.max(1, Math.min(byMcq, byEss));
 }
-function exSlots(sub) { var c = exCeil(sub); return c ? Math.min(EXAMS.perSub, c) : 0; }
+function exSlots(sub) { return exCeil(sub) ? EXAMS.perSub : 0; }
 function exPaperStore() {
   if (!S.ex || typeof S.ex !== 'object') S.ex = { cur: null, hist: [] };
   if (!S.ex.papers || typeof S.ex.papers !== 'object') S.ex.papers = {};
@@ -152,8 +189,8 @@ function exUsedHashes(sub, exceptN) {
 }
 function exDrawFree(list, n, used) {
   var free = list.filter(function (x) { return !used[exHash(x.q.q)]; });
-  var out = exDraw(free, n);
-  if (out.length < n) out = out.concat(exDraw(list.filter(function (x) { return used[exHash(x.q.q)]; }), n - out.length));
+  var out = exDrawStrat(free, n);
+  if (out.length < n) out = out.concat(exDrawStrat(list.filter(function (x) { return used[exHash(x.q.q)]; }), n - out.length));
   return out;
 }
 function exStart(sub, n) {
@@ -263,7 +300,7 @@ function examCard() {
     return h + (U.exmsg ? '' : '');
   }
   h += '<p class="note">المواد اللي علّمت إنك خلصتها بس هي اللي بتظهر هنا. علّم المادة خلصت من المربع اللي جانبها.</p>';
-  h += '<p class="note">كل مادة ليها ' + ar(EXAMS.perSub) + ' امتحانات، وكل ورقة بتتسحب من بنك أسئلة المادة لوحدها، فمفيش سؤال بيتكرر بين امتحانين من نفس المادة إلا لو البنك خلص.</p>';
+  h += '<p class="note">كل مادة ليها ' + ar(EXAMS.perSub) + ' امتحانات. كل ورقة بتتسحب من بنك أسئلة المادة كلها وبتاخد من كل وحدة فيها، فمفيش ورقة بتيجي من وحدة واحدة. والسؤال مش بيتكرر بين ورقتين إلا لو بنك المادة خلص.</p>';
   subs.forEach(function (sub) {
     var pl = exPlan(sub), fin = exFin(sub), der = exFinDerived(sub), last = exLastTxt(sub);
     var none = !pl.pool.mcq.length && !pl.pool.ess.length;
