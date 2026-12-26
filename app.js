@@ -969,7 +969,7 @@ document.addEventListener('click', function (e) {
   else if (a === 'theme') { S.settings.theme = v; save(); applyTheme(); }
   else if (a === 'tog') { U.open = U.open || {}; U.open[v] = !U.open[v]; }
   else if (a === 'startsub') { U.fsub = v; U.anim = 'in-next'; U.tab = 'timer'; U.sub = ''; window.scrollTo(0, 0); }
-  else if (a === 'tab') { if (v !== U.tab) { U.anim = ti(v) > ti(U.tab) ? 'in-next' : 'in-prev'; U.tab = v; U.sub = ''; U.pend = null; U.bmsg = ''; U.msg = ''; window.scrollTo(0, 0); } }
+  else if (a === 'tab') { if (v !== U.tab) { U.anim = ti(v) > ti(U.tab) ? 'in-next' : 'in-prev'; U.tab = v; U.sub = ''; U.pend = null; U.bmsg = ''; U.msg = ''; try { document.body.setAttribute('data-tab', U.tab || ''); } catch (e) {} window.scrollTo(0, 0); } }
   else if (a === 'pd') U.day = v;
   else if (a === 'ps') U.subj = v;
   else if (a === 'pm') U.dur = v;
