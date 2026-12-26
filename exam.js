@@ -67,10 +67,31 @@ function exSrcOk(sub, lessonId, q) {
   if (k === 'item') return !!String((q && q.src) || '').trim();
   return false;
 }
+// الدروس اللي الطالب علّم إنه خلصها في المادة دي (بالعنوان، لأن ده اللي بيربط
+// قائمة المنهج اللي عنده بدروس الباكدج اللي فيها الأسئلة).
+function exDoneTitles(sub) {
+  var out = {}, rows = lessonsOf(sub), any = false;
+  rows.forEach(function (r) { if (r && r.done) { out[String(r.t || '').trim()] = 1; any = true; } });
+  out.__any = any;
+  return out;
+}
 function exPool(sub) {
-  var by = quizGrades(), b = by[sub], pool = { mcq: [], ess: [] };
+  var by = quizGrades(), b = by[sub], pool = { mcq: [], ess: [], scope: 'all' };
   if (!b) return pool;
+  var done = exDoneTitles(sub);
+  // القاعدة: السحب من الدروس المعلّمة خلصت بس. لو الطالب عامل المادة خلصت من غير
+  // ما يعلّم ولا درس، بنسحب من المنهج كله وبنقول له ده على الكارت (مش في الخفاء).
+  var only = !!done.__any;
+  pool.scope = only ? 'done' : 'all';
+  // لو مفيش درس في قائمة الطالب مطابق لدروس الكتاب، بنسحب من المنهج كله
+  // وبنقول له ده على الكارت بدل ما نقفله من غير سبب مفهوم.
+  if (only) {
+    var match = 0;
+    b.lessons.forEach(function (l) { if (done[String(l.t || '').trim()]) match++; });
+    if (!match) pool.scope = 'nomatch';
+  }
   b.lessons.forEach(function (l) {
+    if (only && pool.scope === 'done' && !done[String(l.t || '').trim()]) return;
     (l.qs || []).forEach(function (q, i) {
       if (!exSrcOk(sub, l.id, q)) return; // سؤال مش من الكتاب مايدخلش امتحان
       if (q.kind === 'written') { pool.ess.push({ l: l.id, i: i, q: q, u: l.ch }); return; }
@@ -158,7 +179,10 @@ function exPlan(sub) {
   var pool = exPool(sub), essOnly = !pool.mcq.length;
   var nMcq = Math.min(EXAMS.mcqN, pool.mcq.length);
   var nEss = Math.min(essOnly ? EXAMS.essOnlyN : EXAMS.essN, pool.ess.length);
-  return { pool: pool, essOnly: essOnly, nMcq: nMcq, nEss: nEss, ok: nEss >= (essOnly ? EXAMS.essOnlyN : EXAMS.essN) && (essOnly || nMcq >= EXAMS.mcqN) };
+  // الورقة بتنزل أقصر لو المتاح أقل، ومفيش سحب من أسئلة مستعملة بدل النقص.
+  var short = nMcq < EXAMS.mcqN || (!essOnly && nEss < EXAMS.essN);
+  return { pool: pool, essOnly: essOnly, nMcq: nMcq, nEss: nEss, short: short,
+    ok: nMcq + nEss > 0 && (essOnly ? nEss > 0 : (nMcq > 0 && nEss > 0)) };
 }
 // أقصى عدد امتحانات كاملة من غير تكرار سؤال في نفس المادة: البنك بيسمح بكام ورقة كاملة
 function exCeil(sub) {
@@ -187,11 +211,11 @@ function exUsedHashes(sub, exceptN) {
   arr.forEach(function (pp, i) { if (!pp || i === exceptN) return; (pp.items || []).forEach(function (it) { if (it && it.h) used[it.h] = 1; }); });
   return used;
 }
+// مفيش سحب من أسئلة اتاستعملت في ورقة تانية: لو المتاح الجديد أقل من المطلوب،
+// الورقة بتطلع أقصر والكارت بيقول السبب. (التكرار الصامت اتشال.)
 function exDrawFree(list, n, used) {
   var free = list.filter(function (x) { return !used[exHash(x.q.q)]; });
-  var out = exDrawStrat(free, n);
-  if (out.length < n) out = out.concat(exDrawStrat(list.filter(function (x) { return used[exHash(x.q.q)]; }), n - out.length));
-  return out;
+  return exDrawStrat(free, n);
 }
 function exStart(sub, n) {
   n = (n === undefined || n === null) ? 0 : n;
@@ -264,6 +288,13 @@ function exSupplyTxt(pl) {
   if (pl.essOnly) return 'مفيش أسئلة اختيار من متعدد للمادة دي في التطبيق لسه، فالامتحان مقالي كله: ' + ar(EXAMS.essOnlyN) + ' أسئلة × ' + ar(EXAMS.essMk) + ' درجات = ' + ar(EXAMS.essOnlyN * EXAMS.essMk) + ' درجة · ' + qzMinsTxt(exMins(0, EXAMS.essOnlyN));
   return 'الامتحان: ' + ar(pl.nMcq) + ' اختياري × ' + ar(EXAMS.mcqMk) + ' + ' + ar(pl.nEss) + ' مقالي × ' + ar(EXAMS.essMk) + ' = ' + ar(pl.nMcq * EXAMS.mcqMk + pl.nEss * EXAMS.essMk) + ' درجة · ' + qzMinsTxt(exMins(pl.nMcq, pl.nEss));
 }
+// سبب قِصر الورقة، بيتكتب للطالب على الكارت
+function exShortTxt(pl) {
+  var from = (pl.pool.scope === 'done') ? 'الدروس اللي علّمتها خلصت'
+    : (pl.pool.scope === 'nomatch' ? 'مفيش درس في قائمتك مطابق لدروس الكتاب، فالورقة من المنهج كله' : 'مفيش درس معلّم خلصت، فالورقة من المنهج كله');
+  if (pl.essOnly) return from + ' فيها ' + ar(pl.pool.ess.length) + ' سؤال مقالي، فالورقة ' + ar(pl.nEss) + ' سؤال مقالي بس.';
+  return from + ' فيها ' + ar(pl.pool.mcq.length) + ' اختيار من متعدد و' + ar(pl.pool.ess.length) + ' مقالي، فالورقة ' + ar(pl.nMcq) + ' اختيار و' + ar(pl.nEss) + ' مقالي (بدل ' + ar(EXAMS.mcqN) + ' + ' + ar(EXAMS.essN) + ').';
+}
 function exLastTxt(sub) {
   var hist = (S.ex && S.ex.hist) || [];
   for (var i = 0; i < hist.length; i++) if (hist[i].sub === sub) {
@@ -300,12 +331,14 @@ function examCard() {
     return h + (U.exmsg ? '' : '');
   }
   h += '<p class="note">المواد اللي علّمت إنك خلصتها بس هي اللي بتظهر هنا. علّم المادة خلصت من المربع اللي جانبها.</p>';
-  h += '<p class="note">كل مادة ليها ' + ar(EXAMS.perSub) + ' امتحانات. كل ورقة بتتسحب من بنك أسئلة المادة كلها وبتاخد من كل وحدة فيها، فمفيش ورقة بتيجي من وحدة واحدة. والسؤال مش بيتكرر بين ورقتين إلا لو بنك المادة خلص.</p>';
+  h += '<p class="note">كل مادة ليها ' + ar(EXAMS.perSub) + ' امتحانات. كل ورقة بتتسحب من الدروس اللي علّمت إنك خلصتها بس، وبتاخد من كل وحدة فيها. والسؤال مش بيتكرر بين ورقتين: لو الدروس اللي خلصتها أسئلتها أقل من ورقة كاملة، الورقة بتطلع أقصر وبيتكتب لك ليه.</p>';
   subs.forEach(function (sub) {
     var pl = exPlan(sub), fin = exFin(sub), der = exFinDerived(sub), last = exLastTxt(sub);
     var none = !pl.pool.mcq.length && !pl.pool.ess.length;
     var why = none ? 'أسئلة المادة دي في التطبيق لسه من إعداد التطبيق مش من الكتاب، فمش داخلة الامتحانات.'
-      : (!fin ? 'علّمها خلصت عشان تقدر تمتحن فيها' : (!pl.ok ? 'أسئلة الكتاب للمادة دي في التطبيق لسه مش كفاية لامتحان كامل' : ''));
+      : (!fin ? 'علّمها خلصت عشان تقدر تمتحن فيها'
+        : (!pl.ok ? 'مفيش أسئلة كفاية في الدروس اللي علّمتها خلصت'
+          : (pl.short ? exShortTxt(pl) : '')));
     h += '<div class="row"><button class="check" type="button" data-x="exfin" data-v="' + esc(sub) + '" aria-pressed="' + (fin ? 'true' : 'false') + '" aria-label="خلصت المادة">' + (fin ? '✓' : '') + '</button>' +
       '<div class="grow"><b>' + esc(sub) + '</b>' + (none ? '' : '<small>' + esc(exSupplyTxt(pl)) + '</small>') +
       (why ? '<small>' + esc(why) + '</small>' : '') +
