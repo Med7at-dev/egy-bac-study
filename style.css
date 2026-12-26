@@ -383,3 +383,9 @@ section.card[id^="qsec"]{scroll-margin-top:64px}
 .exsbtn { min-width: 44px; min-height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--field); color: var(--ink); font-weight: 600; }
 .exsbtn.on { background: var(--green); border-color: var(--green); color: #f6ecdc; }
 .resrow.two { grid-template-columns: repeat(2, 1fr); }
+
+/* ===== 1.3.1: زرار المساعد العايم مش يغطي أزرار الامتحانات =====
+   في تبويب الامتحانات الزر العايم بيتشال وبيتحول لزرار في الهيدر،
+   عشان مايقعدش فوق زرار ورقة ويبلع الدوسة. */
+body[data-tab="exams"] .mz-fab { display: none; }
+body[data-tab="exams"] .hdr-mz { display: inline-flex; align-items: center; }

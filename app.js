@@ -842,6 +842,7 @@ function viewMore(subs) {
   return '<div class="backrow">' + back + '</div>' + body;
 }
 function render() {
+  try { document.body.setAttribute('data-tab', U.tab || ''); } catch (e) {}
   var p = S.profile, app = document.getElementById('app'), needSetup = !p.grade || U.editing, subs = subjectsFor(p), nx = nextExam();
   var sub = needSetup ? 'اختار صفك ومسارك، وبعدها جدول أسبوعي ومؤقت تركيز وعدّاد للامتحانات.' : (nx ? esc(nx.subject) + ': ' + (daysUntil(nx.date) === 0 ? 'النهارده' : 'باقي ' + ar(daysUntil(nx.date)) + ' يوم') : 'جدول أسبوعي ومؤقت تركيز وعدّاد للامتحانات.');
   var h = '<header class="hero"><div class="heroin"><h1>مذاكرة البكالوريا المصرية</h1><p class="intro">' + sub + '</p>';
