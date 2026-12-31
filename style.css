@@ -389,3 +389,14 @@ section.card[id^="qsec"]{scroll-margin-top:64px}
    عشان مايقعدش فوق زرار ورقة ويبلع الدوسة. */
 body[data-tab="exams"] .mz-fab { display: none; }
 body[data-tab="exams"] .hdr-mz { display: inline-flex; align-items: center; }
+
+/* ===== اسأل في المنهج (بوابة mozakarty) ===== */
+.ai-card .btn { width: 100%; }
+.ai-card h2 { margin-bottom: 4px; }
+.ai-panel { height: min(600px, calc(100% - 16px)); }
+.ai-foot { border-top: 1px solid var(--line); background: var(--card); }
+.ai-foot .mz-form { border-top: 0; }
+.ai-note { margin: 0; padding: 0 12px 10px; font-size: 12px; color: var(--ink2); line-height: 1.5; }
+.ai-cites { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.ai-cite { font-size: 12px; padding: 3px 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--field); color: var(--ink2); }
+.ai-cite:first-child { border-color: var(--copper); color: var(--copper); }

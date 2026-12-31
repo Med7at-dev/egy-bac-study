@@ -86,6 +86,7 @@ function viewHome(subs) {
   else h += '<div class="nexttask"><small>' + (tl.length ? 'خلصت كل مهام النهارده' : 'مفيش مهام في الجدول النهارده') + '</small><b>' + (tl.length ? 'برافو عليك' : 'ابدأ بجلسة تركيز أو ضيف حصة') + '</b></div><button class="btn" type="button" data-a="tab" data-v="timer">ابدأ جلسة تركيز</button>';
   h += '<div class="stat"><span>مذاكرة النهارده</span><b>' + fmtMin(mins) + ' من ' + fmtMin(g) + '</b></div>' + bar(Math.min(100, Math.round(mins * 100 / g))) +
     '<div class="stat"><span>أيام السلسلة</span><b>' + (n >= 3 ? ' ' : '') + ar(n) + ' · ' + esc(rk.t) + '</b></div>' + weekStrip(g) + '<p class="note msgl">' + esc(dailyMsg()) + '</p></section>';
+  h += '<section class="card lift ai-card"><h2>اسأل في المنهج</h2><p class="note">اكتب سؤال من دروسك، والرد بيتبني من الشرح اللي جوه التطبيق بس.</p><button class="btn" type="button" data-a="aiopen">اسأل في المنهج</button></section>';
   // ===== باقي الأقسام: مقفولة، دوس تفتح =====
   var eb, es;
   if (nx) { var d = daysUntil(nx.date); es = (d === 0 ? 'امتحان ' + esc(nx.subject) + ' النهارده' : 'باقي ' + ar(d) + ' يوم على ' + esc(nx.subject)); eb = '<div class="count' + (d <= 3 ? ' urgent' : '') + '"><b>' + ar(d) + '</b><span>' + (d === 0 ? 'امتحان ' + esc(nx.subject) + ' النهارده' : 'يوم لحد امتحان ' + esc(nx.subject)) + '</span></div><button class="btn sec" type="button" data-a="tab" data-v="exams">كل الامتحانات</button>'; }
@@ -203,6 +204,9 @@ function viewPriv() {
     '<div class="label">عدّاد الزيارات في النسخة الأونلاين</div>' +
     '<p class="note">النسخة الأونلاين بتستخدم خدمة GoatCounter لعدّ الزيارات. GoatCounter بتستقبل من المتصفح الصفحة، والصفحة اللي جيت منها، واسم المتصفح، ونظام التشغيل، والبلد (من عنوان IP)، واللغة، وعرض الشاشة، وبتخزنها كأرقام مجمّعة بالساعة أو باليوم.</p>' +
     '<p class="note">عنوان IP مش بيتخزن في قاعدة البيانات (بيتستخدم في الذاكرة لحد ٨ ساعات عشان الزيارة الواحدة ما تتعدّش مرتين)، ومفيش كوكيز ولا أي تخزين على جهازك من العدّاد. الأرقام دي بتظهر لصاحب الموقع في لوحة GoatCounter اللي محتاجة تسجيل دخول، ومفيش رقم زيارات معروض على صفحات الموقع.</p>' +
+    '<div class="label">اسأل في المنهج</div>' +
+    '<p class="note">زر «اسأل في المنهج» بس هو اللي بيستخدم النت في المساعدة. لما تدوس عليه، السؤال اللي كتبته وعدد من مقاطع الشرح من دروسك (من غير اسمك ولا رقمك ولا أي بيانات مذاكرة) بيتبعتوا لخدمة Mozakarty اللي بتجهّز الرد، والرد بيرجع من المقاطع دي بس، والخدمة بتشيل الإيميلات وأرقام التليفون قبل ما الرد يتكتب.</p>' +
+    '<p class="note">مفتاح التفعيل بيتحفظ على جهازك، والتوكن بيقعد في الذاكرة ١٥ دقيقة. لو مش عايز تستخدمه، سيب الزر ومتقربهوش، والبرنامج كله شغال من غير نت زي الأول.</p>' +
     '<div class="label">حاجات تانية</div>' +
     '<p class="note">المساعد اللي جوه التطبيق شغال بقواعد جوه التطبيق، وأي سؤال بتكتبه له مش بيتبعت لحد. الاقتراحات والشكاوى بتتفتح في تطبيق الإيميل بتاعك وإنت اللي بتبعتها.</p>';
   var en = '<h2>Privacy</h2>' +
@@ -211,6 +215,9 @@ function viewPriv() {
     '<div class="label">Visit counting in the online version</div>' +
     '<p class="note">The online version uses GoatCounter to count visits. GoatCounter receives the page, the page you came from, browser name, operating system, country (from your IP address), language and screen width, and stores them as totals per hour or per day.</p>' +
     '<p class="note">Your IP address is not stored in the database (it is held in memory for up to 8 hours so one visit is not counted twice), and the counter sets no cookies and stores nothing on your device. Those totals are visible to the site owner in the GoatCounter dashboard, which needs a sign-in; no visit number is shown on the site pages.</p>' +
+    '<div class="label">Ask the syllabus</div>' +
+    '<p class="note">Only the “Ask the syllabus” button uses the internet for help. When you tap it, your question and a few explanation excerpts from your own lessons (no name, no phone number, no study data) are sent to the Mozakarty service that prepares the answer, and the answer comes back from those excerpts only; the service strips emails and phone numbers before it writes the answer.</p>' +
+    '<p class="note">The activation code is stored on your device and the token stays in memory for 15 minutes. If you would rather not use it, leave the button alone; the whole app still works offline as before.</p>' +
     '<div class="label">Other things</div>' +
     '<p class="note">The in-app assistant runs on rules inside the app, so nothing you type to it is sent anywhere. Suggestions and complaints open in your own mail app and you send them yourself.</p>';
   return '<section class="card lift">' + (LANG === 'en' ? en : ar) + '</section>';
@@ -813,6 +820,7 @@ function viewLesson() {
   var c = contentFor(sb, lid), of = officialFor(sb), h = '';
   h += '<section class="card lift"><h2> ' + lesTitle(l.t) + '</h2><p class="note">' + esc(sb) + '</p>';
   h += '<div class="stat"><span>حالتك في الدرس</span><b>' + (l.done ? 'خلصته' : l.weak ? 'متعلّم ضعيف' : 'لسه') + '</b></div>';
+  h += '<button class="btn sec" type="button" data-a="aiopen" data-v="' + esc(l.t) + '">اسأل عن الدرس ده</button>';
   
   h += '</section>';
   // الملخص
@@ -1047,6 +1055,7 @@ document.addEventListener('click', function (e) {
   else if (a === 'zadd') { var zt = U.todoText.trim(); if (zt) { S.todos.push({ id: Date.now(), t: zt, done: false, due: U.todoDue || '', tm: U.todoTm || '', rm: !!(U.todoRem && U.todoDue) }); U.todoText = ''; U.todoDue = ''; U.todoTm = ''; U.todoRem = false; save(); } }
   else if (a === 'zrem') U.todoRem = !U.todoRem;
   else if (a === 'mzopen') { try { MZBot.open(); } catch (e) {} }
+  else if (a === 'aiopen') { try { AIAsk.open(v || ''); } catch (e) {} }
   else if (a === 'instd') { S.settings.instOff = true; save(); render(); }
   else if (a === 'inst') {
     if (INST.ev) {
