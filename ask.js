@@ -203,7 +203,6 @@
       .replace(/\\([A-Za-z]+)/g, '$1')
       .replace(/\*\*([^*]+)\*\*/g, '$1')
       .replace(/\^\{?2\}?/g, '²').replace(/\^\{?3\}?/g, '³')
-      .replace(/\s*\[\d+\]/g, '')
       .replace(/[ \t]+\n/g, '\n').trim();
   }
 
@@ -215,14 +214,9 @@
     return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
   }
 
-  function say(who, text, cites) {
+  function say(who, text) {
     var m = el('div', 'mz-msg mz-' + who);
     m.appendChild(el('p', '', text));
-    if (cites && cites.length) {
-      var w = el('div', 'ai-cites');
-      cites.forEach(function (c) { w.appendChild(el('span', 'ai-cite', c)); });
-      m.appendChild(w);
-    }
     log.appendChild(m);
     log.scrollTop = log.scrollHeight;
     return m;
@@ -297,15 +291,13 @@
       if (wait && wait.parentNode) wait.parentNode.removeChild(wait);
       if (!res.ok) { say('bot', (res.msg) || 'الخدمة مش متاحة دلوقتي. جرّب بعد شوية.'); return; }
       var j = res.r.j || {}, txt = (j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content) || '';
-      var cites = [];
-      (j.citations || []).forEach(function (c) {
-        if (!c || !c.lesson_title) return;
-        var lab = c.lesson_title + (c.page ? ' · ' + t9('صفحة ') + c.page : '');
-        if (cites.indexOf(lab) < 0) cites.push(lab);
-      });
-      say('bot', txt ? pretty(txt) : t9('مفيش رد.'), cites);
+      say('bot', txt ? pretty(txt) : t9('مفيش رد.'));
       var c2 = load();
-      if (c2 && typeof j.remaining === 'number') { c2.remaining = j.remaining; store(c2); footAsk(); }
+      if (c2) {
+        if (typeof j.remaining === 'number') c2.remaining = j.remaining;
+        else if (!j.answered_locally && typeof c2.remaining === 'number') c2.remaining = Math.max(0, c2.remaining - 1);
+        store(c2); footAsk();
+      }
     });
   }
 
