@@ -1036,3 +1036,5 @@ EN["الوصول اتقفل. كلّم اللي بعتلك الكود."] = "Acces
 EN["طلبات كتير على الشبكة دي. جرّب بعد شوية."] = "Too many requests from this network. Try again in a bit.";
 EN["في مشكلة في البيانات. جرّب تكتب الكود تاني."] = "Something in the request was wrong. Try entering the code again.";
 EN["الردود من دروسك، ومفيش بيانات شخصية بتتبعت."] = "Answers come from your lessons. No personal data is sent.";
+EN["الوصول اتقفل. اكتب كود دعوة جديد من اللي بعتلك التطبيق."] = "Access was switched off. Enter a new invite code from whoever sent you the app.";
+EN["التفعيل مش مقبول. اكتب كود الدعوة تاني."] = "This activation is not accepted. Enter the invite code again.";

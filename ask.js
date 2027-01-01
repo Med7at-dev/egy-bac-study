@@ -82,7 +82,7 @@
         return { ok: true, token: TOK.v };
       }
       if (r.status === 401) { forget(); return { ok: false, need: true, msg: 'الجهاز مش متفعّل. اكتب كود الدعوة تاني.' }; }
-      if (r.status === 403) return { ok: false, stop: true, msg: 'الوصول اتقفل. كلّم اللي بعتلك الكود.' };
+      if (r.status === 403) { forget(); return { ok: false, need: true, msg: 'الوصول اتقفل. اكتب كود دعوة جديد من اللي بعتلك التطبيق.' }; }
       if (r.status === 429) return { ok: false, msg: errMsg(r) || 'طلبات كتير على الشبكة دي. جرّب بعد شوية.' };
       if (r.status === 0) return { ok: false, msg: 'مفيش اتصال بالخدمة. اتأكد من النت وجرّب تاني.' };
       return { ok: false, msg: errMsg(r) || 'الخدمة مش متاحة دلوقتي. جرّب بعد شوية.' };
@@ -282,6 +282,10 @@
           { authorization: 'Bearer ' + t.token }).then(function (r) {
           if (r.status === 401 && !retried) { TOK = { v: '', exp: 0 }; return once(true); }
           if (r.status === 503 && !retried) return new Promise(function (res) { setTimeout(function () { res(once(true)); }, 1500); });
+          if (r.status === 401 || r.status === 403) {
+            forget();
+            return { ok: false, need: true, msg: r.status === 403 ? 'الوصول اتقفل. اكتب كود دعوة جديد من اللي بعتلك التطبيق.' : 'التفعيل مش مقبول. اكتب كود الدعوة تاني.' };
+          }
           return { ok: r.status === 200, r: r };
         });
       });
@@ -289,7 +293,11 @@
     once(false).then(function (res) {
       busy = false;
       if (wait && wait.parentNode) wait.parentNode.removeChild(wait);
-      if (!res.ok) { say('bot', (res.msg) || 'الخدمة مش متاحة دلوقتي. جرّب بعد شوية.'); return; }
+      if (!res.ok) {
+        say('bot', res.msg ? t9(res.msg) : t9('الخدمة مش متاحة دلوقتي. جرّب بعد شوية.'));
+        if (res.need) footEnroll();
+        return;
+      }
       var j = res.r.j || {}, txt = (j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content) || '';
       say('bot', txt ? pretty(txt) : t9('مفيش رد.'));
       var c2 = load();
